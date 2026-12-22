@@ -7,9 +7,10 @@
 **The Automotive Systems Canon**  
 *A model-facing field manual for vehicle reality, machine physics, lifecycle economics, failure diagnosis, and practitioner judgment.*
 
-![Status](https://img.shields.io/badge/status-first_pass_complete-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
 ![Reports](https://img.shields.io/badge/reports-15-blue)
 ![Compiled%20Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
+![Omnibus](https://img.shields.io/badge/omnibus-1-teal)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039236.svg)](https://doi.org/10.5281/zenodo.21039236)
 
@@ -30,54 +31,54 @@ Use it as RAG substrate.
 Use it as project knowledge.  
 Use it as doctrine for AI agents tasked with automotive analysis, purchase guidance, maintenance planning, diagnostic reasoning, restoration scoping, modification review, or system-level critique.
 
-Part of the Stunspot’s Guide to… Advanced Knowledge Base Library
-Browse the full library: 
-[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](stunspot.com/#guides)
+Part of the Stunspot's Guide to... Advanced Knowledge Base Library  
+Browse the full library:  
+[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
 
 ---
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual architecture.
+- [Canon Map](./docs/canon-map.md) — the report sequence, Canon IDs (`A-RML` through `N-DFM`), and conceptual architecture.
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for humans, AI projects, and RAG workflows.
 - [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use and why.
-- [Status](./STATUS.md) — release maturity, corpus shape, and known packaging notes.
+- [Status](./STATUS.md) — release maturity, corpus shape, and verification notes.
 
 ---
 
 ## Corpus Shape
 
-This release contains:
+This v1.1 release contains:
 
 - **15 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
 - **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
 - **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
-`docs/` is the navigation and GitHub Pages layer. The individual source-report corpus lives in `knowledge-packs/by-report/`. Compiled upload bundles live in `knowledge-packs/compiled-packs/`. The whole-corpus bundle lives in `knowledge-packs/omnibus/`.
+`docs/` is the navigation and GitHub Pages layer (including published brand assets in `docs/assets/brand/`). The individual source-report corpus lives in `knowledge-packs/by-report/`. Compiled upload bundles live in `knowledge-packs/compiled-packs/`. The whole-corpus bundle lives in `knowledge-packs/omnibus/`.
 
-This release includes compiled packs for **A-D**, **E-J**, **K-M**, and **N-O**, covering the full A-O canon sequence.
+This release includes compiled packs for **Vol. 1 (A–D)**, **Vol. 2 (E–J)**, **Vol. 3 (K–M)**, and **Vol. 4 (N–O)**, deterministically compiled from the canonical source reports across the full A–O sequence.
 
 ---
 
 ## What This Canon Covers
 
-The canon runs from **A** through **O**:
+The canon runs from **A** through **O**, anchored by 15 reusable operational Canon IDs (`A-RML`/`A-DCV` through `N-DFM`) unified by Report O's three-tier runtime routing and 10 field execution templates:
 
-- automotive reality modeling: vehicles as machines, assets, legal objects, cultural signals, repair burdens, and infrastructure participants
-- physical fundamentals: motion, energy, traction, heat, structure, control, and dimensional reasoning
-- architecture: platforms, packaging, modularity, interfaces, hardpoints, and design constraint logic
-- evolution: design eras, technology diffusion, industrial change, and cultural meaning
-- propulsion: internal combustion, hybrid, electric, fuel, air, thermal management, and drivetrain logic
-- chassis and dynamics: suspension, steering, brakes, tires, ride, handling, and road feel
-- body, cabin, and human interface: exterior design, interior ergonomics, visibility, comfort, safety space, and meaning
-- electrical/electronic/software systems: sensors, networks, ECUs, diagnostics, ADAS, infotainment, cybersecurity, and software-defined vehicles
-- manufacturing, supply chain, and quality: factories, suppliers, materials, tolerances, cost structures, and production reality
-- ownership and lifecycle economics: buying, selling, depreciation, financing, insurance, maintenance, and residual value
-- safety, regulation, and compliance: crashworthiness, emissions, homologation, recalls, liability, and public risk
-- energy transition and environmental systems: EV adoption, hybridization, fuels, charging, batteries, emissions, and infrastructure burdens
-- performance, motorsport, and modification: speed, durability, rulesets, tuning, aftermarket engineering, and trade-offs
-- failure modes and diagnostic logic: breakdowns, wear, noise, leaks, codes, misfires, vibrations, intermittents, and root-cause discipline
-- execution artifacts and practitioner workflows: inspections, service plans, buying checklists, restoration maps, build sheets, and decision tools
+- **A (`A-RML`, `A-DCV`) — Reality Modeling:** Vehicles as machines, financed assets, safety envelopes, repair objects, emissions sources, data nodes, and duty-cycle stress vectors.
+- **B (`B-PHY`) — Physical Fundamentals:** Motion, energy scaling, traction, load transfer, damping, heat, aerodynamics, acoustics, and dimensional reasoning.
+- **C (`C-ARC`) — Platform Architecture:** Hardpoints, packaging, modularity, interfaces, structural load paths, and constraint logic.
+- **D (`D-EVO`) — Evolution & Diffusion:** Design eras, regulatory/tariff shocks, industrial shifts, and cultural meaning.
+- **E (`E-PWR`) — Propulsion Systems:** Internal combustion, forced induction, hybrid, electric, fuel-cell, thermal management, drivetrain logic, and Class B HV safety.
+- **F (`F-DYN`) — Chassis & Vehicle Dynamics:** Tires, viscoelastic grip, suspension K&C, steering feel, braking thermodynamics, and Brake-by-Wire blending.
+- **G (`G-HMI`) — Body, Cabin & HMI:** Exterior aerodynamics, anthropometry, direct vision, safety space, comfort vibration/HVAC, material durability, and tactile ergonomics.
+- **H (`H-EES`) — E/E & Software Systems:** Low-voltage power, vehicle networks, UDS/DSO diagnostics, ADAS perception/calibration, SDVs, A/B OTA rollback, cybersecurity, and ISO 26262.
+- **I (`I-MFG`) — Manufacturing & Quality:** Forming, joining, paint, battery dry-rooms, JIT/JIS logistics, IATF 16949 core tools, launch maturity, and recall traceability.
+- **J (`J-TCO`) — Ownership & Lifecycle Economics:** Wholesale markets, floorplan economics, depreciation, battery SOH, collision/ADAS severity, title brands, Lemon Law math, leasing, and fleet CPM.
+- **K (`K-REG`) — Safety, Regulation & Compliance:** Crashworthiness, FMVSS 127 AEB, Euro 7, OBD-II enforcement, homologation, NHTSA ODI recalls, liability, and compliance drift.
+- **L (`L-ETB`) — Energy Transition & Environment:** Cradle-to-Grave LCA boundaries, nine-pathway burden displacement, charging curves, grid constraints, non-exhaust PM, fire safety, and critical minerals.
+- **M (`M-BLD`) — Performance & Modification:** Sustained thermal budgets, motorsport load cases, build integrity, roll-center geometry, matched safety envelopes, and Marin fatigue engineering.
+- **N (`N-DFM`) — Failure Modes & Diagnostic Logic:** Field-medicine causal chains, discriminating tests, Mode `$06`, parasitic draw, HVIL/isolation, NVH FFT, fluid forensics, and 22-row workflow map.
+- **O (Unified Execution) — Execution Artifacts & Workflows:** Three-tier runtime routing unifying `A-RML`–`N-DFM`, Behavior Change Test (BCT), specialized vehicle inspection branches, and 10 ready-to-use field templates.
 
 ---
 
@@ -107,7 +108,7 @@ Most AI systems should start with the **compiled packs** when file count matters
 
 Example model instruction:
 
-> Analyze the automotive question using *Stunspot's Guide to Automotive Systems* as governing reference material. Treat the canon as a systems model, not background reading. Retrieve and apply its vocabulary, causal frames, failure modes, lifecycle economics, diagnostic discipline, and artifact logic. Distinguish symptoms from causes, claims from evidence, components from systems, and ownership lore from measurable duty-cycle reality. When recommending action, make the reasoning testable, repair-aware, cost-aware, safety-aware, and explicit about uncertainty.
+> Analyze the automotive question using *Stunspot's Guide to Automotive Systems* as governing reference material. Activate Tier 1 (`A-RML`, `A-DCV`) lightly, route selectively to the relevant Tier 2 lenses (`B-PHY`–`N-DFM`) per Report O's routing matrix, and distinguish symptoms from root causes, marketing claims from measured evidence, components from systems, and ownership lore from duty-cycle reality. When recommending action, make the reasoning testable, repair-aware, cost-aware, safety-aware, and explicit about uncertainty.
 
 See [How to Use This Canon](./docs/how-to-use-this-canon.md) for fuller workflow guidance.
 
@@ -121,9 +122,19 @@ See [How to Use This Canon](./docs/how-to-use-this-canon.md) for fuller workflow
 ├── LICENSE.md
 ├── CITATION.cff
 ├── CHANGELOG.md
+├── CONTRIBUTING.md
 ├── MANIFEST.md
+├── SECURITY.md
 ├── STATUS.md
+├── SUPPORT.md
 ├── manifest.json
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── workflows/
+│   └── pull_request_template.md
 ├── docs/
 │   ├── index.md
 │   ├── canon-map.md
@@ -133,18 +144,18 @@ See [How to Use This Canon](./docs/how-to-use-this-canon.md) for fuller workflow
 │   ├── _layouts/
 │   │   └── default.html
 │   └── assets/
+│       ├── brand/
 │       └── css/
 │           └── style.css
 └── knowledge-packs/
+    ├── README.md
     ├── by-report/
-    │   └── 15 source-report Markdown files
+    │   └── 15 canonical source-report Markdown files (A–O)
     ├── compiled-packs/
-    │   └── 4 grouped Markdown upload packs
+    │   └── 4 grouped Markdown upload packs (Vol. 1–4)
     └── omnibus/
         └── 1 whole-corpus Markdown bundle
 ```
-
-The hero and social image paths are intentionally retained as placeholders for later brand assets.
 
 ---
 
@@ -165,7 +176,7 @@ See [CITATION.cff](./CITATION.cff) for citation metadata.
 
 Suggested plain-text citation:
 
-> Walker, Sam “stunspot.” *Stunspot's Guide to Automotive Systems: The Automotive Systems Canon*. Collaborative Dynamics, 2026.
+> Walker, Sam “stunspot.” *Stunspot's Guide to Automotive Systems: The Automotive Systems Canon* (v1.1). Collaborative Dynamics, 2026. https://doi.org/10.5281/zenodo.21039236
 
 ---
 

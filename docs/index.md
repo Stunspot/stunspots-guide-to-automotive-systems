@@ -19,7 +19,7 @@ The canon treats the automobile as a cyber-physical machine embedded in infrastr
 
 ## Start Here
 
-- [Canon Map](./canon-map.md) — the report sequence and conceptual architecture.
+- [Canon Map](./canon-map.md) — the report sequence, Canon IDs (`A-RML`–`N-DFM`), and conceptual architecture.
 - [How to Use This Canon](./how-to-use-this-canon.md) — practical guidance for humans, AI projects, and RAG workflows.
 - [Knowledge Packs](./knowledge-packs.md) — source reports, compiled packs, omnibus bundle, and upload recommendations.
 
@@ -27,21 +27,21 @@ The canon treats the automobile as a cyber-physical machine embedded in infrastr
 
 ## Full Canon at a Glance
 
-### Foundations: A-D
+### Volume 1 — Foundations: A–D
 
-The opening reports make the field legible. They define the automobile as a multi-role artifact, then ground later reasoning in physical principles, platform architecture, design constraints, industrial history, and technology diffusion.
+The opening reports make the field legible (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `D-EVO`). They define the automobile as a multi-role artifact, then ground later reasoning in physical scaling laws, platform architecture and hardpoints, industrial history, and technology diffusion.
 
-### Operating Domains: E-J
+### Volume 2 — Operating Domains: E–J
 
-The middle reports describe where the real work happens: propulsion, chassis dynamics, body/cabin/interface design, electrical and software systems, manufacturing quality, supply chain reality, ownership economics, and lifecycle cost.
+The middle reports describe where the real work happens (`E-PWR`, `F-DYN`, `G-HMI`, `H-EES`, `I-MFG`, `J-TCO`): propulsion, chassis dynamics, body/cabin/interface design, electrical and software systems, manufacturing quality, supply chain reality, ownership economics, and lifecycle cost.
 
-### Institutional and Transition Pressures: K-M
+### Volume 3 — Constraints and Specialized Modes: K–M
 
-Reports K-M cover the pressures that reshape the vehicle after the engineering drawing is finished: safety law, emissions and homologation, EV adoption, charging and battery burdens, environmental externalities, performance modification, motorsport rulesets, and aftermarket trade-offs.
+Reports K–M cover the pressures that reshape the vehicle beyond baseline street engineering (`K-REG`, `L-ETB`, `M-BLD`): safety law, emissions and homologation, EV adoption, charging and battery burdens, environmental externalities, performance modification, motorsport rulesets, and aftermarket trade-offs.
 
-### Diagnosis and Execution: N-O
+### Volume 4 — Diagnosis and Unified Execution: N–O
 
-The final reports convert the canon into judgment. They distinguish symptoms from causes, codes from diagnoses, and advice from field artifacts. They emphasize reproducible evidence, discriminating tests, repair verification, inspection standards, service plans, build sheets, restoration maps, risk registers, and go/no-go decision tools.
+The final reports convert the entire canon into judgment (`N-DFM` + Report O Unified Execution). They distinguish symptoms from causes, codes from diagnoses, and advice from field artifacts—binding all 15 Canon IDs into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 ready-to-use field templates.
 
 ---
 
@@ -57,11 +57,11 @@ Possible uses include:
 - giving AI agents stable automotive vocabulary for parts, systems, symptoms, tests, repair logic, duty cycles, and lifecycle economics
 - converting vague automotive questions into measurable constraints, causal hypotheses, and explicit next actions
 
-For best results, load only the portions relevant to the current task, then instruct the model to treat the canon as governing reference material rather than decorative background text.
+For best results, activate Tier 1 (`A-RML`, `A-DCV`) lightly, route selectively to the relevant Tier 2 lenses (`B-PHY`–`N-DFM`), and instruct the model to treat the canon as governing reference material rather than decorative background text.
 
 Example instruction:
 
-> Analyze the automotive question using *Stunspot's Guide to Automotive Systems* as governing reference material. Treat the canon as a systems model, not background reading. Retrieve and apply its vocabulary, causal frames, failure modes, lifecycle economics, diagnostic discipline, and artifact logic. Distinguish symptoms from causes, claims from evidence, components from systems, and ownership lore from measurable duty-cycle reality. When recommending action, make the reasoning testable, repair-aware, cost-aware, safety-aware, and explicit about uncertainty.
+> Analyze the automotive question using *Stunspot's Guide to Automotive Systems* as governing reference material. Treat the canon as a systems model, not background reading. Retrieve and apply its vocabulary, causal frames, Canon IDs (`A-RML`–`N-DFM`), failure modes, lifecycle economics, diagnostic discipline, and artifact logic. Distinguish symptoms from causes, claims from evidence, components from systems, and ownership lore from measurable duty-cycle reality. When recommending action, make the reasoning testable, repair-aware, cost-aware, safety-aware, and explicit about uncertainty.
 
 ---
 
@@ -69,9 +69,9 @@ Example instruction:
 
 This GitHub Pages site is only the navigation layer.
 
-- `docs/` contains public-facing navigation, guides, layout, CSS, and future brand assets.
+- `docs/` contains public-facing navigation, guides, layout, CSS, and brand assets.
 - `knowledge-packs/by-report/` contains the 15 canonical individual source reports.
-- `knowledge-packs/compiled-packs/` contains grouped upload packs.
+- `knowledge-packs/compiled-packs/` contains 4 grouped upload packs (`Vol. 1`–`Vol. 4`).
 - `knowledge-packs/omnibus/` contains the whole-corpus bundle.
 
 There is no `docs/reports/` directory in this repository. Link to the source corpus in `knowledge-packs/by-report/` when citing or inspecting individual reports.
@@ -80,9 +80,10 @@ There is no `docs/reports/` directory in this repository. Link to the source cor
 
 ## Corpus Shape
 
-- **15 source reports**
-- **3 compiled packs**
-- **1 omnibus file**
-- **Version:** 1.0
-- **Released:** 2026-06-28
-- **License:** CC BY-NC-SA 4.0
+- **15 source reports** (`A`–`O`)
+- **4 compiled packs** (`Vol. 1 A-D`, `Vol. 2 E-J`, `Vol. 3 K-M`, `Vol. 4 N-O`)
+- **1 omnibus file** (`A`–`O`)
+- **Version:** `1.1`
+- **Released:** `2026-12-22`
+- **DOI:** `10.5281/zenodo.21039236`
+- **License:** `CC BY 4.0`
