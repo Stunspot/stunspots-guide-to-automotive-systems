@@ -260,7 +260,7 @@ fields:
 ## 11. Primary Anchor Bibliography
 
 - Milliken, W. F., & Milliken, D. L. (1995). *Race Car Vehicle Dynamics*. SAE International.
-- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (2nd ed.). SAE International.
+- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (Rev. ed.). SAE International.
 - Pacejka, H. B. (2012). *Tire and Vehicle Dynamics* (3rd ed.). Butterworth-Heinemann.
 - Wong, J. Y. (2022). *Theory of Ground Vehicles* (5th ed.). Wiley.
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.

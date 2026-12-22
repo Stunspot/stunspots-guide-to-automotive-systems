@@ -220,4 +220,5 @@ fields:
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.
 - FIA (Fédération Internationale de l'Automobile). *2026 Formula 1 Technical Regulations* (Power Unit & Energy Recovery) & *Appendix J Safety Cage/Seat/FHR Standards*.
 - SCCA (Sports Car Club of America). *General Competition Rules (GCR)* — Roll Cage Tubing & Scrutineering Specifications.
-- U.S. EPA & California Air Resources Board (CARB). *Clean Air Act Anti-Tampering Policy & Aftermarket Parts Executive Order Program*.
+- U.S. Environmental Protection Agency (EPA). *Clean Air Act Mobile Source Anti-Tampering and Defeat Device Enforcement Policy*.
+- California Air Resources Board (CARB). *Aftermarket, Performance, and Add-On Parts Executive Order (EO) Program*.

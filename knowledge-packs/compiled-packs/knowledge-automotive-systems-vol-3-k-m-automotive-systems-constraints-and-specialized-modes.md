@@ -4,7 +4,7 @@ Constraints and specialized operating modes of *Stunspot's Guide to Automotive S
 
 > **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
 
-## Contents
+**Contents**
 
 - [K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)
 - [L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)
@@ -41,7 +41,7 @@ This report opens **Volume 3** of *Stunspot's Guide to Automotive Systems* (**Re
 |---|---|---|
 | **Crashworthiness & Restraints** | **Crashworthiness**, **Survivable Space**, **Crash Pulse `a(t)`**, **Crumple Zone**, **Load Path**, **Pretensioner**, **Load Limiter (`~4 kN`)**, **Airbag**, **Ejection Mitigation**, **Compatibility**, **Pedestrian Protection (UNECE R127)**, **AVAS** (`<= 20 km/h` UNECE R138; `<= 30 km/h` / `18.6 mph` US FMVSS 141) | Progressive deformation lowers `a_avg = Δv / Δt`; tall heavy SUVs can override sedan load paths; pyrotechnic active hoods lift ~10 cm to create head-impact clearance above hard engine blocks. |
 | **Certification & Ratings** | **Homologation**, **Self-Certification (US FMVSS/EPA)** vs. **Type Approval (EU/UNECE)**, **Conformity of Production**, **NCAP / IIHS Ratings**, **RXSWIN (UNECE R156)** | US relies on manufacturer certification backed by post-market NHTSA audits and mandatory recalls; EU requires pre-market third-party witnessed testing and software-version tracking (`RX79`, etc.). |
-| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering automatic state inspection rejection (e.g., Illinois allows at most 1 incomplete monitor on 1996+ cars, never the catalyst). |
+| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering state inspection rejection (e.g., under **35 Ill. Adm. Code 276.209**, Illinois allows up to **2** incomplete monitors on MY 1996–2000 and **1** on MY 2001+, with catalyst readiness mandatory specifically on a retest following a `P0420–P0439` failure). |
 | **Field Actions & Liability** | **Safety Recall (49 U.S.C. § 30118)**, **Emissions Recall**, **TSB**, **Service Campaign**, **Warranty Extension**, **Lemon Law**, **Design Defect (RAD)**, **Manufacturing Defect**, **Failure to Warn**, **ODI PE / EA / RQ / DP** | Safety/emissions recalls are 100% OEM-funded regardless of age; TSBs are non-safety advisories paid by the owner once out of warranty. |
 
 ---
@@ -58,7 +58,7 @@ Energy Absorbed:      Low-Mid              High               Zero Intrusion Tar
 ```
 
 - **Biomechanical Injury Thresholds:**
-  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing caps **`HIC_15 <= 1,000`**.
+  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing mandates **`HIC <= 1,000`** over at least two-thirds (`>= 2/3`) of the combined test area and **`HIC <= 1,700`** over the remaining third (`<= 1/3`).
   - **Chest Deflection & Femur Load:** Measure ribcage compression and axial thigh loading inside crash test dummies.
 
 ### Global Crash Evaluation Matrix
@@ -139,10 +139,10 @@ OEM/NHTSA; 100% OEM  EPA/CARB; 100% OEM      State Statute; Buyback
 ```
 
 ### Repairability Governance, Liability, and Compliance Drift
-- **Giga-Casting & Structural Pack Zones:** OEM guidelines divide castings into discrete repair zones:
-  - *Outer Tabs:* Cold-straighten or weld tab if broken.
-  - *Low-Stress Green Zone:* Approved crack welding up to ~`50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads ensuring exact bond-line thickness).
-  - *Mid-Stress Zone:* Strict weld ceiling (`<= 30 mm`) or backing plate (`30–50 mm`).
+- **Giga-Casting & Structural Pack Zones:** OEM structural casting guidelines (e.g., Tesla rear casting procedures) divide castings into discrete repair zones:
+  - *Outer Protruding Tabs:* Cold-straighten or weld tab per OEM procedure.
+  - *Low-Stress Green Zone:* OEM-controlled MIG crack welding permitted up to `50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads for OEM-approved sectioning).
+  - *Restricted / Mid-Stress Zone:* Strictly capped at `<= 30 mm` cracks **with** an OEM reinforcement plate (cracks `> 30 mm` prohibit weld repair and require casting replacement).
   - *High-Stress / Suspension Mount Red Zone:* **Zero repair permitted—full casting replacement required.**
   - *Structural Battery Enclosures:* Minor underbody dents trigger 3D frame metrology and thermal inspection; unapproved internal cell repair forces `$12,000–$25,000` full pack replacements and insurance total losses.
 - **Product Liability Triad:** **Design Defect** (proving a feasible Reasonable Alternative Design, e.g., camera+radar fusion), **Manufacturing Defect** (departure from OEM spec, e.g., missed adhesive bead), and **Failure to Warn** (overclaiming "hands-free" autonomy while burying supervision limits).
@@ -211,8 +211,10 @@ fields:
 - UNECE Regulations No. 48/149 (Lighting), No. 127 (Pedestrian Safety), No. 138 (AVAS), No. 155 (CSMS), and No. 156 (SUMS / RXSWIN). United Nations Economic Commission for Europe.
 - IIHS (Insurance Institute for Highway Safety). (2022–2024). *Updated Moderate Overlap Frontal Crashworthiness Protocol & Rear-Seat Chest Index*.
 - Euro NCAP. (2024–2026). *Assessment Protocols — Vulnerable Road Users & Safety Assist*.
-- NFPA (National Fire Protection Association) & NHTSA EMS. *Alternative Fuel Vehicles Safety Training & Emergency Field Guidance for EV High-Voltage Battery Fires*.
-- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522) & California Code of Regulations Title 13 (CARB Executive Orders & Emissions Warranties).
+- NFPA (National Fire Protection Association). *Alternative Fuel Vehicles Safety Training Program* (Electric Vehicle High-Voltage Battery Fire Guidance).
+- NHTSA Office of Emergency Medical Services. *EMS Guidance for Responding to Crashes and Fires Involving Electric and Hybrid-Electric Vehicles*. U.S. Department of Transportation.
+- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522). *Anti-Tampering and Defeat Device Prohibitions*. U.S. Environmental Protection Agency.
+- California Air Resources Board (CARB). *California Code of Regulations, Title 13 — Aftermarket Parts Executive Orders & Emissions Warranties*.
 
 ---
 
@@ -348,7 +350,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 ```
 
 - **Active Euro 7 Brake PM Limits (In force November 29, 2026 for new light-duty types):** **`7 mg/km`** (`PM10`) for ICE/HEV and **`3 mg/km`** for BEV, tested over the `303-event` WLTP Brake Cycle (`192 km`) with a **`0.15` UN GTR 24 friction-share factor** rewarding BEV regenerative braking—driving laser-clad nickel-free and nitrocarburized brake discs.
-- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, entering Euro 7 **June 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
+- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, with Euro 7 C1 tire type-approval applying **July 1, 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
 
 ### Structural Pack Insurance Crisis, Fire Safety & Critical Minerals
 - **Insurance & Write-Offs (2025–Early 2026 Snapshot):** ABI/Thatcham found **`22%`** of collision-damaged EVs sustain pack/housing contact. Because sealed CTP/CTC packs cost `$15,000–$30,000` (`£12k–£25k`) to swap, minor underbody dents frequently trigger total losses—contributing to Insurify's U.S. finding of **`+42%` higher EV insurance premiums** (`$3,159/yr` average vs. `$2,218/yr` ICE).
@@ -374,7 +376,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 
 #### Pattern 1: Advising an Apartment Renter Comparing an HEV, PHEV, and BEV
 - **Naive:** *"Buy a Plug-In Hybrid or BEV so you slash your fuel costs to `$0.03/mile` and eliminate emissions."*
-- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` raises BEV energy costs to `$0.12–$0.15/mile` (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
+- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` (at typical `3.0–3.8 mi/kWh` real-world efficiency) raises BEV energy costs to **`$0.12–$0.22/mile`** (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
 
 #### Pattern 2: Evaluating "Just Switch All Cars to Synthetic E-Fuels"
 - **Naive:** *"E-fuels burn cleanly in existing engines, so we can skip grid upgrades and keep manufacturing gas cars at the same energy cost."*
@@ -420,11 +422,14 @@ fields:
 - International Council on Clean Transportation (ICCT). (2024–2025). *A Global Comparison of the Life-Cycle Greenhouse Gas Emissions of Combustion Engine and Electric Passenger Cars* & *Real-World Usage of Plug-In Hybrid Vehicles* (with Fraunhofer ISI).
 - International Energy Agency (IEA). (2024–2025). *Global EV Outlook* & *Global Critical Minerals Outlook*.
 - Joint Research Centre (JRC), European Commission. *Well-to-Wheels Report (JEC WTW v5)* — E-Fuel, Hydrogen, and Direct Electrification Efficiency Benchmarks.
-- European Parliament & Council. *Regulation (EU) 2024/1257 (Euro 7)* & UN GTR No. 24 (Brake Particulate Emissions) / UNECE GRBP C1 Tire Abrasion Regulation.
+- European Parliament & Council. (2024). *Regulation (EU) 2024/1257 (Euro 7)* — Type-approval of motor vehicles regarding emissions and battery durability. Official Journal of the European Union.
+- UNECE WP.29. *UN Global Technical Regulation No. 24 (Laboratory Measurement of Brake Emissions for Light-Duty Vehicles)* and *GRBP Working Party on Noise and Tyres C1 Tire Abrasion Regulation*. United Nations Economic Commission for Europe.
 - ISO 15118. *Road vehicles — Vehicle to grid communication interface (Plug & Charge)*. International Organization for Standardization.
 - Peninsula Clean Energy / Stanford University. (2024–2025). *Residential Managed EV Charging Randomized Controlled Trial & PG&E Feeder Impact Analysis*.
-- Insurify (2026) & ABI / Thatcham Research (2025). *Electric Vehicle Insurance Severity and Battery Pack Collision Incidence Reports*.
-- NHTSA & EV Fire Safe. *Post-Flood Saltwater EV Thermal Runaway & Secondary Reignition Incident Studies*.
+- Insurify. (2026). *Electric Vehicle Auto Insurance Cost Analysis* (U.S. full-coverage premium comparison).
+- Association of British Insurers (ABI) & Thatcham Research. (2025). *Electric Vehicle Collision Battery Incidence and Repairability Assessment*.
+- NHTSA. *Post-Hurricane Ian Saltwater-Immersed Electric Vehicle Fire Incident Reviews*. U.S. Department of Transportation.
+- EV Fire Safe. *Global Passenger Electric Vehicle Battery Fire & Secondary Reignition Database*.
 
 ---
 
@@ -650,4 +655,5 @@ fields:
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.
 - FIA (Fédération Internationale de l'Automobile). *2026 Formula 1 Technical Regulations* (Power Unit & Energy Recovery) & *Appendix J Safety Cage/Seat/FHR Standards*.
 - SCCA (Sports Car Club of America). *General Competition Rules (GCR)* — Roll Cage Tubing & Scrutineering Specifications.
-- U.S. EPA & California Air Resources Board (CARB). *Clean Air Act Anti-Tampering Policy & Aftermarket Parts Executive Order Program*.
+- U.S. Environmental Protection Agency (EPA). *Clean Air Act Mobile Source Anti-Tampering and Defeat Device Enforcement Policy*.
+- California Air Resources Board (CARB). *Aftermarket, Performance, and Add-On Parts Executive Order (EO) Program*.

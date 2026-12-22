@@ -90,7 +90,7 @@ Mode `$06` exposes raw self-test values against pass/fail limits—catching bord
 |---|---|---|---|
 | **Heated O2 Sensor (B1S1)** | **`MID $01`** | Rich-to-lean response / switch rate | Spots lazy/contaminated O2 sensors before DTC sets |
 | **Catalyst Monitor (Bank 1)** | **`MID $21`** | Oxygen Storage Capacity (OSC) / switch ratio | Verifies catalyst repair after drive cycle |
-| **EVAP Leak Monitors** | **`MID $3A–$3D`** (`$3D` = `0.020"`) | Vacuum/pressure decay rate | Catches borderline pinhole leaks *(Note: `MID $31` is EGR Bank 1)* |
+| **EVAP Leak & Purge Monitors** | **`MID $39–$3D`** (`$39` = `0.150"` cap off; `$3A` = `0.090"`; `$3B` = `0.040"`; **`$3C` = `0.020"`**; **`$3D` = Purge Flow**) | Vacuum/pressure decay & purge flow rate | Catches borderline `0.020"` pinhole leaks & purge restrictions *(Note: `MID $31` is EGR Bank 1)* |
 | **Misfire Cylinder 1 Data** | **`MID $A2`** (`$A1` = General) | Per-cylinder crankshaft speed variation | Isolates intermittent under-load cylinder misfires |
 
 ### Non-Invasive Parasitic Draw (Fuse Millivolt-Drop Protocol)
@@ -217,9 +217,11 @@ fields:
 
 ## 10. Primary Anchor Bibliography
 
-- SAE J1979 / ISO 15031-5. *E/E Diagnostic Test Modes* (Global OBD-II Modes `$01`–`$0A`, including Mode `$06` Standardized CAN MIDs). SAE International.
-- ISO 6469-3:2021 & FMVSS 305 (49 CFR § 571.305). *Electrical Safety, Isolation Resistance, and HVIL Standards for Electrically Propelled Vehicles*.
-- Halderman, J. D. (2023). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.
+- SAE J1979. *E/E Diagnostic Test Modes* (Global OBD-II Modes `$01`–`$0A`, including Mode `$06` Standardized CAN MIDs). SAE International.
+- ISO 15031-5:2015. *Road vehicles — Communication between vehicle and external equipment for emissions-related diagnostics — Part 5: Emissions-related diagnostic services*. International Organization for Standardization.
+- ISO 6469-3:2021. *Electrically propelled road vehicles — Safety specifications — Part 3: Electrical safety*. International Organization for Standardization.
+- FMVSS No. 305 (49 CFR § 571.305). *Electric-Powered Vehicles: Electrolyte Spillage and Electrical Shock Protection*. National Highway Traffic Safety Administration.
+- Halderman, J. D. (2024; © 2025). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.
 - Robert Bosch GmbH. (2022). *Bosch Automotive Handbook* (11th ed. — Diagnostics, Sensors, and OBD). Wiley.
 - ASE (National Institute for Automotive Service Excellence). *L1 Advanced Engine Performance, L3 Light Duty Hybrid/Electric Vehicle, and xEV Electrical Safety Standards*.
 - Pico Technology / Automotive Oscilloscope Diagnostic Application Notes (Inductive Current Ramps, Relative Compression, CAN Bus & NVH FFT Analysis).

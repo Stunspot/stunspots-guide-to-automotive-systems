@@ -63,7 +63,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **Thermal Efficiency (`η_th`)** | `η_th = W_ind / Q_in` | Dimensionless | Fraction of input fuel heat converted into indicated cylinder work; sets base waste heat load. |
 | **Mechanical Efficiency (`η_m`)** | `η_m = BMEP / IMEP` | Dimensionless | Ratio of shaft output to indicated work; captures friction, pumping, and accessory losses. |
 | **Brake Thermal Efficiency (`η_b`)** | `η_b = η_th · η_m` | Dimensionless | Net shaft efficiency (~35–42% modern SI/hybrid; ~42–46% heavy CI). |
-| **BSFC** | `g / (kW·h)` | `[M·L⁻²·T²]` | Fuel mass consumed per unit brake work; lowest in mid-high load, low-mid RPM "efficiency island." |
+| **BSFC** | `g / (kW·h)` | `[L⁻²·T²]` | Fuel mass consumed per unit brake work (mass cancels: inverse of specific energy `[L²·T⁻²]`); lowest in mid-high load, low-mid RPM "efficiency island." |
 | **Air-Fuel Ratio (AFR) & Lambda (`λ`)** | `λ = AFR_actual / AFR_stoich` | Dimensionless | Gasoline stoich ~14.7:1 (`λ = 1.0`). Lean (`λ > 1`) elevates NOx; rich (`λ < 1`) cools combustion but creates CO/soot. |
 | **Compression / Expansion Ratio (`r_c`, `r_e`)** | `(V_d + V_c) / V_c` | Dimensionless | Higher `r_c` raises efficiency but narrows SI knock margin; Atkinson/Miller uses `r_e > r_c` for extra expansion work. |
 | **Volumetric Efficiency (`η_v`)** | `m_dot_air / (ρ_air · V_dot_disp)` | Dimensionless | Breathing effectiveness; limits naturally aspirated peak torque; forced induction drives `η_v > 1.0`. |
@@ -81,7 +81,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **SOC / SOH / C-Rate** | `%`; `%`; `h⁻¹` (`I / C_nom`) | Dimensionless; `[T⁻¹]` | SOC sets available power/regen; SOH tracks irreversible fade; C-rate drives quadratic `I²·R` cell Joule heating. |
 | **Inverter Phase Current (`I_RMS`)** | Amperes (`A`) | `[I]` | Directly drives electromagnetic motor torque below base speed. |
 | **Motor Base Speed & Field Weakening** | RPM (`[T⁻¹]`); `i_d` (`[I]`) | `[T⁻¹]`; `[I]` | Speed where back-EMF matches bus voltage; above base speed, negative `i_d` weakens flux to trade torque for speed. |
-| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[M·L²·T⁻³·I⁻²·V⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100: `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
+| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[I⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100 (`(V/I)/V = 1/I`): `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
 
 ---
 

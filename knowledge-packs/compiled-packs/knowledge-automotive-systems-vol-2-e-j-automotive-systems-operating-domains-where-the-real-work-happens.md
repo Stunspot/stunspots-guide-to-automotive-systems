@@ -4,7 +4,7 @@ Operating domains of *Stunspot's Guide to Automotive Systems* (v1.1): propulsion
 
 > **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
 
-## Contents
+**Contents**
 
 - [E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic)
 - [F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel)
@@ -80,7 +80,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **Thermal Efficiency (`η_th`)** | `η_th = W_ind / Q_in` | Dimensionless | Fraction of input fuel heat converted into indicated cylinder work; sets base waste heat load. |
 | **Mechanical Efficiency (`η_m`)** | `η_m = BMEP / IMEP` | Dimensionless | Ratio of shaft output to indicated work; captures friction, pumping, and accessory losses. |
 | **Brake Thermal Efficiency (`η_b`)** | `η_b = η_th · η_m` | Dimensionless | Net shaft efficiency (~35–42% modern SI/hybrid; ~42–46% heavy CI). |
-| **BSFC** | `g / (kW·h)` | `[M·L⁻²·T²]` | Fuel mass consumed per unit brake work; lowest in mid-high load, low-mid RPM "efficiency island." |
+| **BSFC** | `g / (kW·h)` | `[L⁻²·T²]` | Fuel mass consumed per unit brake work (mass cancels: inverse of specific energy `[L²·T⁻²]`); lowest in mid-high load, low-mid RPM "efficiency island." |
 | **Air-Fuel Ratio (AFR) & Lambda (`λ`)** | `λ = AFR_actual / AFR_stoich` | Dimensionless | Gasoline stoich ~14.7:1 (`λ = 1.0`). Lean (`λ > 1`) elevates NOx; rich (`λ < 1`) cools combustion but creates CO/soot. |
 | **Compression / Expansion Ratio (`r_c`, `r_e`)** | `(V_d + V_c) / V_c` | Dimensionless | Higher `r_c` raises efficiency but narrows SI knock margin; Atkinson/Miller uses `r_e > r_c` for extra expansion work. |
 | **Volumetric Efficiency (`η_v`)** | `m_dot_air / (ρ_air · V_dot_disp)` | Dimensionless | Breathing effectiveness; limits naturally aspirated peak torque; forced induction drives `η_v > 1.0`. |
@@ -98,7 +98,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **SOC / SOH / C-Rate** | `%`; `%`; `h⁻¹` (`I / C_nom`) | Dimensionless; `[T⁻¹]` | SOC sets available power/regen; SOH tracks irreversible fade; C-rate drives quadratic `I²·R` cell Joule heating. |
 | **Inverter Phase Current (`I_RMS`)** | Amperes (`A`) | `[I]` | Directly drives electromagnetic motor torque below base speed. |
 | **Motor Base Speed & Field Weakening** | RPM (`[T⁻¹]`); `i_d` (`[I]`) | `[T⁻¹]`; `[I]` | Speed where back-EMF matches bus voltage; above base speed, negative `i_d` weakens flux to trade torque for speed. |
-| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[M·L²·T⁻³·I⁻²·V⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100: `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
+| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[I⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100 (`(V/I)/V = 1/I`): `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
 
 ---
 
@@ -670,7 +670,7 @@ fields:
 ## 11. Primary Anchor Bibliography
 
 - Milliken, W. F., & Milliken, D. L. (1995). *Race Car Vehicle Dynamics*. SAE International.
-- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (2nd ed.). SAE International.
+- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (Rev. ed.). SAE International.
 - Pacejka, H. B. (2012). *Tire and Vehicle Dynamics* (3rd ed.). Butterworth-Heinemann.
 - Wong, J. Y. (2022). *Theory of Ground Vehicles* (5th ed.). Wiley.
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.
@@ -909,7 +909,8 @@ fields:
 - SAE J941. *Motor Vehicle Drivers' Eye Locations*. SAE International.
 - SAE J287. *Driver Hand Control Reach*. SAE International.
 - SAE J1050. *Describing and Measuring the Driver's Field of View*. SAE International.
-- SAE J4002 / VDA 304. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination*. SAE International.
+- SAE J4002. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination — Auditing Vehicle Seats*. SAE International.
+- VDA 304. *H-Point Determination and Seat Measurement Procedure*. Verband der Automobilindustrie (VDA).
 - SAE J2412 & SAE J2020. *Accelerated Exposure of Automotive Interior/Exterior Trim Components*. SAE International.
 - NHTSA. (2013; updates through 2016). *Visual-Manual NHTSA Driver Distraction Guidelines for In-Vehicle Electronic Devices* (Docket No. NHTSA-2010-0053). U.S. Department of Transportation.
 - Euro NCAP. (2024–2026). *2026 Assessment Protocols — Safe Driving & Human-Machine Interface Physical Control Criteria*. European New Car Assessment Programme.
@@ -1191,7 +1192,7 @@ fields:
 - IEEE 802.3bw (`100BASE-T1`), 802.3bp (`1000BASE-T1`), & 802.3cg (`10BASE-T1S`). *Automotive Ethernet Physical Layer Specifications*. IEEE Standards Association.
 - AUTOSAR. *SOME/IP Protocol Specification*. AUTOSAR Consortium.
 - Robert Bosch GmbH. (2022). *Bosch Automotive Handbook* (11th ed.). Wiley.
-- Halderman, J. D. (2023). *Automotive Electricity and Electronics* (6th ed.). Pearson.
+- Halderman, J. D. (2020; © 2021). *Automotive Electricity and Electronics* (6th ed.). Pearson.
 
 ---
 
@@ -1257,7 +1258,7 @@ Primary Structural & Mechanical Process Families:
 - **Hot Stamping / Press Hardening (`22MnB5`, `30MnB5`, `37MnB5`):** Al-Si pre-coated boron steel heated to `~900 °C` (austenite, zero springback) and die-quenched at **`> 27–50 °C/s`** into fully martensitic **`1,500–2,000 MPa`** UTS pillars/roof rails. **Soft-Cell dies** insulate local zones to stay ductile for crash folding.
 - **HPDC & Gigacasting Trade-Offs:** `6,000–9,000+ ton` presses (`> 90,000 kN`) inject `> 200 kg` of proprietary heat-treatment-free Al-Si-Mg alloy (heat-treating 1.5 m+ castings causes severe warpage).
   - *Factory Gains:* Eliminates dozens of stamped parts, ~100+ spot welds, and multi-part weld stack-up distortion; cuts body-shop footprint (~47% in studies), labor, and sheet offal scrap (`4–8%` remeltable runners vs. `18–24%` stamping scrap).
-  - *Process & Field Costs:* Introduces gas/shrinkage porosity risk (mitigated via vacuum venting + X-ray/CT inspection), **shorter die life (`~100,000` shots vs. `> 500,000` for mild-steel stamping dies)**, high press CAPEX, and strict field repair limits (cannot be conventionally straightened or fusion-welded; requires OEM-certified bolted/bonded sectioning or full replacement—see Thatcham data in Reports A & J).
+  - *Process & Field Costs:* Introduces gas/shrinkage porosity risk (mitigated via vacuum venting + X-ray/CT inspection), **shorter die life (`~100,000` shots vs. `> 500,000` for mild-steel stamping dies)**, high press CAPEX, and strict field repair boundaries (cannot be conventionally straightened or blindly fusion-welded; restricted to OEM-zoned procedures—limited MIG welding only in designated low-stress zones or `<= 30 mm` with reinforcement plates in restricted zones, zero welding in high-stress suspension mounts, plus OEM bolted/bonded sectioning or full casting replacement—see Reports A, J, and K).
 - **Forging vs. Machining Grain Flow:** Forging aligns crystalline grain continuously along component contours and heals ingot voids, delivering far higher fatigue endurance on crankshafts, rods, and knuckles than cut-grain machined bar stock or isotropic castings.
 
 ### Mixed-Material Joining & Structural Material Matrix
@@ -1268,7 +1269,7 @@ Primary Structural & Mechanical Process Families:
 | **UHSS (`DP` / `MS`)** | `600–1,700 MPa` UTS | Severe springback; adaptive RSW current profiles | Faster die wear; heat-sensitive in collision repair |
 | **Boron PHS (`22MnB5`)** | `1,500–2,000 MPa` quenched | Formed at `900 °C`; laser / mechanical joining | High furnace CAPEX; **zero field straightening—replace only** |
 | **Aluminum Sheet (`5xxx`/`6xxx`)** | `150–300 MPa`, low mass | Grain-direction tear risk; requires **SPR**, **FDS**, or laser + epoxy isolation | High raw/tooling cost; galvanic isolation required against steel |
-| **Cast Aluminum (`Al-Si-Mg`)** | `180–280 MPa`, high integration | HPDC vacuum control against porosity; no fusion weld repair | Giga Press CAPEX, `~100k` die life; bolted/bonded section or replace |
+| **Cast Aluminum (`Al-Si-Mg`)** | `180–280 MPa`, high integration | HPDC vacuum control against porosity; welding strictly OEM-zoned only | Giga Press CAPEX, `~100k` die life; zone-limited weld, bonded section, or replace |
 | **Magnesium (`AZ91D`/`AM60B`)** | `~1.8 g/cm³` (33% lighter than Al) | Thixomolding/warm HPDC; galvanic fastener isolation | Chip flammability hazard in grinding; concentrated raw supply |
 
 - **Joining Quality Controls:** RSW (ultrasonic weld checks + destructive chisel peel), Laser welding (optical melt-pool tracking), Structural adhesives (bead-width vision + oil-free cure), Self-Piercing Rivets / SPR (set height + force-displacement), Flow-Drill Screws / FDS (spindle force/torque profiles).
@@ -1531,9 +1532,9 @@ Refund_net = (Down_Payment + Monthly_Payments_Made + Collateral_Taxes_and_Fees +
 ```
 
 **Worked Example:** Purchase price `$38,500`; first steering-defect repair attempt at `6,200 miles`; buyer paid `$4,000` down, `$9,100` in monthly payments, `$3,775` in collateral taxes & registration fees, and `$340` in defect-related towing:
-1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,988.33`
+1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,989.17`
 2. `Total Cash Contributed = $4,000 + $9,100 + $3,775 + $340 = $17,215.00`
-3. `Refund_net to Consumer = $17,215.00 − $1,988.33 = $15,226.67` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
+3. `Refund_net to Consumer = $17,215.00 − $1,989.17 = $15,225.83` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
 
 ### Financing & Lease Mathematics (Money Factor & F&I Markups)
 - **Money Factor Conversion:** `APR (%) = MF × 2,400`  *(e.g., `MF = 0.00250` equals `6.0% APR`)*.
@@ -1591,7 +1592,7 @@ While broad market activity cooled (Hagerty Market Rating `~59.01`), collector p
 
 #### Pattern 2: Evaluating a Rebuilt-Title Used EV Priced 25% Below Market
 - **Naive:** *"A 25% discount on a rebuilt-title EV is a steal if it drives straight and charges."*
-- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount is *below* the standard `20–40%` rebuilt-title liquidity penalty before accounting for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes *before* making an offer."*
+- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount sits at the shallow end of the standard `20–40%` rebuilt-title liquidity penalty, leaving zero margin for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes **before** making an offer."*
 
 ---
 

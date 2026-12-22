@@ -37,7 +37,7 @@ Postwar highway expansion and higher-octane military-derived aviation fuels enab
 | Parameter | Outgoing Cadillac Flathead V8 | 1949 Cadillac 331 OHV V8 | Physical & Performance Consequence |
 |---|---|---|---|
 | **Valvetrain** | In-block L-head | Overhead Valve (OHV), wedge chambers | Superior volumetric breathing; structured for future high compression (7.5:1 launch, block built for up to 12:1). |
-| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,815 fpm @ 3,000 rpm, slashing friction and wear. |
+| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,812.5 fpm @ 3,000 rpm, slashing friction and wear. |
 | **Piston & Block** | Full-skirt pistons, ~860 lb | Scalloped "slipper" pistons, stiff 5-main block, ~663 lb | Nearly 200 lb lighter with higher BMEP (~142 psi) and peak output (160 hp vs. 150 hp). |
 
 ### Sloan, Harley Earl, and Dynamic Obsolescence
@@ -122,7 +122,7 @@ Today's transition mirrors earlier paradigm breaks with a new twist: **software-
 
 #### Pattern 2: Explaining Why 1970s Horsepower Collapsed Overnight
 - **Naive:** *"Between 1971 and 1972, emissions controls instantly destroyed 30% of every American V8's real power."*
-- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut *advertised* ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
+- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut **advertised** ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
 
 ---
 

@@ -41,7 +41,7 @@ Reports K–M cover the pressures that reshape the vehicle beyond baseline stree
 
 ### Volume 4 — Diagnosis and Unified Execution: N–O
 
-The final reports convert the entire canon into judgment (`N-DFM` + Report O Unified Execution). They distinguish symptoms from causes, codes from diagnoses, and advice from field artifacts—binding all 15 Canon IDs into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 ready-to-use field templates.
+The final reports convert the entire canon into judgment (`N-DFM` + Report O Unified Execution). They distinguish symptoms from causes, codes from diagnoses, and advice from field artifacts—binding all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 ready-to-use field templates.
 
 ---
 

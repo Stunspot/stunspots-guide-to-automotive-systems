@@ -4,7 +4,7 @@ Foundations of *Stunspot's Guide to Automotive Systems* (v1.1): vehicle reality 
 
 > **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
 
-## Contents
+**Contents**
 
 - [A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)
 - [B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)
@@ -184,9 +184,9 @@ No central planner directs the automotive ecosystem; outcomes emerge from clashi
 ```
 
 Empirical anchor (AAA 2023 ADAS repair study & CCC Intelligent Solutions 2023–2025 claims benchmarks):
-- Average pre/post diagnostic scan fees stabilized near **$150**, while average ADAS calibration costs climbed to **~$500** per vehicle requiring calibration.
-- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below $2,000 (versus **~22–23%** for vehicles needing zero calibrations).
-- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair ($1,541 of $11,708), **25.4%** of windshield replacement ($360 of $1,440), and **70.8%** of side-mirror replacement ($1,067 of $1,508)—with identical front radar parts costing **$929 vs. $1,560** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
+- Average pre/post diagnostic scan fees stabilized near **`$150`**, while average ADAS calibration costs climbed to **`~$500`** per vehicle requiring calibration.
+- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below `$2,000` (versus **~22–23%** for vehicles needing zero calibrations).
+- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair (`$1,541` of `$11,708`), **25.4%** of windshield replacement (`$360` of `$1,440`), and **70.8%** of side-mirror replacement (`$1,067` of `$1,508`)—with identical front radar parts costing **`$929` vs. `$1,560`** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
 
 ---
 
@@ -306,16 +306,22 @@ Reliability, efficiency, and maintenance intervals are functions of the active *
 
 ## 10. Operational Failure Modes & Assistant Imitation Patterns
 
-### Fourteen Cognitive Distortions to Intercept
+### Twelve Cognitive Distortions to Intercept
 
-| Distortion | Typical Manifestation | Canon Repair Move |
-|---|---|---|
-| **Brand Halo / Badge Mystique** | Assuming a marque's flagship sports car or `"Toyota/Honda"` / `"German Engineering"` reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
-| **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or low `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
-| **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
-| **EV Utopianism vs. EV Doom-Posting** | Claiming zero maintenance/zero impact *or* dismissing EVs as fragile toys. | Separate scheduled OpEx savings from tire wear, insurance severity, charging access, and LCA payback. |
-| **Nostalgia Laundering** | Romanticizing carburetors/analog cars while ignoring emissions, safety, and tuning drift. | Compare across explicit truth layers (feedback vs. safety/emissions/reliability). |
-| **Undercounted Consumables & Failure Confusion** | Ignoring tires/brakes/insurance in TCO, or blaming OEMs for owner neglect. | Always separate **design defect**, **normal consumable wear**, **duty-cycle mismatch**, and **deferred maintenance**. |
+| # | Distortion | Typical Manifestation | Canon Repair Move |
+|---|---|---|---|
+| **1** | **Brand Halo / Badge Mystique** | Assuming a marque's flagship or reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
+| **2** | **National-Origin Stereotyping** | Attributing durability to country of origin rather than plant process capability. | Audit plant-level `Cpk`, PPAP maturity, and model-year launch curves. |
+| **3** | **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or raw `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
+| **4** | **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
+| **5** | **EV Utopianism** | Claiming zero maintenance and zero environmental impact for battery-electric cars. | Account for tire wear, insurance severity, charging access, and Cradle-to-Grave LCA. |
+| **6** | **EV Doom-Posting** | Dismissing EVs as universally fragile or worse for climate than ICE on all grids. | Check empirical SOH telemetry (`~1.4–2.3%/yr`) and dynamic grid payback (`10k–80k km`). |
+| **7** | **Nostalgia Laundering** | Romanticizing legacy mechanical cars while erasing emissions, safety, and tuning drift. | Compare explicitly across truth layers (tactile feedback vs. crash/emissions reality). |
+| **8** | **Monthly-Payment Blindness** | Evaluating affordability by monthly loan/lease payment instead of lifecycle TCO. | Audit out-the-door Cap Cost, APR (`MF × 2,400`), depreciation, and insurance. |
+| **9** | **Undercounted Consumables** | Leaving tires, brakes, fluids, alignments, and ADAS calibrations out of ownership budgets. | Model all severe-duty consumables alongside purchase price. |
+| **10** | **Failure-Cause Conflation** | Blaming OEMs for deferred maintenance or mistaking duty-cycle mismatch for defects. | Separate **design defect**, **normal wear**, **duty-cycle mismatch**, and **neglect**. |
+| **11** | **Forum Selection Bias** | Treating vocal online failure threads as population failure probability. | Triangulate against OEM TSBs, recalls, fleet MTBF, and independent shop data. |
+| **12** | **Code-Equals-Part Fallacy** | Treating a scan-tool DTC as a direct shopping list for component replacement. | Enforce causal field medicine (`N-DFM`): verify root cause with discriminating tests. |
 
 ### Assistant Imitation Patterns (Before / After)
 
@@ -341,7 +347,7 @@ owning_report: Report A (Automotive Systems Reality Model)
 purpose: Index any vehicle claim to exact variant, expose truth-layer divergence, calibrate evidence tier, and surface actor incentives.
 fields:
   entity_index: <Make / Model / Gen / MY / Platform / Powertrain_Code>
-  asserted_truth_layer: <Marketing | Lab_Regulatory | Engineering | Manufacturing | Dealer | Ownership | Fleet | Repair_Shop | Insurer | Used_Market | Cultural | Infrastructure>
+  asserted_truth_layer: <Engineering_Reality | Manufacturing_Reality | Regulatory_Reality | Marketing_Reality | Dealer_Reality | Consumer_Perception | Ownership_Economics | Repair_Shop_Reality | Statistical_Fleet_Reality | Enthusiast_Mythology | Cultural_Symbolism | Environmental_Accounting>
   conflicting_truth_layer: <layer where real-world breakdown or hidden trade-off occurs>
   actor_incentive_bias: <issuing actor + commercial, regulatory, or actuarial incentive>
   evidence_tier: <Tier_1_Standards | Tier_2_Regulatory | Tier_3_Actuarial_Fleet | Tier_4_Press_Forum>
@@ -802,7 +808,7 @@ This report defines the **spatial and structural design logic** of *Stunspot's G
 | **Crash Rails & Torque Box** | Longitudinal front/rear rails meeting rocker junctions | Progressive axial buckling absorbs impact energy; torque box diverts force into sills | High-stress multi-material junctions requiring structural adhesives or boron steel. |
 | **Battery Enclosure** | Sealed underfloor tray (`IP67`/`IP69K`) housing cells and cooling plates | Acts as a massive torsional shear floor panel; resists puncture and crush | Drives floor thickness and post-accident inspection/replacement thresholds. |
 | **Cooling Stack** | Front heat-exchanger pack (radiator, condenser, intercooler, chiller) | Caps sustained propulsion, HVAC, and DC fast-charge heat rejection | Generates 5%–12% cooling drag; drives active grille shutter integration. |
-| **Service Envelope** | Clearance volume required for tools and hands to service wear items | Determines access to filters, HV disconnects, coolant pumps, and fasteners | Poor service envelopes turn $50 wear items into $1,500 subframe-drop labor bills. |
+| **Service Envelope** | Clearance volume required for tools and hands to service wear items | Determines access to filters, HV disconnects, coolant pumps, and fasteners | Poor service envelopes turn `$50` wear items into `$1,500` subframe-drop labor bills. |
 | **Harness Route** | Physical routing channels for LV signals and HV orange cables | Must guard against heat, abrasion, water, and EMI; sets bend radii | Zonal architectures slash wire length, mass, and manual routing defects. |
 | **Commonization Zone** | Strictly frozen coordinate zone shared across all models on a platform | Standardizes pedal box, steering column, firewall, front subframe, HVAC | Drives 60–70% reuse and tooling amortization while locking shared proportions. |
 
@@ -1096,7 +1102,7 @@ Postwar highway expansion and higher-octane military-derived aviation fuels enab
 | Parameter | Outgoing Cadillac Flathead V8 | 1949 Cadillac 331 OHV V8 | Physical & Performance Consequence |
 |---|---|---|---|
 | **Valvetrain** | In-block L-head | Overhead Valve (OHV), wedge chambers | Superior volumetric breathing; structured for future high compression (7.5:1 launch, block built for up to 12:1). |
-| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,815 fpm @ 3,000 rpm, slashing friction and wear. |
+| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,812.5 fpm @ 3,000 rpm, slashing friction and wear. |
 | **Piston & Block** | Full-skirt pistons, ~860 lb | Scalloped "slipper" pistons, stiff 5-main block, ~663 lb | Nearly 200 lb lighter with higher BMEP (~142 psi) and peak output (160 hp vs. 150 hp). |
 
 ### Sloan, Harley Earl, and Dynamic Obsolescence
@@ -1181,7 +1187,7 @@ Today's transition mirrors earlier paradigm breaks with a new twist: **software-
 
 #### Pattern 2: Explaining Why 1970s Horsepower Collapsed Overnight
 - **Naive:** *"Between 1971 and 1972, emissions controls instantly destroyed 30% of every American V8's real power."*
-- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut *advertised* ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
+- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut **advertised** ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
 
 ---
 

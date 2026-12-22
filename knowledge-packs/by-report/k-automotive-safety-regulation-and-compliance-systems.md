@@ -27,7 +27,7 @@ This report opens **Volume 3** of *Stunspot's Guide to Automotive Systems* (**Re
 |---|---|---|
 | **Crashworthiness & Restraints** | **Crashworthiness**, **Survivable Space**, **Crash Pulse `a(t)`**, **Crumple Zone**, **Load Path**, **Pretensioner**, **Load Limiter (`~4 kN`)**, **Airbag**, **Ejection Mitigation**, **Compatibility**, **Pedestrian Protection (UNECE R127)**, **AVAS** (`<= 20 km/h` UNECE R138; `<= 30 km/h` / `18.6 mph` US FMVSS 141) | Progressive deformation lowers `a_avg = Δv / Δt`; tall heavy SUVs can override sedan load paths; pyrotechnic active hoods lift ~10 cm to create head-impact clearance above hard engine blocks. |
 | **Certification & Ratings** | **Homologation**, **Self-Certification (US FMVSS/EPA)** vs. **Type Approval (EU/UNECE)**, **Conformity of Production**, **NCAP / IIHS Ratings**, **RXSWIN (UNECE R156)** | US relies on manufacturer certification backed by post-market NHTSA audits and mandatory recalls; EU requires pre-market third-party witnessed testing and software-version tracking (`RX79`, etc.). |
-| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering automatic state inspection rejection (e.g., Illinois allows at most 1 incomplete monitor on 1996+ cars, never the catalyst). |
+| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering state inspection rejection (e.g., under **35 Ill. Adm. Code 276.209**, Illinois allows up to **2** incomplete monitors on MY 1996–2000 and **1** on MY 2001+, with catalyst readiness mandatory specifically on a retest following a `P0420–P0439` failure). |
 | **Field Actions & Liability** | **Safety Recall (49 U.S.C. § 30118)**, **Emissions Recall**, **TSB**, **Service Campaign**, **Warranty Extension**, **Lemon Law**, **Design Defect (RAD)**, **Manufacturing Defect**, **Failure to Warn**, **ODI PE / EA / RQ / DP** | Safety/emissions recalls are 100% OEM-funded regardless of age; TSBs are non-safety advisories paid by the owner once out of warranty. |
 
 ---
@@ -44,7 +44,7 @@ Energy Absorbed:      Low-Mid              High               Zero Intrusion Tar
 ```
 
 - **Biomechanical Injury Thresholds:**
-  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing caps **`HIC_15 <= 1,000`**.
+  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing mandates **`HIC <= 1,000`** over at least two-thirds (`>= 2/3`) of the combined test area and **`HIC <= 1,700`** over the remaining third (`<= 1/3`).
   - **Chest Deflection & Femur Load:** Measure ribcage compression and axial thigh loading inside crash test dummies.
 
 ### Global Crash Evaluation Matrix
@@ -125,10 +125,10 @@ OEM/NHTSA; 100% OEM  EPA/CARB; 100% OEM      State Statute; Buyback
 ```
 
 ### Repairability Governance, Liability, and Compliance Drift
-- **Giga-Casting & Structural Pack Zones:** OEM guidelines divide castings into discrete repair zones:
-  - *Outer Tabs:* Cold-straighten or weld tab if broken.
-  - *Low-Stress Green Zone:* Approved crack welding up to ~`50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads ensuring exact bond-line thickness).
-  - *Mid-Stress Zone:* Strict weld ceiling (`<= 30 mm`) or backing plate (`30–50 mm`).
+- **Giga-Casting & Structural Pack Zones:** OEM structural casting guidelines (e.g., Tesla rear casting procedures) divide castings into discrete repair zones:
+  - *Outer Protruding Tabs:* Cold-straighten or weld tab per OEM procedure.
+  - *Low-Stress Green Zone:* OEM-controlled MIG crack welding permitted up to `50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads for OEM-approved sectioning).
+  - *Restricted / Mid-Stress Zone:* Strictly capped at `<= 30 mm` cracks **with** an OEM reinforcement plate (cracks `> 30 mm` prohibit weld repair and require casting replacement).
   - *High-Stress / Suspension Mount Red Zone:* **Zero repair permitted—full casting replacement required.**
   - *Structural Battery Enclosures:* Minor underbody dents trigger 3D frame metrology and thermal inspection; unapproved internal cell repair forces `$12,000–$25,000` full pack replacements and insurance total losses.
 - **Product Liability Triad:** **Design Defect** (proving a feasible Reasonable Alternative Design, e.g., camera+radar fusion), **Manufacturing Defect** (departure from OEM spec, e.g., missed adhesive bead), and **Failure to Warn** (overclaiming "hands-free" autonomy while burying supervision limits).
@@ -197,5 +197,7 @@ fields:
 - UNECE Regulations No. 48/149 (Lighting), No. 127 (Pedestrian Safety), No. 138 (AVAS), No. 155 (CSMS), and No. 156 (SUMS / RXSWIN). United Nations Economic Commission for Europe.
 - IIHS (Insurance Institute for Highway Safety). (2022–2024). *Updated Moderate Overlap Frontal Crashworthiness Protocol & Rear-Seat Chest Index*.
 - Euro NCAP. (2024–2026). *Assessment Protocols — Vulnerable Road Users & Safety Assist*.
-- NFPA (National Fire Protection Association) & NHTSA EMS. *Alternative Fuel Vehicles Safety Training & Emergency Field Guidance for EV High-Voltage Battery Fires*.
-- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522) & California Code of Regulations Title 13 (CARB Executive Orders & Emissions Warranties).
+- NFPA (National Fire Protection Association). *Alternative Fuel Vehicles Safety Training Program* (Electric Vehicle High-Voltage Battery Fire Guidance).
+- NHTSA Office of Emergency Medical Services. *EMS Guidance for Responding to Crashes and Fires Involving Electric and Hybrid-Electric Vehicles*. U.S. Department of Transportation.
+- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522). *Anti-Tampering and Defeat Device Prohibitions*. U.S. Environmental Protection Agency.
+- California Air Resources Board (CARB). *California Code of Regulations, Title 13 — Aftermarket Parts Executive Orders & Emissions Warranties*.

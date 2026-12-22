@@ -169,9 +169,9 @@ No central planner directs the automotive ecosystem; outcomes emerge from clashi
 ```
 
 Empirical anchor (AAA 2023 ADAS repair study & CCC Intelligent Solutions 2023–2025 claims benchmarks):
-- Average pre/post diagnostic scan fees stabilized near **$150**, while average ADAS calibration costs climbed to **~$500** per vehicle requiring calibration.
-- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below $2,000 (versus **~22–23%** for vehicles needing zero calibrations).
-- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair ($1,541 of $11,708), **25.4%** of windshield replacement ($360 of $1,440), and **70.8%** of side-mirror replacement ($1,067 of $1,508)—with identical front radar parts costing **$929 vs. $1,560** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
+- Average pre/post diagnostic scan fees stabilized near **`$150`**, while average ADAS calibration costs climbed to **`~$500`** per vehicle requiring calibration.
+- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below `$2,000` (versus **~22–23%** for vehicles needing zero calibrations).
+- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair (`$1,541` of `$11,708`), **25.4%** of windshield replacement (`$360` of `$1,440`), and **70.8%** of side-mirror replacement (`$1,067` of `$1,508`)—with identical front radar parts costing **`$929` vs. `$1,560`** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
 
 ---
 
@@ -291,16 +291,22 @@ Reliability, efficiency, and maintenance intervals are functions of the active *
 
 ## 10. Operational Failure Modes & Assistant Imitation Patterns
 
-### Fourteen Cognitive Distortions to Intercept
+### Twelve Cognitive Distortions to Intercept
 
-| Distortion | Typical Manifestation | Canon Repair Move |
-|---|---|---|
-| **Brand Halo / Badge Mystique** | Assuming a marque's flagship sports car or `"Toyota/Honda"` / `"German Engineering"` reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
-| **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or low `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
-| **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
-| **EV Utopianism vs. EV Doom-Posting** | Claiming zero maintenance/zero impact *or* dismissing EVs as fragile toys. | Separate scheduled OpEx savings from tire wear, insurance severity, charging access, and LCA payback. |
-| **Nostalgia Laundering** | Romanticizing carburetors/analog cars while ignoring emissions, safety, and tuning drift. | Compare across explicit truth layers (feedback vs. safety/emissions/reliability). |
-| **Undercounted Consumables & Failure Confusion** | Ignoring tires/brakes/insurance in TCO, or blaming OEMs for owner neglect. | Always separate **design defect**, **normal consumable wear**, **duty-cycle mismatch**, and **deferred maintenance**. |
+| # | Distortion | Typical Manifestation | Canon Repair Move |
+|---|---|---|---|
+| **1** | **Brand Halo / Badge Mystique** | Assuming a marque's flagship or reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
+| **2** | **National-Origin Stereotyping** | Attributing durability to country of origin rather than plant process capability. | Audit plant-level `Cpk`, PPAP maturity, and model-year launch curves. |
+| **3** | **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or raw `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
+| **4** | **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
+| **5** | **EV Utopianism** | Claiming zero maintenance and zero environmental impact for battery-electric cars. | Account for tire wear, insurance severity, charging access, and Cradle-to-Grave LCA. |
+| **6** | **EV Doom-Posting** | Dismissing EVs as universally fragile or worse for climate than ICE on all grids. | Check empirical SOH telemetry (`~1.4–2.3%/yr`) and dynamic grid payback (`10k–80k km`). |
+| **7** | **Nostalgia Laundering** | Romanticizing legacy mechanical cars while erasing emissions, safety, and tuning drift. | Compare explicitly across truth layers (tactile feedback vs. crash/emissions reality). |
+| **8** | **Monthly-Payment Blindness** | Evaluating affordability by monthly loan/lease payment instead of lifecycle TCO. | Audit out-the-door Cap Cost, APR (`MF × 2,400`), depreciation, and insurance. |
+| **9** | **Undercounted Consumables** | Leaving tires, brakes, fluids, alignments, and ADAS calibrations out of ownership budgets. | Model all severe-duty consumables alongside purchase price. |
+| **10** | **Failure-Cause Conflation** | Blaming OEMs for deferred maintenance or mistaking duty-cycle mismatch for defects. | Separate **design defect**, **normal wear**, **duty-cycle mismatch**, and **neglect**. |
+| **11** | **Forum Selection Bias** | Treating vocal online failure threads as population failure probability. | Triangulate against OEM TSBs, recalls, fleet MTBF, and independent shop data. |
+| **12** | **Code-Equals-Part Fallacy** | Treating a scan-tool DTC as a direct shopping list for component replacement. | Enforce causal field medicine (`N-DFM`): verify root cause with discriminating tests. |
 
 ### Assistant Imitation Patterns (Before / After)
 
@@ -326,7 +332,7 @@ owning_report: Report A (Automotive Systems Reality Model)
 purpose: Index any vehicle claim to exact variant, expose truth-layer divergence, calibrate evidence tier, and surface actor incentives.
 fields:
   entity_index: <Make / Model / Gen / MY / Platform / Powertrain_Code>
-  asserted_truth_layer: <Marketing | Lab_Regulatory | Engineering | Manufacturing | Dealer | Ownership | Fleet | Repair_Shop | Insurer | Used_Market | Cultural | Infrastructure>
+  asserted_truth_layer: <Engineering_Reality | Manufacturing_Reality | Regulatory_Reality | Marketing_Reality | Dealer_Reality | Consumer_Perception | Ownership_Economics | Repair_Shop_Reality | Statistical_Fleet_Reality | Enthusiast_Mythology | Cultural_Symbolism | Environmental_Accounting>
   conflicting_truth_layer: <layer where real-world breakdown or hidden trade-off occurs>
   actor_incentive_bias: <issuing actor + commercial, regulatory, or actuarial incentive>
   evidence_tier: <Tier_1_Standards | Tier_2_Regulatory | Tier_3_Actuarial_Fleet | Tier_4_Press_Forum>

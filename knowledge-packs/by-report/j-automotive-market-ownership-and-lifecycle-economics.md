@@ -102,9 +102,9 @@ Refund_net = (Down_Payment + Monthly_Payments_Made + Collateral_Taxes_and_Fees +
 ```
 
 **Worked Example:** Purchase price `$38,500`; first steering-defect repair attempt at `6,200 miles`; buyer paid `$4,000` down, `$9,100` in monthly payments, `$3,775` in collateral taxes & registration fees, and `$340` in defect-related towing:
-1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,988.33`
+1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,989.17`
 2. `Total Cash Contributed = $4,000 + $9,100 + $3,775 + $340 = $17,215.00`
-3. `Refund_net to Consumer = $17,215.00 − $1,988.33 = $15,226.67` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
+3. `Refund_net to Consumer = $17,215.00 − $1,989.17 = $15,225.83` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
 
 ### Financing & Lease Mathematics (Money Factor & F&I Markups)
 - **Money Factor Conversion:** `APR (%) = MF × 2,400`  *(e.g., `MF = 0.00250` equals `6.0% APR`)*.
@@ -162,7 +162,7 @@ While broad market activity cooled (Hagerty Market Rating `~59.01`), collector p
 
 #### Pattern 2: Evaluating a Rebuilt-Title Used EV Priced 25% Below Market
 - **Naive:** *"A 25% discount on a rebuilt-title EV is a steal if it drives straight and charges."*
-- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount is *below* the standard `20–40%` rebuilt-title liquidity penalty before accounting for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes *before* making an offer."*
+- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount sits at the shallow end of the standard `20–40%` rebuilt-title liquidity penalty, leaving zero margin for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes **before** making an offer."*
 
 ---
 

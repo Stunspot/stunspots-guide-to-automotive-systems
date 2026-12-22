@@ -130,7 +130,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 ```
 
 - **Active Euro 7 Brake PM Limits (In force November 29, 2026 for new light-duty types):** **`7 mg/km`** (`PM10`) for ICE/HEV and **`3 mg/km`** for BEV, tested over the `303-event` WLTP Brake Cycle (`192 km`) with a **`0.15` UN GTR 24 friction-share factor** rewarding BEV regenerative braking—driving laser-clad nickel-free and nitrocarburized brake discs.
-- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, entering Euro 7 **June 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
+- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, with Euro 7 C1 tire type-approval applying **July 1, 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
 
 ### Structural Pack Insurance Crisis, Fire Safety & Critical Minerals
 - **Insurance & Write-Offs (2025–Early 2026 Snapshot):** ABI/Thatcham found **`22%`** of collision-damaged EVs sustain pack/housing contact. Because sealed CTP/CTC packs cost `$15,000–$30,000` (`£12k–£25k`) to swap, minor underbody dents frequently trigger total losses—contributing to Insurify's U.S. finding of **`+42%` higher EV insurance premiums** (`$3,159/yr` average vs. `$2,218/yr` ICE).
@@ -156,7 +156,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 
 #### Pattern 1: Advising an Apartment Renter Comparing an HEV, PHEV, and BEV
 - **Naive:** *"Buy a Plug-In Hybrid or BEV so you slash your fuel costs to `$0.03/mile` and eliminate emissions."*
-- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` raises BEV energy costs to `$0.12–$0.15/mile` (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
+- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` (at typical `3.0–3.8 mi/kWh` real-world efficiency) raises BEV energy costs to **`$0.12–$0.22/mile`** (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
 
 #### Pattern 2: Evaluating "Just Switch All Cars to Synthetic E-Fuels"
 - **Naive:** *"E-fuels burn cleanly in existing engines, so we can skip grid upgrades and keep manufacturing gas cars at the same energy cost."*
@@ -202,8 +202,11 @@ fields:
 - International Council on Clean Transportation (ICCT). (2024–2025). *A Global Comparison of the Life-Cycle Greenhouse Gas Emissions of Combustion Engine and Electric Passenger Cars* & *Real-World Usage of Plug-In Hybrid Vehicles* (with Fraunhofer ISI).
 - International Energy Agency (IEA). (2024–2025). *Global EV Outlook* & *Global Critical Minerals Outlook*.
 - Joint Research Centre (JRC), European Commission. *Well-to-Wheels Report (JEC WTW v5)* — E-Fuel, Hydrogen, and Direct Electrification Efficiency Benchmarks.
-- European Parliament & Council. *Regulation (EU) 2024/1257 (Euro 7)* & UN GTR No. 24 (Brake Particulate Emissions) / UNECE GRBP C1 Tire Abrasion Regulation.
+- European Parliament & Council. (2024). *Regulation (EU) 2024/1257 (Euro 7)* — Type-approval of motor vehicles regarding emissions and battery durability. Official Journal of the European Union.
+- UNECE WP.29. *UN Global Technical Regulation No. 24 (Laboratory Measurement of Brake Emissions for Light-Duty Vehicles)* and *GRBP Working Party on Noise and Tyres C1 Tire Abrasion Regulation*. United Nations Economic Commission for Europe.
 - ISO 15118. *Road vehicles — Vehicle to grid communication interface (Plug & Charge)*. International Organization for Standardization.
 - Peninsula Clean Energy / Stanford University. (2024–2025). *Residential Managed EV Charging Randomized Controlled Trial & PG&E Feeder Impact Analysis*.
-- Insurify (2026) & ABI / Thatcham Research (2025). *Electric Vehicle Insurance Severity and Battery Pack Collision Incidence Reports*.
-- NHTSA & EV Fire Safe. *Post-Flood Saltwater EV Thermal Runaway & Secondary Reignition Incident Studies*.
+- Insurify. (2026). *Electric Vehicle Auto Insurance Cost Analysis* (U.S. full-coverage premium comparison).
+- Association of British Insurers (ABI) & Thatcham Research. (2025). *Electric Vehicle Collision Battery Incidence and Repairability Assessment*.
+- NHTSA. *Post-Hurricane Ian Saltwater-Immersed Electric Vehicle Fire Incident Reviews*. U.S. Department of Transportation.
+- EV Fire Safe. *Global Passenger Electric Vehicle Battery Fire & Secondary Reignition Database*.

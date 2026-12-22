@@ -13,7 +13,7 @@ The sequence moves from **legibility** to **mechanism** to **context** to **judg
 1. **Vol. 1 (A–D) makes the field legible.** It defines the vehicle as a multi-role artifact, establishes physical scaling laws, explains platforms and hardpoints, and situates automotive technology inside industrial and cultural change.
 2. **Vol. 2 (E–J) maps the operating domains.** It covers propulsion, chassis behavior, body/cabin/interface systems, electrical/software architectures, manufacturing quality, supply chain constraints, and ownership economics.
 3. **Vol. 3 (K–M) maps external pressure and specialized modes.** It covers safety law, regulation, emissions, energy transition, EV infrastructure, environmental burdens, motorsport, modification, durability, and ruleset constraints.
-4. **Vol. 4 (N–O) converts knowledge into field judgment.** It establishes diagnostic discipline, root-cause logic, and a unified three-tier runtime architecture binding all 14 preceding Canon IDs to 10 ready-to-use field templates.
+4. **Vol. 4 (N–O) converts knowledge into field judgment.** It establishes diagnostic discipline, root-cause logic, and a unified three-tier runtime architecture binding all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** to 10 ready-to-use field templates.
 
 The canon's center of gravity is not "cars as objects." It is **automotive systems as interacting constraints**.
 
@@ -72,7 +72,7 @@ The canon's center of gravity is not "cars as objects." It is **automotive syste
   Establishes automotive field medicine: 11-layer causal chain, 6-phase discriminating-test workflow, Mode `$06`, parasitic draw, HVIL/isolation testing, NVH FFT math, fluid forensics, and the 22-row workflow map.
 
 - [O. Automotive Execution Artifacts and Practitioner Workflows — Inspection Systems, Service Plans, Buying Checklists, Restoration Maps, Build Sheets, and Decision Tools](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/blob/main/knowledge-packs/by-report/o-automotive-execution-artifacts-and-practitioner-workflows.md) (Unified Execution)  
-  Unifies all 14 preceding artifacts (`A-RML`–`N-DFM`) into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), specialized vehicle inspection branches, and 10 ready-to-use field templates.
+  Unifies all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** (`A-RML`–`N-DFM`) into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), specialized vehicle inspection branches, and 10 ready-to-use field templates.
 
 ---
 

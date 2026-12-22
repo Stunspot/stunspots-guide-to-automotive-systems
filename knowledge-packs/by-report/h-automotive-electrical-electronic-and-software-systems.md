@@ -271,4 +271,4 @@ fields:
 - IEEE 802.3bw (`100BASE-T1`), 802.3bp (`1000BASE-T1`), & 802.3cg (`10BASE-T1S`). *Automotive Ethernet Physical Layer Specifications*. IEEE Standards Association.
 - AUTOSAR. *SOME/IP Protocol Specification*. AUTOSAR Consortium.
 - Robert Bosch GmbH. (2022). *Bosch Automotive Handbook* (11th ed.). Wiley.
-- Halderman, J. D. (2023). *Automotive Electricity and Electronics* (6th ed.). Pearson.
+- Halderman, J. D. (2020; © 2021). *Automotive Electricity and Electronics* (6th ed.). Pearson.

@@ -226,7 +226,8 @@ fields:
 - SAE J941. *Motor Vehicle Drivers' Eye Locations*. SAE International.
 - SAE J287. *Driver Hand Control Reach*. SAE International.
 - SAE J1050. *Describing and Measuring the Driver's Field of View*. SAE International.
-- SAE J4002 / VDA 304. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination*. SAE International.
+- SAE J4002. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination — Auditing Vehicle Seats*. SAE International.
+- VDA 304. *H-Point Determination and Seat Measurement Procedure*. Verband der Automobilindustrie (VDA).
 - SAE J2412 & SAE J2020. *Accelerated Exposure of Automotive Interior/Exterior Trim Components*. SAE International.
 - NHTSA. (2013; updates through 2016). *Visual-Manual NHTSA Driver Distraction Guidelines for In-Vehicle Electronic Devices* (Docket No. NHTSA-2010-0053). U.S. Department of Transportation.
 - Euro NCAP. (2024–2026). *2026 Assessment Protocols — Safe Driving & Human-Machine Interface Physical Control Criteria*. European New Car Assessment Programme.

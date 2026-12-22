@@ -1,6 +1,6 @@
 # Status
 
-*Stunspot's Guide to Automotive Systems* is a **v1.1 verified public canon release** reconciled for engineering accuracy, source hygiene, unified multi-lens execution, and deterministic AI/RAG packaging.
+*Stunspot's Guide to Automotive Systems* is a **v1.1 canon release candidate** reconciled for engineering accuracy, source hygiene, unified multi-lens execution, and deterministic AI/RAG packaging.
 
 ## Release Facts
 
@@ -18,7 +18,7 @@
 The v1.1 release is structurally complete and cross-reconciled across all four volumes:
 
 - All 15 individual Markdown source reports (`A`–`O`) share a consistent operational architecture featuring explicit Canon IDs (`A-RML`/`A-DCV` through `N-DFM`), Failure Modes, Before/After Assistant Imitation Patterns, Doctrine Capsules, and Primary Anchor Bibliographies.
-- **Report O** unifies all 14 preceding artifacts into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 field-ready execution templates.
+- **Report O** unifies all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 field-ready execution templates.
 - All 4 compiled volume packs and the complete omnibus are deterministically compiled directly from the canonical source reports with clean headings, valid GFM table-of-contents anchors, and LF line endings across all text files.
 - Brand hero and social preview assets are published in `docs/assets/brand/`.
 

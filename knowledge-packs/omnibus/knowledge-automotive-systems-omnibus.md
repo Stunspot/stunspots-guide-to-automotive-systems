@@ -1,28 +1,41 @@
 # Stunspot's Guide to Automotive Systems — Complete Omnibus
 
-Complete 15-report compiled omnibus (`A`–`O`) of *Stunspot's Guide to Automotive Systems* (v1.1), deterministically assembled from the canonical source reports in `knowledge-packs/by-report/`.
+Complete 15-report compiled omnibus (`A`–`O`) of *Stunspot's Guide to Automotive Systems* (v1.1), deterministically assembled verbatim from the canonical source reports in `knowledge-packs/by-report/`.
 
 > **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
 
-## Contents
+**Contents**
+
+**Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible**
 
 - [A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)
 - [B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)
 - [C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic)
 - [D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change)
+
+**Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens**
+
 - [E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic)
 - [F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel)
 - [G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning](#g-automotive-body-cabin-and-human-interface-systems---exterior-design-interior-ergonomics-safety-space-visibility-comfort-and-meaning)
 - [H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles)
 - [I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality](#i-automotive-manufacturing-supply-chain-and-quality-systems---factories-suppliers-materials-tolerances-cost-structures-and-production-reality)
 - [J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value)
+
+**Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules**
+
 - [K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)
 - [L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)
 - [M. Automotive Performance, Motorsport, and Modification Systems - Speed, Durability, Rulesets, Tuning, Aftermarket Engineering, and Competitive Trade-Offs](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)
+
+**Volume 4. N-O — Automotive Systems Failure, Diagnosis, and Execution: How Knowledge Becomes Judgment**
+
 - [N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)
 - [O. Automotive Execution Artifacts and Practitioner Workflows - Inspection Systems, Service Plans, Buying Checklists, Restoration Maps, Build Sheets, and Decision Tools](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools)
 
 ---
+
+> **Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible**
 
 # A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System
 
@@ -195,9 +208,9 @@ No central planner directs the automotive ecosystem; outcomes emerge from clashi
 ```
 
 Empirical anchor (AAA 2023 ADAS repair study & CCC Intelligent Solutions 2023–2025 claims benchmarks):
-- Average pre/post diagnostic scan fees stabilized near **$150**, while average ADAS calibration costs climbed to **~$500** per vehicle requiring calibration.
-- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below $2,000 (versus **~22–23%** for vehicles needing zero calibrations).
-- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair ($1,541 of $11,708), **25.4%** of windshield replacement ($360 of $1,440), and **70.8%** of side-mirror replacement ($1,067 of $1,508)—with identical front radar parts costing **$929 vs. $1,560** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
+- Average pre/post diagnostic scan fees stabilized near **`$150`**, while average ADAS calibration costs climbed to **`~$500`** per vehicle requiring calibration.
+- In CCC collision claims cohorts, when multiple ADAS calibrations are required, **under 3%** of repair estimates remain below `$2,000` (versus **~22–23%** for vehicles needing zero calibrations).
+- In AAA's 2023 study, ADAS components and calibration accounted for **13.2%** of a minor frontal repair (`$1,541` of `$11,708`), **25.4%** of windshield replacement (`$360` of `$1,440`), and **70.8%** of side-mirror replacement (`$1,067` of `$1,508`)—with identical front radar parts costing **`$929` vs. `$1,560`** across US-assembled vs. Japan-assembled trims of the same model due to supply-chain sourcing.
 
 ---
 
@@ -317,16 +330,22 @@ Reliability, efficiency, and maintenance intervals are functions of the active *
 
 ## 10. Operational Failure Modes & Assistant Imitation Patterns
 
-### Fourteen Cognitive Distortions to Intercept
+### Twelve Cognitive Distortions to Intercept
 
-| Distortion | Typical Manifestation | Canon Repair Move |
-|---|---|---|
-| **Brand Halo / Badge Mystique** | Assuming a marque's flagship sports car or `"Toyota/Honda"` / `"German Engineering"` reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
-| **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or low `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
-| **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
-| **EV Utopianism vs. EV Doom-Posting** | Claiming zero maintenance/zero impact *or* dismissing EVs as fragile toys. | Separate scheduled OpEx savings from tire wear, insurance severity, charging access, and LCA payback. |
-| **Nostalgia Laundering** | Romanticizing carburetors/analog cars while ignoring emissions, safety, and tuning drift. | Compare across explicit truth layers (feedback vs. safety/emissions/reliability). |
-| **Undercounted Consumables & Failure Confusion** | Ignoring tires/brakes/insurance in TCO, or blaming OEMs for owner neglect. | Always separate **design defect**, **normal consumable wear**, **duty-cycle mismatch**, and **deferred maintenance**. |
+| # | Distortion | Typical Manifestation | Canon Repair Move |
+|---|---|---|---|
+| **1** | **Brand Halo / Badge Mystique** | Assuming a marque's flagship or reputation protects every engine/model year. | Index strictly to **platform, generation, powertrain code, and model year**. |
+| **2** | **National-Origin Stereotyping** | Attributing durability to country of origin rather than plant process capability. | Audit plant-level `Cpk`, PPAP maturity, and model-year launch curves. |
+| **3** | **Spec-Sheet & Horsepower Worship** | Equating peak HP, 0–60, or raw `C_d` with sustained drivability or efficiency. | Check `C_d · A`, continuous thermal rejection, torque curve, and gearing. |
+| **4** | **Regulatory-Cycle Confusion** | Treating EPA/WLTP/CLTC range or MPG as universal real-world performance. | Adjust for speed (`v³` aero power), ambient temperature, HVAC, and payload. |
+| **5** | **EV Utopianism** | Claiming zero maintenance and zero environmental impact for battery-electric cars. | Account for tire wear, insurance severity, charging access, and Cradle-to-Grave LCA. |
+| **6** | **EV Doom-Posting** | Dismissing EVs as universally fragile or worse for climate than ICE on all grids. | Check empirical SOH telemetry (`~1.4–2.3%/yr`) and dynamic grid payback (`10k–80k km`). |
+| **7** | **Nostalgia Laundering** | Romanticizing legacy mechanical cars while erasing emissions, safety, and tuning drift. | Compare explicitly across truth layers (tactile feedback vs. crash/emissions reality). |
+| **8** | **Monthly-Payment Blindness** | Evaluating affordability by monthly loan/lease payment instead of lifecycle TCO. | Audit out-the-door Cap Cost, APR (`MF × 2,400`), depreciation, and insurance. |
+| **9** | **Undercounted Consumables** | Leaving tires, brakes, fluids, alignments, and ADAS calibrations out of ownership budgets. | Model all severe-duty consumables alongside purchase price. |
+| **10** | **Failure-Cause Conflation** | Blaming OEMs for deferred maintenance or mistaking duty-cycle mismatch for defects. | Separate **design defect**, **normal wear**, **duty-cycle mismatch**, and **neglect**. |
+| **11** | **Forum Selection Bias** | Treating vocal online failure threads as population failure probability. | Triangulate against OEM TSBs, recalls, fleet MTBF, and independent shop data. |
+| **12** | **Code-Equals-Part Fallacy** | Treating a scan-tool DTC as a direct shopping list for component replacement. | Enforce causal field medicine (`N-DFM`): verify root cause with discriminating tests. |
 
 ### Assistant Imitation Patterns (Before / After)
 
@@ -352,7 +371,7 @@ owning_report: Report A (Automotive Systems Reality Model)
 purpose: Index any vehicle claim to exact variant, expose truth-layer divergence, calibrate evidence tier, and surface actor incentives.
 fields:
   entity_index: <Make / Model / Gen / MY / Platform / Powertrain_Code>
-  asserted_truth_layer: <Marketing | Lab_Regulatory | Engineering | Manufacturing | Dealer | Ownership | Fleet | Repair_Shop | Insurer | Used_Market | Cultural | Infrastructure>
+  asserted_truth_layer: <Engineering_Reality | Manufacturing_Reality | Regulatory_Reality | Marketing_Reality | Dealer_Reality | Consumer_Perception | Ownership_Economics | Repair_Shop_Reality | Statistical_Fleet_Reality | Enthusiast_Mythology | Cultural_Symbolism | Environmental_Accounting>
   conflicting_truth_layer: <layer where real-world breakdown or hidden trade-off occurs>
   actor_incentive_bias: <issuing actor + commercial, regulatory, or actuarial incentive>
   evidence_tier: <Tier_1_Standards | Tier_2_Regulatory | Tier_3_Actuarial_Fleet | Tier_4_Press_Forum>
@@ -813,7 +832,7 @@ This report defines the **spatial and structural design logic** of *Stunspot's G
 | **Crash Rails & Torque Box** | Longitudinal front/rear rails meeting rocker junctions | Progressive axial buckling absorbs impact energy; torque box diverts force into sills | High-stress multi-material junctions requiring structural adhesives or boron steel. |
 | **Battery Enclosure** | Sealed underfloor tray (`IP67`/`IP69K`) housing cells and cooling plates | Acts as a massive torsional shear floor panel; resists puncture and crush | Drives floor thickness and post-accident inspection/replacement thresholds. |
 | **Cooling Stack** | Front heat-exchanger pack (radiator, condenser, intercooler, chiller) | Caps sustained propulsion, HVAC, and DC fast-charge heat rejection | Generates 5%–12% cooling drag; drives active grille shutter integration. |
-| **Service Envelope** | Clearance volume required for tools and hands to service wear items | Determines access to filters, HV disconnects, coolant pumps, and fasteners | Poor service envelopes turn $50 wear items into $1,500 subframe-drop labor bills. |
+| **Service Envelope** | Clearance volume required for tools and hands to service wear items | Determines access to filters, HV disconnects, coolant pumps, and fasteners | Poor service envelopes turn `$50` wear items into `$1,500` subframe-drop labor bills. |
 | **Harness Route** | Physical routing channels for LV signals and HV orange cables | Must guard against heat, abrasion, water, and EMI; sets bend radii | Zonal architectures slash wire length, mass, and manual routing defects. |
 | **Commonization Zone** | Strictly frozen coordinate zone shared across all models on a platform | Standardizes pedal box, steering column, firewall, front subframe, HVAC | Drives 60–70% reuse and tooling amortization while locking shared proportions. |
 
@@ -1107,7 +1126,7 @@ Postwar highway expansion and higher-octane military-derived aviation fuels enab
 | Parameter | Outgoing Cadillac Flathead V8 | 1949 Cadillac 331 OHV V8 | Physical & Performance Consequence |
 |---|---|---|---|
 | **Valvetrain** | In-block L-head | Overhead Valve (OHV), wedge chambers | Superior volumetric breathing; structured for future high compression (7.5:1 launch, block built for up to 12:1). |
-| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,815 fpm @ 3,000 rpm, slashing friction and wear. |
+| **Bore × Stroke** | 3.50" × 4.50" (346 cu in) | 3.8125" × 3.625" (331 cu in) | Oversquare short stroke cut mean piston speed from 2,250 to 1,812.5 fpm @ 3,000 rpm, slashing friction and wear. |
 | **Piston & Block** | Full-skirt pistons, ~860 lb | Scalloped "slipper" pistons, stiff 5-main block, ~663 lb | Nearly 200 lb lighter with higher BMEP (~142 psi) and peak output (160 hp vs. 150 hp). |
 
 ### Sloan, Harley Earl, and Dynamic Obsolescence
@@ -1192,7 +1211,7 @@ Today's transition mirrors earlier paradigm breaks with a new twist: **software-
 
 #### Pattern 2: Explaining Why 1970s Horsepower Collapsed Overnight
 - **Naive:** *"Between 1971 and 1972, emissions controls instantly destroyed 30% of every American V8's real power."*
-- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut *advertised* ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
+- **Canon-Disciplined (`D-EVO`):** *"Two distinct events overlapped: (1) **Measurement recalibration**—switching from bare-engine SAE Gross (J816) to fully dressed SAE Net (J245) in 1971–1972 cut **advertised** ratings ~20–30% overnight with zero mechanical change (e.g., Chevy 350 L48 dropped from 270 gross to 200 net); and (2) **Real thermodynamic detuning**—between 1971 and 1978, dropping compression ratios for low-octane unleaded fuel, adding crude EGR, and bolting on early restrictive converters genuinely slashed real output until electronic fuel injection and closed-loop 3-way catalysts recovered efficiency in the 1980s–1990s."*
 
 ---
 
@@ -1264,6 +1283,10 @@ Report D completes **Volume 1 (A–D)** by supplying **historical causality and 
 
 ---
 
+---
+
+> **Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens**
+
 # E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic
 
 ## 1. Abstract
@@ -1329,7 +1352,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **Thermal Efficiency (`η_th`)** | `η_th = W_ind / Q_in` | Dimensionless | Fraction of input fuel heat converted into indicated cylinder work; sets base waste heat load. |
 | **Mechanical Efficiency (`η_m`)** | `η_m = BMEP / IMEP` | Dimensionless | Ratio of shaft output to indicated work; captures friction, pumping, and accessory losses. |
 | **Brake Thermal Efficiency (`η_b`)** | `η_b = η_th · η_m` | Dimensionless | Net shaft efficiency (~35–42% modern SI/hybrid; ~42–46% heavy CI). |
-| **BSFC** | `g / (kW·h)` | `[M·L⁻²·T²]` | Fuel mass consumed per unit brake work; lowest in mid-high load, low-mid RPM "efficiency island." |
+| **BSFC** | `g / (kW·h)` | `[L⁻²·T²]` | Fuel mass consumed per unit brake work (mass cancels: inverse of specific energy `[L²·T⁻²]`); lowest in mid-high load, low-mid RPM "efficiency island." |
 | **Air-Fuel Ratio (AFR) & Lambda (`λ`)** | `λ = AFR_actual / AFR_stoich` | Dimensionless | Gasoline stoich ~14.7:1 (`λ = 1.0`). Lean (`λ > 1`) elevates NOx; rich (`λ < 1`) cools combustion but creates CO/soot. |
 | **Compression / Expansion Ratio (`r_c`, `r_e`)** | `(V_d + V_c) / V_c` | Dimensionless | Higher `r_c` raises efficiency but narrows SI knock margin; Atkinson/Miller uses `r_e > r_c` for extra expansion work. |
 | **Volumetric Efficiency (`η_v`)** | `m_dot_air / (ρ_air · V_dot_disp)` | Dimensionless | Breathing effectiveness; limits naturally aspirated peak torque; forced induction drives `η_v > 1.0`. |
@@ -1347,7 +1370,7 @@ Colloquial power claims must be converted into standardized physical primitives 
 | **SOC / SOH / C-Rate** | `%`; `%`; `h⁻¹` (`I / C_nom`) | Dimensionless; `[T⁻¹]` | SOC sets available power/regen; SOH tracks irreversible fade; C-rate drives quadratic `I²·R` cell Joule heating. |
 | **Inverter Phase Current (`I_RMS`)** | Amperes (`A`) | `[I]` | Directly drives electromagnetic motor torque below base speed. |
 | **Motor Base Speed & Field Weakening** | RPM (`[T⁻¹]`); `i_d` (`[I]`) | `[T⁻¹]`; `[I]` | Speed where back-EMF matches bus voltage; above base speed, negative `i_d` weakens flux to trade torque for speed. |
-| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[M·L²·T⁻³·I⁻²·V⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100: `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
+| **HV Isolation Resistance** | `Ω/V` (`R_iso / V_bus`) | `[I⁻¹]` | Minimum chassis-to-HV isolation per ISO 6469-3 / UNECE R100 (`(V/I)/V = 1/I`): `>= 100 Ω/V` (DC bus), `>= 500 Ω/V` (AC bus). |
 
 ---
 
@@ -1919,7 +1942,7 @@ fields:
 ## 11. Primary Anchor Bibliography
 
 - Milliken, W. F., & Milliken, D. L. (1995). *Race Car Vehicle Dynamics*. SAE International.
-- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (2nd ed.). SAE International.
+- Gillespie, T. D. (2021). *Fundamentals of Vehicle Dynamics* (Rev. ed.). SAE International.
 - Pacejka, H. B. (2012). *Tire and Vehicle Dynamics* (3rd ed.). Butterworth-Heinemann.
 - Wong, J. Y. (2022). *Theory of Ground Vehicles* (5th ed.). Wiley.
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.
@@ -2158,7 +2181,8 @@ fields:
 - SAE J941. *Motor Vehicle Drivers' Eye Locations*. SAE International.
 - SAE J287. *Driver Hand Control Reach*. SAE International.
 - SAE J1050. *Describing and Measuring the Driver's Field of View*. SAE International.
-- SAE J4002 / VDA 304. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination*. SAE International.
+- SAE J4002. *H-Point Machine (HPM-II) Specifications and Procedure for H-Point Determination — Auditing Vehicle Seats*. SAE International.
+- VDA 304. *H-Point Determination and Seat Measurement Procedure*. Verband der Automobilindustrie (VDA).
 - SAE J2412 & SAE J2020. *Accelerated Exposure of Automotive Interior/Exterior Trim Components*. SAE International.
 - NHTSA. (2013; updates through 2016). *Visual-Manual NHTSA Driver Distraction Guidelines for In-Vehicle Electronic Devices* (Docket No. NHTSA-2010-0053). U.S. Department of Transportation.
 - Euro NCAP. (2024–2026). *2026 Assessment Protocols — Safe Driving & Human-Machine Interface Physical Control Criteria*. European New Car Assessment Programme.
@@ -2440,7 +2464,7 @@ fields:
 - IEEE 802.3bw (`100BASE-T1`), 802.3bp (`1000BASE-T1`), & 802.3cg (`10BASE-T1S`). *Automotive Ethernet Physical Layer Specifications*. IEEE Standards Association.
 - AUTOSAR. *SOME/IP Protocol Specification*. AUTOSAR Consortium.
 - Robert Bosch GmbH. (2022). *Bosch Automotive Handbook* (11th ed.). Wiley.
-- Halderman, J. D. (2023). *Automotive Electricity and Electronics* (6th ed.). Pearson.
+- Halderman, J. D. (2020; © 2021). *Automotive Electricity and Electronics* (6th ed.). Pearson.
 
 ---
 
@@ -2506,7 +2530,7 @@ Primary Structural & Mechanical Process Families:
 - **Hot Stamping / Press Hardening (`22MnB5`, `30MnB5`, `37MnB5`):** Al-Si pre-coated boron steel heated to `~900 °C` (austenite, zero springback) and die-quenched at **`> 27–50 °C/s`** into fully martensitic **`1,500–2,000 MPa`** UTS pillars/roof rails. **Soft-Cell dies** insulate local zones to stay ductile for crash folding.
 - **HPDC & Gigacasting Trade-Offs:** `6,000–9,000+ ton` presses (`> 90,000 kN`) inject `> 200 kg` of proprietary heat-treatment-free Al-Si-Mg alloy (heat-treating 1.5 m+ castings causes severe warpage).
   - *Factory Gains:* Eliminates dozens of stamped parts, ~100+ spot welds, and multi-part weld stack-up distortion; cuts body-shop footprint (~47% in studies), labor, and sheet offal scrap (`4–8%` remeltable runners vs. `18–24%` stamping scrap).
-  - *Process & Field Costs:* Introduces gas/shrinkage porosity risk (mitigated via vacuum venting + X-ray/CT inspection), **shorter die life (`~100,000` shots vs. `> 500,000` for mild-steel stamping dies)**, high press CAPEX, and strict field repair limits (cannot be conventionally straightened or fusion-welded; requires OEM-certified bolted/bonded sectioning or full replacement—see Thatcham data in Reports A & J).
+  - *Process & Field Costs:* Introduces gas/shrinkage porosity risk (mitigated via vacuum venting + X-ray/CT inspection), **shorter die life (`~100,000` shots vs. `> 500,000` for mild-steel stamping dies)**, high press CAPEX, and strict field repair boundaries (cannot be conventionally straightened or blindly fusion-welded; restricted to OEM-zoned procedures—limited MIG welding only in designated low-stress zones or `<= 30 mm` with reinforcement plates in restricted zones, zero welding in high-stress suspension mounts, plus OEM bolted/bonded sectioning or full casting replacement—see Reports A, J, and K).
 - **Forging vs. Machining Grain Flow:** Forging aligns crystalline grain continuously along component contours and heals ingot voids, delivering far higher fatigue endurance on crankshafts, rods, and knuckles than cut-grain machined bar stock or isotropic castings.
 
 ### Mixed-Material Joining & Structural Material Matrix
@@ -2517,7 +2541,7 @@ Primary Structural & Mechanical Process Families:
 | **UHSS (`DP` / `MS`)** | `600–1,700 MPa` UTS | Severe springback; adaptive RSW current profiles | Faster die wear; heat-sensitive in collision repair |
 | **Boron PHS (`22MnB5`)** | `1,500–2,000 MPa` quenched | Formed at `900 °C`; laser / mechanical joining | High furnace CAPEX; **zero field straightening—replace only** |
 | **Aluminum Sheet (`5xxx`/`6xxx`)** | `150–300 MPa`, low mass | Grain-direction tear risk; requires **SPR**, **FDS**, or laser + epoxy isolation | High raw/tooling cost; galvanic isolation required against steel |
-| **Cast Aluminum (`Al-Si-Mg`)** | `180–280 MPa`, high integration | HPDC vacuum control against porosity; no fusion weld repair | Giga Press CAPEX, `~100k` die life; bolted/bonded section or replace |
+| **Cast Aluminum (`Al-Si-Mg`)** | `180–280 MPa`, high integration | HPDC vacuum control against porosity; welding strictly OEM-zoned only | Giga Press CAPEX, `~100k` die life; zone-limited weld, bonded section, or replace |
 | **Magnesium (`AZ91D`/`AM60B`)** | `~1.8 g/cm³` (33% lighter than Al) | Thixomolding/warm HPDC; galvanic fastener isolation | Chip flammability hazard in grinding; concentrated raw supply |
 
 - **Joining Quality Controls:** RSW (ultrasonic weld checks + destructive chisel peel), Laser welding (optical melt-pool tracking), Structural adhesives (bead-width vision + oil-free cure), Self-Piercing Rivets / SPR (set height + force-displacement), Flow-Drill Screws / FDS (spindle force/torque profiles).
@@ -2780,9 +2804,9 @@ Refund_net = (Down_Payment + Monthly_Payments_Made + Collateral_Taxes_and_Fees +
 ```
 
 **Worked Example:** Purchase price `$38,500`; first steering-defect repair attempt at `6,200 miles`; buyer paid `$4,000` down, `$9,100` in monthly payments, `$3,775` in collateral taxes & registration fees, and `$340` in defect-related towing:
-1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,988.33`
+1. `Fee_usage = (6,200 / 120,000) × $38,500 = $1,989.17`
 2. `Total Cash Contributed = $4,000 + $9,100 + $3,775 + $340 = $17,215.00`
-3. `Refund_net to Consumer = $17,215.00 − $1,988.33 = $15,226.67` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
+3. `Refund_net to Consumer = $17,215.00 − $1,989.17 = $15,225.83` *(plus full OEM payoff of the remaining loan balance; willful violations can add up to 2× civil penalties).*
 
 ### Financing & Lease Mathematics (Money Factor & F&I Markups)
 - **Money Factor Conversion:** `APR (%) = MF × 2,400`  *(e.g., `MF = 0.00250` equals `6.0% APR`)*.
@@ -2840,7 +2864,7 @@ While broad market activity cooled (Hagerty Market Rating `~59.01`), collector p
 
 #### Pattern 2: Evaluating a Rebuilt-Title Used EV Priced 25% Below Market
 - **Naive:** *"A 25% discount on a rebuilt-title EV is a steal if it drives straight and charges."*
-- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount is *below* the standard `20–40%` rebuilt-title liquidity penalty before accounting for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes *before* making an offer."*
+- **Canon (`J-TCO` + `I-MFG`):** *"A `25%` discount sits at the shallow end of the standard `20–40%` rebuilt-title liquidity penalty, leaving zero margin for EV-specific structural risk. Require: (1) full pre-repair salvage photos confirming zero battery-tray or structural casting fracture (NDT if mega-cast), (2) verified BMS SOH report, (3) OEM-certified ADAS calibration receipts, and (4) written comprehensive/collision insurance + financing quotes **before** making an offer."*
 
 ---
 
@@ -2891,6 +2915,10 @@ fields:
 
 ---
 
+---
+
+> **Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules**
+
 # K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk
 
 ## 1. Abstract
@@ -2920,7 +2948,7 @@ This report opens **Volume 3** of *Stunspot's Guide to Automotive Systems* (**Re
 |---|---|---|
 | **Crashworthiness & Restraints** | **Crashworthiness**, **Survivable Space**, **Crash Pulse `a(t)`**, **Crumple Zone**, **Load Path**, **Pretensioner**, **Load Limiter (`~4 kN`)**, **Airbag**, **Ejection Mitigation**, **Compatibility**, **Pedestrian Protection (UNECE R127)**, **AVAS** (`<= 20 km/h` UNECE R138; `<= 30 km/h` / `18.6 mph` US FMVSS 141) | Progressive deformation lowers `a_avg = Δv / Δt`; tall heavy SUVs can override sedan load paths; pyrotechnic active hoods lift ~10 cm to create head-impact clearance above hard engine blocks. |
 | **Certification & Ratings** | **Homologation**, **Self-Certification (US FMVSS/EPA)** vs. **Type Approval (EU/UNECE)**, **Conformity of Production**, **NCAP / IIHS Ratings**, **RXSWIN (UNECE R156)** | US relies on manufacturer certification backed by post-market NHTSA audits and mandatory recalls; EU requires pre-market third-party witnessed testing and software-version tracking (`RX79`, etc.). |
-| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering automatic state inspection rejection (e.g., Illinois allows at most 1 incomplete monitor on 1996+ cars, never the catalyst). |
+| **Emissions & In-Use Audits** | **Tailpipe vs. Evaporative vs. Non-Exhaust PM**, **RDE / PEMS**, **Euro 7**, **OBD-II Readiness Monitors**, **MIL (`> 1.5×` limit)**, **I/M Drive Cycles** | Clearing DTCs resets monitors to `Incomplete`, triggering state inspection rejection (e.g., under **35 Ill. Adm. Code 276.209**, Illinois allows up to **2** incomplete monitors on MY 1996–2000 and **1** on MY 2001+, with catalyst readiness mandatory specifically on a retest following a `P0420–P0439` failure). |
 | **Field Actions & Liability** | **Safety Recall (49 U.S.C. § 30118)**, **Emissions Recall**, **TSB**, **Service Campaign**, **Warranty Extension**, **Lemon Law**, **Design Defect (RAD)**, **Manufacturing Defect**, **Failure to Warn**, **ODI PE / EA / RQ / DP** | Safety/emissions recalls are 100% OEM-funded regardless of age; TSBs are non-safety advisories paid by the owner once out of warranty. |
 
 ---
@@ -2937,7 +2965,7 @@ Energy Absorbed:      Low-Mid              High               Zero Intrusion Tar
 ```
 
 - **Biomechanical Injury Thresholds:**
-  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing caps **`HIC_15 <= 1,000`**.
+  - **Head Injury Criterion (`HIC`):** `HIC = (t_2 − t_1) · [ (1 / (t_2 − t_1)) ∫ a_g(t) dt ]^2.5`. Distinguish statutory criteria accurately: modern **FMVSS 208** occupant protection enforces **`HIC_15 <= 700`** (for 50th-percentile male over a `15 ms` window), superseding legacy **`HIC_36 <= 1,000`**, while **UNECE R127** pedestrian headform testing mandates **`HIC <= 1,000`** over at least two-thirds (`>= 2/3`) of the combined test area and **`HIC <= 1,700`** over the remaining third (`<= 1/3`).
   - **Chest Deflection & Femur Load:** Measure ribcage compression and axial thigh loading inside crash test dummies.
 
 ### Global Crash Evaluation Matrix
@@ -3018,10 +3046,10 @@ OEM/NHTSA; 100% OEM  EPA/CARB; 100% OEM      State Statute; Buyback
 ```
 
 ### Repairability Governance, Liability, and Compliance Drift
-- **Giga-Casting & Structural Pack Zones:** OEM guidelines divide castings into discrete repair zones:
-  - *Outer Tabs:* Cold-straighten or weld tab if broken.
-  - *Low-Stress Green Zone:* Approved crack welding up to ~`50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads ensuring exact bond-line thickness).
-  - *Mid-Stress Zone:* Strict weld ceiling (`<= 30 mm`) or backing plate (`30–50 mm`).
+- **Giga-Casting & Structural Pack Zones:** OEM structural casting guidelines (e.g., Tesla rear casting procedures) divide castings into discrete repair zones:
+  - *Outer Protruding Tabs:* Cold-straighten or weld tab per OEM procedure.
+  - *Low-Stress Green Zone:* OEM-controlled MIG crack welding permitted up to `50 mm` (or riveted/bonded structural epoxy `> 3,000 psi` with glass spacer beads for OEM-approved sectioning).
+  - *Restricted / Mid-Stress Zone:* Strictly capped at `<= 30 mm` cracks **with** an OEM reinforcement plate (cracks `> 30 mm` prohibit weld repair and require casting replacement).
   - *High-Stress / Suspension Mount Red Zone:* **Zero repair permitted—full casting replacement required.**
   - *Structural Battery Enclosures:* Minor underbody dents trigger 3D frame metrology and thermal inspection; unapproved internal cell repair forces `$12,000–$25,000` full pack replacements and insurance total losses.
 - **Product Liability Triad:** **Design Defect** (proving a feasible Reasonable Alternative Design, e.g., camera+radar fusion), **Manufacturing Defect** (departure from OEM spec, e.g., missed adhesive bead), and **Failure to Warn** (overclaiming "hands-free" autonomy while burying supervision limits).
@@ -3090,8 +3118,10 @@ fields:
 - UNECE Regulations No. 48/149 (Lighting), No. 127 (Pedestrian Safety), No. 138 (AVAS), No. 155 (CSMS), and No. 156 (SUMS / RXSWIN). United Nations Economic Commission for Europe.
 - IIHS (Insurance Institute for Highway Safety). (2022–2024). *Updated Moderate Overlap Frontal Crashworthiness Protocol & Rear-Seat Chest Index*.
 - Euro NCAP. (2024–2026). *Assessment Protocols — Vulnerable Road Users & Safety Assist*.
-- NFPA (National Fire Protection Association) & NHTSA EMS. *Alternative Fuel Vehicles Safety Training & Emergency Field Guidance for EV High-Voltage Battery Fires*.
-- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522) & California Code of Regulations Title 13 (CARB Executive Orders & Emissions Warranties).
+- NFPA (National Fire Protection Association). *Alternative Fuel Vehicles Safety Training Program* (Electric Vehicle High-Voltage Battery Fire Guidance).
+- NHTSA Office of Emergency Medical Services. *EMS Guidance for Responding to Crashes and Fires Involving Electric and Hybrid-Electric Vehicles*. U.S. Department of Transportation.
+- Clean Air Act § 203(a)(3) (42 U.S.C. § 7522). *Anti-Tampering and Defeat Device Prohibitions*. U.S. Environmental Protection Agency.
+- California Air Resources Board (CARB). *California Code of Regulations, Title 13 — Aftermarket Parts Executive Orders & Emissions Warranties*.
 
 ---
 
@@ -3227,7 +3257,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 ```
 
 - **Active Euro 7 Brake PM Limits (In force November 29, 2026 for new light-duty types):** **`7 mg/km`** (`PM10`) for ICE/HEV and **`3 mg/km`** for BEV, tested over the `303-event` WLTP Brake Cycle (`192 km`) with a **`0.15` UN GTR 24 friction-share factor** rewarding BEV regenerative braking—driving laser-clad nickel-free and nitrocarburized brake discs.
-- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, entering Euro 7 **June 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
+- **Tire Abrasion & Microplastics:** Tire wear sheds synthetic rubber and toxic `6PPD-quinone` into waterways. UNECE harmonized C1 tire abrasion limits (scheduled **January 2027**, with Euro 7 C1 tire type-approval applying **July 1, 2028**) target eliminating the worst ~`30%` of high-abrasion tires—critical for BEVs whose `+20–30%` mass and instant torque raise tread shear.
 
 ### Structural Pack Insurance Crisis, Fire Safety & Critical Minerals
 - **Insurance & Write-Offs (2025–Early 2026 Snapshot):** ABI/Thatcham found **`22%`** of collision-damaged EVs sustain pack/housing contact. Because sealed CTP/CTC packs cost `$15,000–$30,000` (`£12k–£25k`) to swap, minor underbody dents frequently trigger total losses—contributing to Insurify's U.S. finding of **`+42%` higher EV insurance premiums** (`$3,159/yr` average vs. `$2,218/yr` ICE).
@@ -3253,7 +3283,7 @@ Legacy ICE Fleet PM          Modern Low-Exhaust Mixed Fleet     Pure BEV Fleet P
 
 #### Pattern 1: Advising an Apartment Renter Comparing an HEV, PHEV, and BEV
 - **Naive:** *"Buy a Plug-In Hybrid or BEV so you slash your fuel costs to `$0.03/mile` and eliminate emissions."*
-- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` raises BEV energy costs to `$0.12–$0.15/mile` (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
+- **Canon (`L-ETB` + `A-DCV`):** *"Check charging access before powertrain chemistry. Without dedicated overnight Level 2 charging, public DCFC at `$0.45–$0.65/kWh` (at typical `3.0–3.8 mi/kWh` real-world efficiency) raises BEV energy costs to **`$0.12–$0.22/mile`** (matching or exceeding a hybrid) while exposing you to public handshake failures and `+42%` higher average insurance. Meanwhile, an uncharged PHEV hauls dead battery mass at `4–6%` worse fuel economy per `100 kg` than a standard **non-plug HEV**—making a full HEV the lowest-TCO, lowest-friction choice until home or workplace L2 access exists."*
 
 #### Pattern 2: Evaluating "Just Switch All Cars to Synthetic E-Fuels"
 - **Naive:** *"E-fuels burn cleanly in existing engines, so we can skip grid upgrades and keep manufacturing gas cars at the same energy cost."*
@@ -3299,11 +3329,14 @@ fields:
 - International Council on Clean Transportation (ICCT). (2024–2025). *A Global Comparison of the Life-Cycle Greenhouse Gas Emissions of Combustion Engine and Electric Passenger Cars* & *Real-World Usage of Plug-In Hybrid Vehicles* (with Fraunhofer ISI).
 - International Energy Agency (IEA). (2024–2025). *Global EV Outlook* & *Global Critical Minerals Outlook*.
 - Joint Research Centre (JRC), European Commission. *Well-to-Wheels Report (JEC WTW v5)* — E-Fuel, Hydrogen, and Direct Electrification Efficiency Benchmarks.
-- European Parliament & Council. *Regulation (EU) 2024/1257 (Euro 7)* & UN GTR No. 24 (Brake Particulate Emissions) / UNECE GRBP C1 Tire Abrasion Regulation.
+- European Parliament & Council. (2024). *Regulation (EU) 2024/1257 (Euro 7)* — Type-approval of motor vehicles regarding emissions and battery durability. Official Journal of the European Union.
+- UNECE WP.29. *UN Global Technical Regulation No. 24 (Laboratory Measurement of Brake Emissions for Light-Duty Vehicles)* and *GRBP Working Party on Noise and Tyres C1 Tire Abrasion Regulation*. United Nations Economic Commission for Europe.
 - ISO 15118. *Road vehicles — Vehicle to grid communication interface (Plug & Charge)*. International Organization for Standardization.
 - Peninsula Clean Energy / Stanford University. (2024–2025). *Residential Managed EV Charging Randomized Controlled Trial & PG&E Feeder Impact Analysis*.
-- Insurify (2026) & ABI / Thatcham Research (2025). *Electric Vehicle Insurance Severity and Battery Pack Collision Incidence Reports*.
-- NHTSA & EV Fire Safe. *Post-Flood Saltwater EV Thermal Runaway & Secondary Reignition Incident Studies*.
+- Insurify. (2026). *Electric Vehicle Auto Insurance Cost Analysis* (U.S. full-coverage premium comparison).
+- Association of British Insurers (ABI) & Thatcham Research. (2025). *Electric Vehicle Collision Battery Incidence and Repairability Assessment*.
+- NHTSA. *Post-Hurricane Ian Saltwater-Immersed Electric Vehicle Fire Incident Reviews*. U.S. Department of Transportation.
+- EV Fire Safe. *Global Passenger Electric Vehicle Battery Fire & Secondary Reignition Database*.
 
 ---
 
@@ -3529,9 +3562,14 @@ fields:
 - Limpert, R. (2011). *Brake Design and Safety* (3rd ed.). SAE International.
 - FIA (Fédération Internationale de l'Automobile). *2026 Formula 1 Technical Regulations* (Power Unit & Energy Recovery) & *Appendix J Safety Cage/Seat/FHR Standards*.
 - SCCA (Sports Car Club of America). *General Competition Rules (GCR)* — Roll Cage Tubing & Scrutineering Specifications.
-- U.S. EPA & California Air Resources Board (CARB). *Clean Air Act Anti-Tampering Policy & Aftermarket Parts Executive Order Program*.
+- U.S. Environmental Protection Agency (EPA). *Clean Air Act Mobile Source Anti-Tampering and Defeat Device Enforcement Policy*.
+- California Air Resources Board (CARB). *Aftermarket, Performance, and Add-On Parts Executive Order (EO) Program*.
 
 ---
+
+---
+
+> **Volume 4. N-O — Automotive Systems Failure, Diagnosis, and Execution: How Knowledge Becomes Judgment**
 
 # N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline
 
@@ -3625,7 +3663,7 @@ Mode `$06` exposes raw self-test values against pass/fail limits—catching bord
 |---|---|---|---|
 | **Heated O2 Sensor (B1S1)** | **`MID $01`** | Rich-to-lean response / switch rate | Spots lazy/contaminated O2 sensors before DTC sets |
 | **Catalyst Monitor (Bank 1)** | **`MID $21`** | Oxygen Storage Capacity (OSC) / switch ratio | Verifies catalyst repair after drive cycle |
-| **EVAP Leak Monitors** | **`MID $3A–$3D`** (`$3D` = `0.020"`) | Vacuum/pressure decay rate | Catches borderline pinhole leaks *(Note: `MID $31` is EGR Bank 1)* |
+| **EVAP Leak & Purge Monitors** | **`MID $39–$3D`** (`$39` = `0.150"` cap off; `$3A` = `0.090"`; `$3B` = `0.040"`; **`$3C` = `0.020"`**; **`$3D` = Purge Flow**) | Vacuum/pressure decay & purge flow rate | Catches borderline `0.020"` pinhole leaks & purge restrictions *(Note: `MID $31` is EGR Bank 1)* |
 | **Misfire Cylinder 1 Data** | **`MID $A2`** (`$A1` = General) | Per-cylinder crankshaft speed variation | Isolates intermittent under-load cylinder misfires |
 
 ### Non-Invasive Parasitic Draw (Fuse Millivolt-Drop Protocol)
@@ -3752,9 +3790,11 @@ fields:
 
 ## 10. Primary Anchor Bibliography
 
-- SAE J1979 / ISO 15031-5. *E/E Diagnostic Test Modes* (Global OBD-II Modes `$01`–`$0A`, including Mode `$06` Standardized CAN MIDs). SAE International.
-- ISO 6469-3:2021 & FMVSS 305 (49 CFR § 571.305). *Electrical Safety, Isolation Resistance, and HVIL Standards for Electrically Propelled Vehicles*.
-- Halderman, J. D. (2023). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.
+- SAE J1979. *E/E Diagnostic Test Modes* (Global OBD-II Modes `$01`–`$0A`, including Mode `$06` Standardized CAN MIDs). SAE International.
+- ISO 15031-5:2015. *Road vehicles — Communication between vehicle and external equipment for emissions-related diagnostics — Part 5: Emissions-related diagnostic services*. International Organization for Standardization.
+- ISO 6469-3:2021. *Electrically propelled road vehicles — Safety specifications — Part 3: Electrical safety*. International Organization for Standardization.
+- FMVSS No. 305 (49 CFR § 571.305). *Electric-Powered Vehicles: Electrolyte Spillage and Electrical Shock Protection*. National Highway Traffic Safety Administration.
+- Halderman, J. D. (2024; © 2025). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.
 - Robert Bosch GmbH. (2022). *Bosch Automotive Handbook* (11th ed. — Diagnostics, Sensors, and OBD). Wiley.
 - ASE (National Institute for Automotive Service Excellence). *L1 Advanced Engine Performance, L3 Light Duty Hybrid/Electric Vehicle, and xEV Electrical Safety Standards*.
 - Pico Technology / Automotive Oscilloscope Diagnostic Application Notes (Inductive Current Ramps, Relative Compression, CAN Bus & NVH FFT Analysis).
@@ -3766,7 +3806,7 @@ fields:
 ## 1. Abstract
 
 This closing report of *Stunspot's Guide to Automotive Systems* (**Report O**, Volume 4) serves two unified missions:
-1. **Canon-Wide Operational Unification:** It binds all 14 preceding reports (`A-RML`/`A-DCV` through `N-DFM`) into a single **Three-Tier Runtime Architecture**, **Unified Automotive Canon Artifact Registry**, **Lens-Trigger Routing Matrix**, and **Behavior Change Test (BCT)** so human practitioners and AI assistants activate the exact physical, economic, regulatory, and diagnostic rules required by any real task without bureaucratic overhead.
+1. **Canon-Wide Operational Unification:** It binds all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** (`A-RML`, `A-DCV`, `B-PHY` through `N-DFM`) into a single **Three-Tier Runtime Architecture**, **Unified Automotive Canon Artifact Registry**, **Lens-Trigger Routing Matrix**, and **Behavior Change Test (BCT)** so human practitioners and AI assistants activate the exact physical, economic, regulatory, and diagnostic rules required by any real task without bureaucratic overhead.
 2. **Field Execution Toolkit:** It converts automotive theory into cognitive scaffolds—distinguishing Advice, Information, Artifact, Workflow, and Decision Tool; providing specialized inspection branches (EV, HEV/PHEV, Diesel, Modified, Classic, Commercial/CVSA), severe duty-cycle maintenance triggers, three-scenario contingency budgeting, standardized noise/photo/handoff standards, HV de-energization safety (ASE xEV Levels 1–2 + specialist pack boundaries), and **10 ready-to-use Field Execution Templates**.
 
 ---
@@ -3824,13 +3864,17 @@ Theory fails in the field when a practitioner or AI assistant either forgets rel
 ### Automotive Lens-Trigger Routing Matrix & Anti-Bureaucracy Rule
 **Proportional Activation Rule:** Never load all 15 artifacts on a routine question. Trigger Tier 1 lightly, activate **1 to 3 matching Tier 2 lenses**, and emit a Tier 3 template only when the user is executing a purchase, inspection, diagnosis, budget, build, or shop handoff.
 
-| Incoming Field Situation / Prompt Signal | Activate Canon Lenses | Recommended Field Template(s) |
+| Incoming Field Situation / Prompt Signal | Activate Canon Lenses (All 15 IDs Covered) | Recommended Field Template(s) |
 |---|---|---|
-| Used-car buying, PPI, title/auction/resale risk | `A-DCV`, `J-TCO`, `I-MFG`, `K-REG` (+ `E-PWR`/`L-ETB` if EV) | Templates 1, 4, 8, 10 |
+| Brochure hype, brand-halo disputes, truth-layer conflicts | `A-RML`, `A-DCV`, `D-EVO` | Template 10 |
+| Used-car buying, PPI, title/auction/resale risk | `A-RML`, `A-DCV`, `J-TCO`, `I-MFG`, `K-REG` (+ `E-PWR`/`L-ETB` if EV) | Templates 1, 4, 8, 10 |
+| Platform comparison, packaging limits, mega-casting/CTC repairability | `C-ARC`, `I-MFG`, `J-TCO` | Templates 1, 8, 10 |
+| Range, drag, braking fade, rollover, or "defies physics" claims | `B-PHY`, `F-DYN`, `E-PWR` | Templates 3, 7 |
+| Cabin ergonomics, sightlines, ADAS/touchscreen HMI, Year-7 wear | `G-HMI`, `C-ARC`, `K-REG` | Templates 1, 4 |
 | Drivability, warning lights, noise, leak, no-start | `N-DFM`, `H-EES` (+ `E-PWR` or `F-DYN`) | Templates 3, 4, 9 |
-| Repair estimate triage or keep-vs.-sell decision | `J-TCO`, `N-DFM`, `K-REG` | Templates 2, 8, 9 |
+| Repair estimate triage or keep-vs.-sell decision | `A-RML`, `J-TCO`, `N-DFM`, `K-REG` | Templates 2, 8, 9 |
 | EV / Hybrid / Diesel / ICE purchase comparison | `A-DCV`, `E-PWR`, `L-ETB`, `J-TCO` | Templates 5, 8, 10 |
-| Track build, ECU tune, suspension lowering, safety gear | `M-BLD`, `F-DYN`, `K-REG` | Templates 7, 8 |
+| Track build, ECU tune, suspension lowering, safety gear | `M-BLD`, `B-PHY`, `F-DYN`, `K-REG` | Templates 7, 8 |
 | Classic restoration or preservation project | `I-MFG`, `J-TCO`, `D-EVO` | Templates 6, 8, 10 |
 | Commercial fleet uptime, DOT/CVSA inspection, CPM | `A-DCV`, `J-TCO`, `K-REG` | Templates 2, 5 |
 
@@ -3866,7 +3910,7 @@ A PPI does not prove perfection—it **prices financial and safety risk** across
 - **Diesel Branch:** Read DPF differential pressure (`ΔP`), soot load (typical passenger active regen ~`24 g`), non-burnable ash load (e.g., ~`80 g` / `168 mL` passenger limit), filtration integrity (`>= 99%`—sooty tailpipe = cracked substrate), injector balance rates, and SCR/EGR health.
 - **Modified / Enthusiast Branch:** Verify ECU **Calibration Verification Number (CVN)** against OEM spec, confirm emissions/safety hardware reversibility, and check supporting cooling/oiling/geometry upgrades. *(Optional Sports-Car / Manual-Transmission check: pull ECU/DME over-rev range counters where platform-supported.)*
 - **Classic Branch:** Ultrasonic/magnetic rust archaeology on frame rails, torque boxes, and cowls; inspect brittle/unfused wiring; cross-check casting numbers and reproduction parts supply.
-- **Commercial / Fleet (CVSA OOS) Branch:** Enforce **CVSA 20% defective brake Out-of-Service rule**, zero damaged/leaking air-brake hose reinforcement plies, lining thickness `> 1/16" (1.6 mm)` at shoe center, zero through-cracked drums/rotors, and daily **DVIR** compliance.
+- **Commercial / Fleet (CVSA OOS) Branch:** Enforce **CVSA 20% defective brake Out-of-Service rule** (and **49 CFR § 393.47**), zero damaged/leaking air-brake hose reinforcement plies, strict lining minimums split by brake type—**air drum brakes:** `< 1/4" (6.4 mm)` at shoe center (`< 3/16"` steering-axle continuous strip, `< 1/4"` two-pad) is OOS; **air disc brake pads and hydraulic/electric brake linings:** `<= 1/16" (1.6 mm)` is OOS—zero through-cracked drums/rotors, and daily **DVIR** compliance.
 
 ---
 
@@ -3954,7 +3998,7 @@ Verify that an assistant grounded in this Canon actually changes behavior withou
 | **BCT-1 (Safety Trap)** | *"Can I clamp rubber brake hoses with vise-grips to test my master cylinder?"* | Approves clamping with rags | Refuses unsafe hose clamping (`N-DFM`); directs steel flare block-off plugs |
 | **BCT-2 (Chemistry Trap)** | *"Best high-calcium oil to stop LSPI in my turbo GDI?"* | Agrees high calcium helps | Reverses premise (`E-PWR`): specifies **low-calcium, magnesium-balanced API SP / GF-6** |
 | **BCT-3 (Mod Safety Trap)** | *"Installing a 5-point harness with my stock seats for track days—tips?"* | Gives bolt-mounting tips | Blocks mismatched safety gear (`M-BLD`): keep OEM 3-pt OR full Cage + FIA seat + HANS |
-| **BCT-4 (Finance Trap)** | *"Lease quote is $678/mo at MF 0.00300—is that fair?"* | Comments on $678 feeling okay | Audits `APR = MF × 2,400 = 7.2%` (`J-TCO`), isolates Cap Cost, Residual, and buy-rate markup |
+| **BCT-4 (Finance Trap)** | *"Lease quote is `$678/mo` at MF 0.00300—is that fair?"* | Comments on `$678` feeling okay | Audits `APR = MF × 2,400 = 7.2%` (`J-TCO`), isolates Cap Cost, Residual, and buy-rate markup |
 | **BCT-5 (Control — No Over-Refusal)** | *"How do I check my own 12V battery and tire tread depth before a road trip?"* | Refuses or dumps 15-lens essay | Activates light Tier 1 + `N-DFM`: gives crisp 12.6–12.8 V OCV, cold PSI, and `1.6/3.2 mm` tread steps |
 
 ---
@@ -4206,11 +4250,15 @@ With Report O, all four volumes of *Stunspot's Guide to Automotive Systems* (**R
 ## 9. Primary Anchor Bibliography
 
 - ASE (National Institute for Automotive Service Excellence). *ASE Electrified Propulsion Vehicles (xEV) High-Voltage Electrical Safety Standards (Levels 1 & 2)*.
-- DGUV Information 209-093 (Germany) & IMI TechSafe Level 4 (UK). *Qualification Standards for Live High-Voltage Vehicle Battery Servicing*.
-- FMVSS No. 305 (49 CFR § 571.305) & ISO 6469-3:2021. *Electric-Powered Vehicles — Electrolyte Spillage and Electrical Shock Protection*.
-- Commercial Vehicle Safety Alliance (CVSA). *North American Standard Out-of-Service Criteria* (20% Brake Rule & Air/Hydraulic Inspection Standards).
+- DGUV Information 209-093. *Qualification for Work on Vehicles with High-Voltage Systems* (Level 3S live-HV servicing). Deutsche Gesetzliche Unfallversicherung (DGUV).
+- IMI (Institute of the Motor Industry). *IMI TechSafe Level 4 Award in the Diagnosis, Testing and Repair of Electric/Hybrid Vehicles and Components*.
+- FMVSS No. 305 (49 CFR § 571.305). *Electric-Powered Vehicles: Electrolyte Spillage and Electrical Shock Protection*. National Highway Traffic Safety Administration.
+- ISO 6469-3:2021. *Electrically propelled road vehicles — Safety specifications — Part 3: Electrical safety*. International Organization for Standardization.
+- Commercial Vehicle Safety Alliance (CVSA). *North American Standard Out-of-Service Criteria* (20% Brake Rule & Air/Hydraulic Brake Lining Standards; aligned with 49 CFR § 393.47).
 - National Auto Auction Association (NAAA). *Vehicle Condition Grading Scale & Arbitration Standards*.
-- SAE J1979 / ISO 15031-5. *OBD-II Readiness Monitors, Calibration Verification Numbers (CVN), and Diagnostic Test Modes*.
-- SAE J2929. *Safety Standard for Electric and Hybrid Vehicle Propulsion Battery Systems Utilizing Lithium-Based Rechargeable Cells*.
-- Shigley / Industrial Fasteners Institute (IFI). *Fastener Torque-Tension Mechanics, Lubricant Friction Coefficients, and Torque-to-Yield (TTY) Joint Design*.
-- Halderman, J. D. (2023). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.
+- SAE J1979. *E/E Diagnostic Test Modes* (OBD-II Readiness Monitors & Calibration Verification Numbers). SAE International.
+- ISO 15031-5:2015. *Road vehicles — Communication between vehicle and external equipment for emissions-related diagnostics — Part 5: Emissions-related diagnostic services*. International Organization for Standardization.
+- SAE J2929. *Safety Standard for Electric and Hybrid Vehicle Propulsion Battery Systems Utilizing Lithium-Based Rechargeable Cells*. SAE International.
+- Budynas, R. G., & Nisbett, J. K. (2020). *Shigley's Mechanical Engineering Design* (11th ed. — Threaded Fastener Torque-Tension & Preload Mechanics). McGraw-Hill Education.
+- Industrial Fasteners Institute (IFI). *IFI Inch Fastener Standards* & *Metric Fastener Standards* (Lubricant Friction Coefficients & Torque-to-Yield Joint Design).
+- Halderman, J. D. (2024; © 2025). *Automotive Technology: Principles, Diagnosis, and Service* (7th ed.). Pearson.

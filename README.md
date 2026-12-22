@@ -62,7 +62,7 @@ This release includes compiled packs for **Vol. 1 (A–D)**, **Vol. 2 (E–J)**,
 
 ## What This Canon Covers
 
-The canon runs from **A** through **O**, anchored by 15 reusable operational Canon IDs (`A-RML`/`A-DCV` through `N-DFM`) unified by Report O's three-tier runtime routing and 10 field execution templates:
+The canon runs from **A** through **O**, anchored by **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** (`A-RML`/`A-DCV` through `N-DFM`) unified by Report O's three-tier runtime routing and 10 field execution templates:
 
 - **A (`A-RML`, `A-DCV`) — Reality Modeling:** Vehicles as machines, financed assets, safety envelopes, repair objects, emissions sources, data nodes, and duty-cycle stress vectors.
 - **B (`B-PHY`) — Physical Fundamentals:** Motion, energy scaling, traction, load transfer, damping, heat, aerodynamics, acoustics, and dimensional reasoning.
