@@ -1,3 +1,8 @@
+---
+title: Canon Map
+description: Report sequence, Canon IDs (A-RML through N-DFM), and volume architecture for Stunspot's Guide to Automotive Systems.
+---
+
 # Canon Map — Stunspot's Guide to Automotive Systems
 
 **The Automotive Systems Canon** maps vehicle knowledge as a causal system: machine physics, platform architecture, manufacturing reality, ownership economics, regulation, energy infrastructure, diagnostic evidence, and practitioner workflow.

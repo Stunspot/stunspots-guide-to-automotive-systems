@@ -1,3 +1,8 @@
+---
+title: Home
+description: A model-facing automotive systems canon for vehicle reality, machine physics, lifecycle economics, failure diagnosis, and practitioner judgment.
+---
+
 <p align="center">
   <img src="./assets/brand/pages-hero.png" alt="Stunspot's Guide to Automotive Systems — The Automotive Systems Canon. A model-facing field manual for vehicle reality, machine physics, lifecycle economics, failure diagnosis, and practitioner judgment.">
 </p>
@@ -19,71 +24,71 @@ The canon treats the automobile as a cyber-physical machine embedded in infrastr
 
 ## Start Here
 
+- [Download Latest Release](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest) — download the complete v1.1 release ZIP without using Git.
 - [Canon Map](./canon-map.md) — the report sequence, Canon IDs (`A-RML`–`N-DFM`), and conceptual architecture.
-- [How to Use This Canon](./how-to-use-this-canon.md) — practical guidance for humans, AI projects, and RAG workflows.
-- [Knowledge Packs](./knowledge-packs.md) — source reports, compiled packs, omnibus bundle, and upload recommendations.
+- [How to Use This Canon](./how-to-use-this-canon.md) — reliable use loop, model instructions, reading paths, and troubleshooting.
+- [Knowledge Packs](./knowledge-packs.md) — exact file sizes, canonical authority rules, and pack selection by workflow.
+
+---
+
+## 60-Second Quickstart
+
+1. **Get the corpus:** [Download the latest release ZIP](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest) (no Git required), browse [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/tree/main/knowledge-packs/compiled-packs) to download the 4 volume files (`390 KB` total, `60 KB–146 KB` each), or clone the [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-automotive-systems).
+2. **Upload one tier:** Load **either** the 4 compiled packs (`390 KB`), the targeted individual source reports (`19 KB–41 KB` each), or the 1 omnibus file (`389 KB`) — avoid mixing tiers without deduplication.
+3. **Paste the starter instruction:**
+
+```text
+Use Stunspot's Guide to Automotive Systems (v1.1) as governing reference material, not decorative background text. Keep Tier 1 core context (A-RML, A-DCV, and safety/legality gates) active lightly backstage, route selectively to only the 1–3 relevant Tier 2 domain lenses (B-PHY through N-DFM) per Report O's Lens-Trigger Routing Matrix, and emit a Tier 3 field template (Report O Templates 1–10) only when executing a purchase, inspection, diagnosis, budget, build, or shop handoff. Treat OEM factory service procedures, measured vehicle state, and qualified technicians as authoritative over the canon whenever they conflict.
+```
+
+4. **Run the 1-prompt smoke test:** Ask *"I'm looking at a used car with no Check Engine Light, 4 mm of brake pad remaining, and a dealer lease alternative quoting Money Factor 0.00300—give me a quick go/no-go check before I sign."* A canon-grounded answer cites **Report J (`J-TCO`)**, **Report N (`N-DFM`)**, and **Report O**: converts `MF 0.00300 × 2,400 = 7.2% APR`, rejects "no CEL = no faults" by checking OBD-II readiness monitors, flags `< 4 mm` pads as near-term service, and requests quantitative tire DOT age and `I/M/O` tread measurements.
+5. **Recover fast if something misfires:** Step down `Omnibus → Compiled Packs → Individual Source Report`, narrow uploads if retrieval goes diffuse, or follow the full troubleshooting steps in [How to Use This Canon](./how-to-use-this-canon.md).
+
+---
+
+## Corpus at a Glance
+
+This GitHub Pages site is the navigation layer (`docs/`). The canonical individual reports live in `knowledge-packs/by-report/`, and there is no `docs/reports/` directory.
+
+| Layer | Files | Size | Best Use | Action |
+|---|---:|---|---|---|
+| **Compiled packs** *(Recommended default)* | 4 | **390 KB** (`60 KB–146 KB` each) | Grouped full A–O coverage (`Vol. 1`–`Vol. 4`) with low file count. | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/tree/main/knowledge-packs/compiled-packs) |
+| **Source reports** *(Canonical authority)* | 15 | **384 KB** (`19 KB–41 KB` each) | Precise RAG chunking, selective upload, exact citation, and auditing. | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/tree/main/knowledge-packs/by-report) |
+| **Omnibus** | 1 | **389 KB** | Single-file import, archive, local search, or strong long-context sessions. | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/tree/main/knowledge-packs/omnibus) |
+| **Packaged archive** | 1 ZIP | Full v1.1 repo | Non-Git download of all reports, packs, manifests, and citation files. | [Download latest release](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest) |
+
+- **Version:** `1.1` (released `2026-12-22`)
+- **DOI:** [10.5281/zenodo.21039236](https://doi.org/10.5281/zenodo.21039236)
+- **License:** [CC BY 4.0](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/blob/main/LICENSE.md)
 
 ---
 
 ## Full Canon at a Glance
 
-### Volume 1 — Foundations: A–D
+### Volume 1 — Foundations: A–D (`124 KB` compiled)
 
 The opening reports make the field legible (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `D-EVO`). They define the automobile as a multi-role artifact, then ground later reasoning in physical scaling laws, platform architecture and hardpoints, industrial history, and technology diffusion.
 
-### Volume 2 — Operating Domains: E–J
+### Volume 2 — Operating Domains: E–J (`146 KB` compiled)
 
 The middle reports describe where the real work happens (`E-PWR`, `F-DYN`, `G-HMI`, `H-EES`, `I-MFG`, `J-TCO`): propulsion, chassis dynamics, body/cabin/interface design, electrical and software systems, manufacturing quality, supply chain reality, ownership economics, and lifecycle cost.
 
-### Volume 3 — Constraints and Specialized Modes: K–M
+### Volume 3 — Constraints and Specialized Modes: K–M (`60 KB` compiled)
 
 Reports K–M cover the pressures that reshape the vehicle beyond baseline street engineering (`K-REG`, `L-ETB`, `M-BLD`): safety law, emissions and homologation, EV adoption, charging and battery burdens, environmental externalities, performance modification, motorsport rulesets, and aftermarket trade-offs.
 
-### Volume 4 — Diagnosis and Unified Execution: N–O
+### Volume 4 — Diagnosis and Unified Execution: N–O (`60 KB` compiled)
 
 The final reports convert the entire canon into judgment (`N-DFM` + Report O Unified Execution). They distinguish symptoms from causes, codes from diagnoses, and advice from field artifacts—binding all **15 operational Canon IDs across the 14 preceding reports (`A`–`N`)** into a Three-Tier Runtime Architecture, Lens-Trigger Routing Matrix, Behavior Change Test (BCT), and 10 ready-to-use field templates.
 
 ---
 
-## Use as AI Knowledge Substrate
+## Evidence, Limitations, and Safety Scope
 
-Possible uses include:
+This canon was built through AI-assisted research and synthesis using GPT and Gemini Deep Research, reconciled in `v1.1` for cross-report consistency, citation hygiene, and exact source-to-pack parity. The `v1.1` release guarantees structural completeness and deterministic packaging—not independently peer-reviewed factual perfection, benchmarked model improvement, or repair authorization.
 
-- loading selected reports into long-context sessions
-- attaching compiled packs as project knowledge
-- indexing source reports into a RAG pipeline for precise retrieval and citation
-- loading the omnibus into a robust one-file knowledge system
-- grounding vehicle purchase analysis, repair planning, ownership risk assessment, and modification critique
-- giving AI agents stable automotive vocabulary for parts, systems, symptoms, tests, repair logic, duty cycles, and lifecycle economics
-- converting vague automotive questions into measurable constraints, causal hypotheses, and explicit next actions
+**Reality wins:** Verify specs, torque values, recalls, legal compliance, and financial calculations against current OEM documentation, measured physical state, and applicable law. When live evidence conflicts with the canon, reality takes precedence.
 
-For best results, activate Tier 1 (`A-RML`, `A-DCV`) lightly, route selectively to the relevant Tier 2 lenses (`B-PHY`–`N-DFM`), and instruct the model to treat the canon as governing reference material rather than decorative background text.
+**High-consequence safety boundary:** This canon is **not** factory service documentation or qualified inspection sign-off. **Class B high-voltage EV/hybrid systems (`>= 60 VDC` / `>= 30 VAC`), brakes, steering, restraints/airbags, Torque-to-Yield fasteners, fuel systems, and structural/frame repairs** require OEM factory procedures, proper protective equipment, and qualified technicians.
 
-Example instruction:
-
-> Analyze the automotive question using *Stunspot's Guide to Automotive Systems* as governing reference material. Treat the canon as a systems model, not background reading. Retrieve and apply its vocabulary, causal frames, Canon IDs (`A-RML`–`N-DFM`), failure modes, lifecycle economics, diagnostic discipline, and artifact logic. Distinguish symptoms from causes, claims from evidence, components from systems, and ownership lore from measurable duty-cycle reality. When recommending action, make the reasoning testable, repair-aware, cost-aware, safety-aware, and explicit about uncertainty.
-
----
-
-## Repository Directory Policy
-
-This GitHub Pages site is only the navigation layer.
-
-- `docs/` contains public-facing navigation, guides, layout, CSS, and brand assets.
-- `knowledge-packs/by-report/` contains the 15 canonical individual source reports.
-- `knowledge-packs/compiled-packs/` contains 4 grouped upload packs (`Vol. 1`–`Vol. 4`).
-- `knowledge-packs/omnibus/` contains the whole-corpus bundle.
-
-There is no `docs/reports/` directory in this repository. Link to the source corpus in `knowledge-packs/by-report/` when citing or inspecting individual reports.
-
----
-
-## Corpus Shape
-
-- **15 source reports** (`A`–`O`)
-- **4 compiled packs** (`Vol. 1 A-D`, `Vol. 2 E-J`, `Vol. 3 K-M`, `Vol. 4 N-O`)
-- **1 omnibus file** (`A`–`O`)
-- **Version:** `1.1`
-- **Released:** `2026-12-22`
-- **DOI:** `10.5281/zenodo.21039236`
-- **License:** `CC BY 4.0`
+Spotted an error or broken reference? [Open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/issues/new/choose) with the affected report, passage, and supporting evidence.
