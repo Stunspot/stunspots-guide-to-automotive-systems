@@ -1,5 +1,7 @@
 title: Stunspot's Guide to Automotive Systems
 description: The Automotive Systems Canon — a model-facing field manual for vehicle reality, machine physics, lifecycle economics, failure diagnosis, and practitioner judgment.
+url: "https://stunspot.github.io"
+baseurl: "/stunspots-guide-to-automotive-systems"
 show_downloads: false
 defaults:
   - scope:
