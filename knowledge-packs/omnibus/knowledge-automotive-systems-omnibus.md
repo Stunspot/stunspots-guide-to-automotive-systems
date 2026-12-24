@@ -1,11 +1,5 @@
 # Stunspot's Guide to Automotive Systems — Complete Omnibus
 
-Complete 15-report compiled omnibus (`A`–`O`) of *Stunspot's Guide to Automotive Systems* (v1.1), deterministically assembled verbatim from the canonical source reports in `knowledge-packs/by-report/`.
-
-> **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
-
-**Contents**
-
 **Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible**
 
 - [A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)
@@ -414,7 +408,7 @@ fields:
 ### Four-Volume Canon Handoff Rules
 
 Every later report in the four-volume canon inherits Report A's ontology and five invariants:
-1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**Report B**), platform hardpoints and interface contracts (**Report C**), and historical policy/diffusion forces (**Report D**).
+1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**[Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)**), platform hardpoints and interface contracts (**[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic)**), and historical policy/diffusion forces (**[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change)**).
 2. **Volume 2 (E–J):** Apply duty-cycle stress and repairability audits across propulsion (**E**), chassis dynamics (**F**), body/cabin/HMI (**G**), E/E and software (**H**), manufacturing quality (**I**), and ownership economics (**J**).
 3. **Volume 3 (K–M):** Audit regulatory proxies (**K**), energy-transition burden displacement (**L**), and performance stress redistribution (**M**) across all 12 truth layers.
 4. **Volume 4 (N–O):** Enforce causal diagnostic separation (**N**) and unify `A-RML` and `A-DCV` inside field execution workflows (**O**).
@@ -443,7 +437,7 @@ When authoritative sources clash (e.g., high J.D. Power/press praise vs. high in
 
 ## 14. What Report A Gives the Canon
 
-Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **Report B** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
+Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **[Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
 
 ---
 
@@ -465,13 +459,13 @@ Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-la
 
 ## 1. Abstract
 
-This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating Report A's socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
+This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)'s socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Report A (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
+**Inherited from [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
 
 **Governing Thesis:** *A vehicle in operation is a unified energy-conversion and force-negotiation system bounded by conservation laws, tire viscoelastic shear, convective heat rejection, structural geometry, and control bandwidth. Every design optimization moves along a physical trade-off frontier rather than escaping it.*
 
@@ -743,9 +737,9 @@ fields:
 ## 12. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report C (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
+- **[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic) (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
 - **Reports E–G (Vol. 2):** Apply `Q_dot = h·A·ΔT` and `I²·R` to propulsion (**E**), tire friction circles and load-transfer distribution to chassis dynamics (**F**), and crash-pulse work-energy plus vibration transmissibility to body/cabin ergonomics (**G**).
-- **Report M (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
+- **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
 
 ### Source Conflict Map
 - **Steady-State Classical Models vs. Transient Multi-Body Simulation:** Simplified bicycle and steady-state load-transfer equations isolate governing physics cleanly (`h/t`, `h/L`), whereas real chassis exhibit nonlinear bushing compliance (Payne effect), tire transient relaxation length, and aerodynamic pitch sensitivity. **Integration:** Use classical equations to bound claims and detect impossibilities first; escalate to K&C / Pacejka / CFD data for fine calibration.
@@ -768,7 +762,7 @@ fields:
 
 ## 14. What Report B Gives the Canon
 
-Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **Report C** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
+Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic)** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
 
 ---
 
@@ -791,13 +785,13 @@ Report B supplies the **Physical Backbone**: consistent primitives, exact power-
 
 ## 1. Abstract
 
-This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates Report B's physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
+This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)'s physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** Report A established that platforms constrain packaging and factory optimizations reshape field repairability; Report B proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
+**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) established that platforms constrain packaging and factory optimizations reshape field repairability; [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control) proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
 
 **Governing Thesis:** *Architecture is where physics becomes geometry, geometry becomes an interface contract, and interface contracts harden into tooling capital. Asking to "just move one part" rarely touches one part—it renegotiates structural load paths, occupant vision angles, thermal clearances, and factory weld fixtures across half the vehicle.*
 
@@ -958,7 +952,7 @@ Dedicated EV skateboards delete the engine bay and exhaust tunnel, placing a fla
 | **Cell-to-Body (CTB — e.g., BYD e-Platform 3.0)** | Pack top lid doubles as cabin floor; long prismatic Blade cells act as cross-beams (`>40,000 N·m/deg` BIW torsion; 10–15 mm lower height) | Bounded integration: high stiffness + low frontal area | Pack remains unboltable from below for full-pack swap or recycling. |
 | **Cell-to-Chassis (CTC — e.g., Tesla 4680 structural pack)** | Cylindrical cells polyurethane-bonded directly into chassis between front/rear mega-castings (~370 parts deleted) | Maximum factory assembly simplification & mass reduction | Cell-level servicing impossible; underbody enclosure dents trigger full structural pack replacement or total loss. |
 
-Remember Report B's battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
+Remember [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)'s battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
 
 ---
 
@@ -1045,7 +1039,7 @@ fields:
 ## 11. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report D (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
+- **[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change) (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
 - **Reports E–J (Vol. 2):** Build inside Report C's hardpoint envelope—propulsion packaging (**E**), suspension kinematics (**F**), cabin ergonomics and SAE J941 visibility (**G**), zonal E/E harness routing (**H**), stamping/casting/joining tolerances (**I**), and collision/insurance total-loss economics (**J**).
 - **Reports K–O (Vols. 3–4):** Enforce homologation and crash compatibility (**K**), structural battery lifecycle burdens (**L**), lowering/roll-center geometry limits (**M**), physical diagnostic access (**N**), and PPI structural inspection gates (**O**).
 
@@ -1069,7 +1063,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **Report D** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
+Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change)** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
 
 ---
 
@@ -1264,7 +1258,7 @@ Report D closes **Volume 1 (Foundations: A–D)**. With reality modeling (**A**)
 
 ## 12. What Report D Gives the Canon
 
-Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with Report E: Propulsion Systems)**.
+Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with [Report E](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic): Propulsion Systems)**.
 
 ---
 
@@ -1280,8 +1274,6 @@ Report D completes **Volume 1 (A–D)** by supplying **historical causality and 
 - U.S. EPA (1973–1975). *Evaluation of Honda Compound Vortex Controlled Combustion (CVCC) Powered Vehicles*.
 - Berry, S., Levinsohn, J., & Pakes, A. (1999). "Voluntary Export Restraints on Automobiles: Evaluating a Trade Policy." *American Economic Review*, 89(3), 400–430.
 - National Academy of Engineering (2023). *Memorial Tribute to François J. Castaing (1945–2023)* (AMC/Renault Jeep Cherokee XJ UniFrame engineering).
-
----
 
 ---
 
@@ -1648,7 +1640,7 @@ fields:
 
 ## 11. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report E governs energy storage, conversion, thermal rejection, drivetrain torque transmission, and HV propulsion safety. Tire/suspension dynamics belong to **Report F**, electrical buses/UDS fault trees to **Report H**, lifecycle emissions to **Report L**, and full diagnostic workflows to **Report N**.
+- **Boundary Discipline:** Report E governs energy storage, conversion, thermal rejection, drivetrain torque transmission, and HV propulsion safety. Tire/suspension dynamics belong to **[Report F](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel)**, electrical buses/UDS fault trees to **[Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles)**, lifecycle emissions to **[Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)**, and full diagnostic workflows to **[Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)**.
 - **Source Conflict Rule:** When OEM efficiency claims conflict with field reliability data, inspect **duty-cycle mismatch** (test cycle vs. real `A-DCV`), **HTHS/aftertreatment margins**, and **thermal derating duration** (peak 10-second power vs. continuous 30-minute power).
 
 > **Doctrine Capsule (`E-PWR`):** *Never evaluate a powertrain by peak brochure output or moving-part count. Trace the energy carrier through all five paths—Energy, Torque, Heat, Control, and Failure—against the vehicle's real duty cycle (`A-DCV`), and treat thermal management and lubrication/isolation margins as the true governors of durability.*
@@ -1657,10 +1649,10 @@ fields:
 
 ## 12. What Report E Gives the Canon
 
-- **To Report F (`F-DYN`):** Drivetrain torque delivery, motor instant-torque profiles, and electro-hydraulic blended braking handoffs.
-- **To Report H (`H-EES`):** High-voltage inverter switching (`dv/dt`), BMS isolation monitoring, and powertrain ECU control loops.
-- **To Report L (`L-ETB`):** Well-to-wheel propulsion efficiencies (ICE vs. HEV vs. BEV vs. 700 bar H2 FCEV).
-- **To Report M (`M-BLD`):** BMEP/piston-speed ceilings, compressor surge/choke limits, LSPI chemistry, and BTMS thermal derating envelopes.
+- **To [Report F](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel) (`F-DYN`):** Drivetrain torque delivery, motor instant-torque profiles, and electro-hydraulic blended braking handoffs.
+- **To [Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles) (`H-EES`):** High-voltage inverter switching (`dv/dt`), BMS isolation monitoring, and powertrain ECU control loops.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`):** Well-to-wheel propulsion efficiencies (ICE vs. HEV vs. BEV vs. 700 bar H2 FCEV).
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`):** BMEP/piston-speed ceilings, compressor surge/choke limits, LSPI chemistry, and BTMS thermal derating envelopes.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Harmonized ISO 6469-3 HV isolation thresholds (`100 Ω/V` DC / `500 Ω/V` AC), OEM-matched insulation test voltage discipline, and five-path fault triage.
 
 ---
@@ -1690,7 +1682,7 @@ This report continues **Volume 2** of *Stunspot's Guide to Automotive Systems* (
 
 ## 2. Inherited Foundations and Socio-Technical Chassis Tensions
 
-**Inherited from Volume 1 & Report E (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `E-PWR`):** Every acceleration, steering, or braking command terminates at four palm-sized viscoelastic tire contact patches inside a vehicle simultaneously acting as a Safety Envelope, Financed Asset, and Repair Object.
+**Inherited from Volume 1 & [Report E](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic) (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `E-PWR`):** Every acceleration, steering, or braking command terminates at four palm-sized viscoelastic tire contact patches inside a vehicle simultaneously acting as a Safety Envelope, Financed Asset, and Repair Object.
 
 - **Mega-Casting vs. Field Repairability:** Consolidating dozens of stamped steel rear-body parts into a single high-pressure die-cast aluminum mega-casting cuts factory cycle time and mass, but low-ductility cast sections can crack under moderate impacts (e.g., ~25 km/h), escalating once-routine sectioning repairs into structural replacements or insurance total losses.
 - **Sensor-Dense Crush Zones:** Mounting ADAS radars and cameras in bumper covers and mirrors satisfies Euro NCAP / UNECE GSR2 safety mandates while turning low-speed (~15 km/h) bumper contacts into multi-thousand-dollar replacements plus digital calibrations (CCC collision data shows multi-calibration claims rarely stay under $2,000).
@@ -1922,7 +1914,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report F governs tires, suspension K&C, steering feel, and braking mechanics. Cabin/ergonomics/ADAS sightlines belong to **Report G**, electrical fault diagnostics to **Report H**, motorsport modification margins to **Report M**, and structured shop verification to **Report N**.
+- **Boundary Discipline:** Report F governs tires, suspension K&C, steering feel, and braking mechanics. Cabin/ergonomics/ADAS sightlines belong to **[Report G](#g-automotive-body-cabin-and-human-interface-systems---exterior-design-interior-ergonomics-safety-space-visibility-comfort-and-meaning)**, electrical fault diagnostics to **[Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles)**, motorsport modification margins to **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)**, and structured shop verification to **[Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)**.
 - **Source Conflict Rule:** Separate **subjective road-test adjectives** from **objective instrumented baselines** (Milliken/Pacejka tire data, K&C rig compliance, shock-dyno F-V curves, ISO 13674-1 weave hysteresis). Never accept marketing claims that contradict friction-circle or rotor-mass conservation.
 
 > **Doctrine Capsule (`F-DYN`):** *Every chassis judgment starts and ends at the tire contact patch. Total load transfer is geometry; front-to-rear balance is roll stiffness; stopping once is tire adhesion; stopping ten times is rotor thermal mass, pad chemistry, and dry brake fluid.*
@@ -1931,10 +1923,10 @@ fields:
 
 ## 10. What Report F Gives the Canon
 
-- **To Report G (`G-HMI`):** Vibration transmission inputs (`f_r`, damper blow-off), EPS/BBW haptic feedback channels, and tire acoustic cues.
-- **To Report K (`K-REG`):** ABS/ESC control bandwidths and ADAS crush-zone fragility.
-- **To Report L (`L-ETB`):** EV mass/torque/regen-bias mechanics behind elevated tire wear and non-exhaust PM emissions.
-- **To Report M (`M-BLD`):** Upstream bushing compliance cascades, anti-Ackermann geometry, rotor heat partition, and ride-frequency aero targets.
+- **To [Report G](#g-automotive-body-cabin-and-human-interface-systems---exterior-design-interior-ergonomics-safety-space-visibility-comfort-and-meaning) (`G-HMI`):** Vibration transmission inputs (`f_r`, damper blow-off), EPS/BBW haptic feedback channels, and tire acoustic cues.
+- **To [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`K-REG`):** ABS/ESC control bandwidths and ADAS crush-zone fragility.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`):** EV mass/torque/regen-bias mechanics behind elevated tire wear and non-exhaust PM emissions.
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`):** Upstream bushing compliance cascades, anti-Ackermann geometry, rotor heat partition, and ride-frequency aero targets.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Field symptom-to-physics triage for steering wander, snap oversteer, brake fade vs. fluid boil, and EV inner-edge tire wear.
 
 ---
@@ -2157,7 +2149,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report G owns exterior aerodynamics/packaging, ergonomics, passive cabin survival, visibility, HMI workload, and interior material aging. Vehicle handling/tires belong to **Report F**, compute/sensor buses and ADAS software stacks to **Report H**, crash/homologation statutory matrices to **Report K**, and repair cost valuation to **Report J**.
+- **Boundary Discipline:** Report G owns exterior aerodynamics/packaging, ergonomics, passive cabin survival, visibility, HMI workload, and interior material aging. Vehicle handling/tires belong to **[Report F](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel)**, compute/sensor buses and ADAS software stacks to **[Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles)**, crash/homologation statutory matrices to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, and repair cost valuation to **[Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value)**.
 - **Source Conflict Rule:** Weigh **measured human-factors standards** (NHTSA glance telemetry, SAE J941/J287/J1100, ISO 2631-1, Euro NCAP 2026 protocols) above showroom journalism and interior-design marketing.
 
 > **Doctrine Capsule (`G-HMI`):** *Judge a body and cabin by Year-Seven ergonomics, direct sightlines, and eyes-free control under fatigue—never by showroom gloss or screen size. Physical controls for safety-critical tasks are not nostalgia; they are human-factors survival hardware.*
@@ -2166,10 +2158,10 @@ fields:
 
 ## 10. What Report G Gives the Canon
 
-- **To Report H (`H-EES`):** HMI latency budgets, DMS attention loops, and ADAS sensor-zone vulnerability.
-- **To Report I (`I-MFG`):** Shutline/flushness tolerance targets (`<= 3.5 mm`), BIW aperture reinforcement, and seat/trim quality gates.
-- **To Report J (`J-TCO`):** Exterior ADAS bumper repair inflation, panoramic/trim aging depreciation, and HVAC range economics.
-- **To Report K (`K-REG`):** FMVSS 216a roof-crush, Euro NCAP 2026 physical-control mandates, UNECE GSR2 DMS, and pedestrian hood-height tradeoffs.
+- **To [Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles) (`H-EES`):** HMI latency budgets, DMS attention loops, and ADAS sensor-zone vulnerability.
+- **To [Report I](#i-automotive-manufacturing-supply-chain-and-quality-systems---factories-suppliers-materials-tolerances-cost-structures-and-production-reality) (`I-MFG`):** Shutline/flushness tolerance targets (`<= 3.5 mm`), BIW aperture reinforcement, and seat/trim quality gates.
+- **To [Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value) (`J-TCO`):** Exterior ADAS bumper repair inflation, panoramic/trim aging depreciation, and HVAC range economics.
+- **To [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`K-REG`):** FMVSS 216a roof-crush, Euro NCAP 2026 physical-control mandates, UNECE GSR2 DMS, and pedestrian hood-height tradeoffs.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Cabin aging checklists (sunroof drains, blend-door actuators, bolster wear, HMI failures) for pre-purchase inspections and test drives.
 
 ---
@@ -2438,7 +2430,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report H owns low-voltage power distribution, vehicle networks, sensors/actuators, UDS/DSO diagnostics, ADAS compute/calibration, SDV/OTA lifecycle, cybersecurity, and ISO 26262 safety logic. HV propulsion conversion belongs to **Report E**, cabin ergonomics to **Report G**, statutory cybersecurity/recall regulations to **Report K**, and full shop diagnostic discipline to **Report N**.
+- **Boundary Discipline:** Report H owns low-voltage power distribution, vehicle networks, sensors/actuators, UDS/DSO diagnostics, ADAS compute/calibration, SDV/OTA lifecycle, cybersecurity, and ISO 26262 safety logic. HV propulsion conversion belongs to **[Report E](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic)**, cabin ergonomics to **[Report G](#g-automotive-body-cabin-and-human-interface-systems---exterior-design-interior-ergonomics-safety-space-visibility-comfort-and-meaning)**, statutory cybersecurity/recall regulations to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, and full shop diagnostic discipline to **[Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)**.
 - **Source Conflict Rule:** Always rank **direct oscilloscope/multimeter physical measurements** over buffered scan-tool PIDs, and **OEM wiring diagrams + freeze-frame causality** over generic DTC parts-cannon guesses.
 
 > **Doctrine Capsule (`H-EES`):** *Diagnose from the bottom up: clean power and sub-0.1 V grounds first, physical bus impedance and pin fit second, raw oscilloscope waveforms and plausibility third, and software/module condemnation last. A DTC is a clue, never a shopping list.*
@@ -2447,9 +2439,9 @@ fields:
 
 ## 11. What Report H Gives the Canon
 
-- **To Report I (`I-MFG`):** DoIP 100BASE-T1 factory flashing, backed-out pin risk, and `0.6°` EOL ADAS tunnel calibration tolerances.
-- **To Report J (`J-TCO`):** ADAS sensor calibration economics, windshield optical requirements, and SDV support-horizon depreciation risk.
-- **To Report K (`K-REG`):** ISO 26262 ASIL compliance, UNECE R155/R156 CSMS/SUMS obligations, and right-to-repair gateway tensions.
+- **To [Report I](#i-automotive-manufacturing-supply-chain-and-quality-systems---factories-suppliers-materials-tolerances-cost-structures-and-production-reality) (`I-MFG`):** DoIP 100BASE-T1 factory flashing, backed-out pin risk, and `0.6°` EOL ADAS tunnel calibration tolerances.
+- **To [Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value) (`J-TCO`):** ADAS sensor calibration economics, windshield optical requirements, and SDV support-horizon depreciation risk.
+- **To [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`K-REG`):** ISO 26262 ASIL compliance, UNECE R155/R156 CSMS/SUMS obligations, and right-to-repair gateway tensions.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Exact CAN impedance triage, loaded ground-drop thresholds, DSO injector/feed-pump signatures, and UDS verification gates.
 
 ---
@@ -2671,7 +2663,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report I owns factory forming, joining, paint, final assembly, battery cell/pack production, supplier logistics, IATF 16949 quality tools, and warranty-to-recall feedback loops. Collision/TCO valuation belongs to **Report J**, statutory recall law to **Report K**, lifecycle environmental mining/manufacturing emissions to **Report L**, and shop-floor fault isolation to **Report N**.
+- **Boundary Discipline:** Report I owns factory forming, joining, paint, final assembly, battery cell/pack production, supplier logistics, IATF 16949 quality tools, and warranty-to-recall feedback loops. Collision/TCO valuation belongs to **[Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value)**, statutory recall law to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, lifecycle environmental mining/manufacturing emissions to **[Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)**, and shop-floor fault isolation to **[Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)**.
 - **Source Conflict Rule:** Always reconcile owner forums (self-selected high-salience failures) against plant/model-year/VIN traceability and statistical warranty data before generalizing across an entire brand.
 
 > **Doctrine Capsule (`I-MFG`):** *Quality is not an aesthetic slogan or a country of origin—it is statistical process capability (`Cpk`), verified measurement systems (`MSA`), mature supplier PPAPs, and disciplined poka-yoke gates surviving real-world cost pressure.*
@@ -2680,9 +2672,9 @@ fields:
 
 ## 10. What Report I Gives the Canon
 
-- **To Report J (`J-TCO`, Vol. 2):** Factory CAPEX/amortization grammar, gigacasting vs. steel collision repair economics, and warranty-reserve math.
-- **To Report K (`K-REG`, Vol. 3):** `0.6°` ADAS EOL calibration tolerances, battery leak/isolation testing gates, and NHTSA/UNECE recall isolation mechanics.
-- **To Report L (`L-ETB`, Vol. 3):** Battery cell dry-room energy overhead (`-40 °C` / `-73 °C`), scrap rates, and embedded manufacturing footprints.
+- **To [Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value) (`J-TCO`, Vol. 2):** Factory CAPEX/amortization grammar, gigacasting vs. steel collision repair economics, and warranty-reserve math.
+- **To [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`K-REG`, Vol. 3):** `0.6°` ADAS EOL calibration tolerances, battery leak/isolation testing gates, and NHTSA/UNECE recall isolation mechanics.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`, Vol. 3):** Battery cell dry-room energy overhead (`-40 °C` / `-73 °C`), scrap rates, and embedded manufacturing footprints.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Factory-escape failure signatures (backed-out pins, cold welds, TIM voids, torque-angle faults) and Year-1 launch-risk screening during pre-purchase inspections.
 
 ---
@@ -2886,7 +2878,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report J owns depreciation, financing/lease math, floorplan economics, collision/insurance severity, title branding, Lemon Law recovery math, fleet CPM, and collector valuation. Regulatory compliance mandates belong to **Report K**, environmental/subsidy transition economics to **Report L**, and pre-purchase physical/OBD inspection execution to **Reports N & O**.
+- **Boundary Discipline:** Report J owns depreciation, financing/lease math, floorplan economics, collision/insurance severity, title branding, Lemon Law recovery math, fleet CPM, and collector valuation. Regulatory compliance mandates belong to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, environmental/subsidy transition economics to **[Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)**, and pre-purchase physical/OBD inspection execution to **Reports N & O**.
 - **Source Conflict Rule:** Date every market index or repair-severity figure explicitly (`2025–early 2026` MUVVI/CALE/Mitchell/Hagerty snapshots) and never extrapolate short-term wholesale spikes or promotional subsidies as permanent structural law.
 
 > **Doctrine Capsule (`J-TCO`):** *Price the whole lifecycle, not the monthly payment. Verify SOH, title provenance, ADAS insurance severity, and buy-rate financing separately—and never let sunk cost or holding time hide an aging maintenance cliff.*
@@ -2895,8 +2887,8 @@ fields:
 
 ## 10. What Report J Gives the Canon
 
-- **To Report K (`K-REG`, Vol. 3):** Actuarial link between regulatory ADAS mandates, crash-frequency reduction, and collision-severity inflation.
-- **To Report L (`L-ETB`, Vol. 3):** EV depreciation volatility, SOH resale confidence, registration fee surcharges, and fleet electrification CPM triggers.
+- **To [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`K-REG`, Vol. 3):** Actuarial link between regulatory ADAS mandates, crash-frequency reduction, and collision-severity inflation.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`, Vol. 3):** EV depreciation volatility, SOH resale confidence, registration fee surcharges, and fleet electrification CPM triggers.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Direct financial math feeding **Template 8 (Ownership Cost Forecast)**, **Template 10 (Buy/Walk-Away Synthesis)**, and **Template 2 (Repair Priority / Total-Loss Triage)**.
 
 ---
@@ -2912,8 +2904,6 @@ fields:
 - California Civil Code § 1793.2–1793.22 (*Song-Beverly Consumer Warranty Act* — Statutory Mileage Offset & Repurchase Formula).
 - ATRI (American Transportation Research Institute). *An Analysis of the Operational Costs of Trucking*.
 - Hagerty Valuation Tools / Hagerty Insider. (2025–2026). *Hagerty Market Rating & Collector Vehicle Valuation Indices*.
-
----
 
 ---
 
@@ -3095,7 +3085,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **Report L**, motorsport rulebooks to **Report M**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
+- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **[Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)**, motorsport rulebooks to **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
 - **Source Conflict Rule:** Always verify jurisdiction (US vs. EU), protocol version year, and statutory text (`CFR`, `UNECE`, `EU 2024/1257`) before resolving contradictory crash ratings, lighting rules, or emissions claims.
 
 > **Doctrine Capsule (`K-REG`):** *Compliance tests are bounded proxies, never universal safety guarantees. Keep protocol version, jurisdiction, recall-vs-TSB legal standing, and post-repair ADAS/emissions compliance drift explicit in every judgment.*
@@ -3104,8 +3094,8 @@ fields:
 
 ## 10. What Report K Gives the Canon
 
-- **To Report L (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
-- **To Report M (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** OBD-II readiness monitor logic, VIN recall vs. TSB screening, casting repair zones, and post-repair ADAS calibration liability gates.
 
 ---
@@ -3135,7 +3125,7 @@ This report continues **Volume 3** of *Stunspot's Guide to Automotive Systems* (
 
 ## 2. Inherited Foundations and the Burden-Redistribution Thesis
 
-**Inherited from Volumes 1–2 & Report K (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
+**Inherited from Volumes 1–2 & [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
 
 **Governing Thesis:** *Transitioning from petroleum combustion to electrification does not eliminate environmental, economic, or infrastructural burdens—it relocates, concentrates, and shifts them in time.*
 
@@ -3309,7 +3299,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **Report E**, statutory compliance texts to **Report K**, personal financing/depreciation math to **Report J**, and motorsport engineering to **Report M**.
+- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **[Report E](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic)**, statutory compliance texts to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, personal financing/depreciation math to **[Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value)**, and motorsport engineering to **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)**.
 - **Source Conflict Rule:** Reject any environmental or cost comparison that omits **LCA boundary, grid intensity assumptions, vehicle class matching, or real-world vs. laboratory duty cycle**.
 
 > **Doctrine Capsule (`L-ETB`):** *Every propulsion technology trades one set of burdens for another. State the LCA boundary, check real charging access and utility factor, respect Well-to-Wheel thermodynamics, and account for non-exhaust PM, grid peaks, and structural repairability before declaring a winner.*
@@ -3318,7 +3308,7 @@ fields:
 
 ## 11. What Report L Gives the Canon
 
-- **To Report M (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Real-world SOH/range evaluation, saltwater-immersion flood screening, public-charging diagnostic failure modes, and buyer powertrain-fit screening by housing and climate.
 
 ---
@@ -3539,7 +3529,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **Report K**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
+- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
 - **Source Conflict Rule:** Prefer instrumented **data logs, oil analysis, tire pyrometers, shock dynos, and Marin metallurgy** over forum folklore, single-pull dyno sheets, and marketing "Stage" labels.
 
 > **Doctrine Capsule (`M-BLD`):** *Performance without integration is stress redistribution with better marketing, and thermal management is the adult supervision of power. Upgrade stopping, cooling, oiling, geometry, and matched safety systems before adding output—and validate every change with logs, not adjectives.*
@@ -3548,8 +3538,8 @@ fields:
 
 ## 11. What Report M Gives the Canon
 
-- **To Report N (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
-- **To Report O (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
+- **To [Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline) (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
+- **To [Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools) (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
 
 ---
 
@@ -3564,8 +3554,6 @@ fields:
 - SCCA (Sports Car Club of America). *General Competition Rules (GCR)* — Roll Cage Tubing & Scrutineering Specifications.
 - U.S. Environmental Protection Agency (EPA). *Clean Air Act Mobile Source Anti-Tampering and Defeat Device Enforcement Policy*.
 - California Air Resources Board (CARB). *Aftermarket, Performance, and Add-On Parts Executive Order (EO) Program*.
-
----
 
 ---
 
@@ -3780,11 +3768,11 @@ fields:
 
 ## 9. Boundary Discipline, Doctrine Capsule & Continuity to Report O
 
-- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **Report O**.
+- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **[Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools)**.
 
 > **Doctrine Capsule (`N-DFM`):** *Never condemn a component from a fault code, static open-circuit voltage, or owner self-diagnosis. Reproduce the symptom, split hypotheses with a valid discriminating test, separate proximate failure from root cause, and verify the fix under the exact conditions that broke it.*
 
-- **Handoff to Report O:** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into Report O's **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
+- **Handoff to [Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools):** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into [Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools)'s **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
 
 ---
 
@@ -3845,21 +3833,21 @@ Theory fails in the field when a practitioner or AI assistant either forgets rel
 
 | Canon ID | Artifact Name | Owning Report | Vol. | Runtime Tier | Primary Failure Prevented |
 |---|---|---|---|---|---|
-| **`A-RML`** | Reality-Model & Truth-Layer Audit | Report A | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
-| **`A-DCV`** | Duty-Cycle Stress Vector | Report A | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
-| **`B-PHY`** | Physical Limit & Scaling-Law Audit | Report B | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
-| **`C-ARC`** | Platform Hardpoint & Interface Record | Report C | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
-| **`D-EVO`** | Era, Diffusion & Policy Context Tag | Report D | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
-| **`E-PWR`** | Five-Path Energy-Conversion Record | Report E | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
-| **`F-DYN`** | Chassis & Tire Dynamics Record | Report F | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
-| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | Report G | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
-| **`H-EES`** | Seven-Path E/E & Network Record | Report H | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
-| **`I-MFG`** | Manufacturing & Quality-Escape Record | Report I | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
-| **`J-TCO`** | Lifecycle Economics & Finance Ledger | Report J | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
-| **`K-REG`** | Compliance & Public-Risk Record | Report K | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
-| **`L-ETB`** | Energy-Transition Burden Matrix | Report L | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
-| **`M-BLD`** | Build-Integrity & Stress-Margin Record | Report M | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
-| **`N-DFM`** | Field-Medicine Diagnostic Record | Report N | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
+| **`A-RML`** | Reality-Model & Truth-Layer Audit | [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
+| **`A-DCV`** | Duty-Cycle Stress Vector | [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
+| **`B-PHY`** | Physical Limit & Scaling-Law Audit | [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control) | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
+| **`C-ARC`** | Platform Hardpoint & Interface Record | [Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic) | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
+| **`D-EVO`** | Era, Diffusion & Policy Context Tag | [Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change) | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
+| **`E-PWR`** | Five-Path Energy-Conversion Record | [Report E](#e-automotive-propulsion-systems---internal-combustion-hybrid-electric-fuel-air-heat-and-drivetrain-logic) | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
+| **`F-DYN`** | Chassis & Tire Dynamics Record | [Report F](#f-automotive-chassis-and-vehicle-dynamics-systems---suspension-steering-brakes-tires-handling-ride-and-road-feel) | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
+| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | [Report G](#g-automotive-body-cabin-and-human-interface-systems---exterior-design-interior-ergonomics-safety-space-visibility-comfort-and-meaning) | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
+| **`H-EES`** | Seven-Path E/E & Network Record | [Report H](#h-automotive-electrical-electronic-and-software-systems---sensors-networks-control-modules-diagnostics-adas-infotainment-and-software-defined-vehicles) | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
+| **`I-MFG`** | Manufacturing & Quality-Escape Record | [Report I](#i-automotive-manufacturing-supply-chain-and-quality-systems---factories-suppliers-materials-tolerances-cost-structures-and-production-reality) | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
+| **`J-TCO`** | Lifecycle Economics & Finance Ledger | [Report J](#j-automotive-market-ownership-and-lifecycle-economics---buying-selling-depreciation-financing-insurance-maintenance-cost-and-residual-value) | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
+| **`K-REG`** | Compliance & Public-Risk Record | [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
+| **`L-ETB`** | Energy-Transition Burden Matrix | [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
+| **`M-BLD`** | Build-Integrity & Stress-Margin Record | [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
+| **`N-DFM`** | Field-Medicine Diagnostic Record | [Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline) | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
 
 ### Automotive Lens-Trigger Routing Matrix & Anti-Bureaucracy Rule
 **Proportional Activation Rule:** Never load all 15 artifacts on a routine question. Trigger Tier 1 lightly, activate **1 to 3 matching Tier 2 lenses**, and emit a Tier 3 template only when the user is executing a purchase, inspection, diagnosis, budget, build, or shop handoff.

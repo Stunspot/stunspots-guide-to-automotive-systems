@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens"
+description: "This report continues Volume 3 of Stunspot's Guide to Automotive Systems (Report L) by evaluating the automotive energy transition not as an ideological binary, but as a system-wide redistribution of environmental, material, grid."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - energy
+  - transition
+  - environmental
+  - l-etb
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-i-mfg
+    resource: "/i-automotive-manufacturing-supply-chain-and-quality-systems.md"
+    title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+  - id: canon-j-tco
+    resource: "/j-automotive-market-ownership-and-lifecycle-economics.md"
+    title: "J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value"
+  - id: canon-k-reg
+    resource: "/k-automotive-safety-regulation-and-compliance-systems.md"
+    title: "K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-ETB"
+x-cd-volume: "Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules"
+---
 # L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens
 
 ## 1. Abstract
@@ -8,7 +59,7 @@ This report continues **Volume 3** of *Stunspot's Guide to Automotive Systems* (
 
 ## 2. Inherited Foundations and the Burden-Redistribution Thesis
 
-**Inherited from Volumes 1–2 & Report K (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
+**Inherited from Volumes 1–2 & [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
 
 **Governing Thesis:** *Transitioning from petroleum combustion to electrification does not eliminate environmental, economic, or infrastructural burdens—it relocates, concentrates, and shifts them in time.*
 
@@ -182,7 +233,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **Report E**, statutory compliance texts to **Report K**, personal financing/depreciation math to **Report J**, and motorsport engineering to **Report M**.
+- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **[Report E](./e-automotive-propulsion-systems.md)**, statutory compliance texts to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, personal financing/depreciation math to **[Report J](./j-automotive-market-ownership-and-lifecycle-economics.md)**, and motorsport engineering to **[Report M](./m-automotive-performance-motorsport-and-modification-systems.md)**.
 - **Source Conflict Rule:** Reject any environmental or cost comparison that omits **LCA boundary, grid intensity assumptions, vehicle class matching, or real-world vs. laboratory duty cycle**.
 
 > **Doctrine Capsule (`L-ETB`):** *Every propulsion technology trades one set of burdens for another. State the LCA boundary, check real charging access and utility factor, respect Well-to-Wheel thermodynamics, and account for non-exhaust PM, grid peaks, and structural repairability before declaring a winner.*
@@ -191,7 +242,7 @@ fields:
 
 ## 11. What Report L Gives the Canon
 
-- **To Report M (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
+- **To [Report M](./m-automotive-performance-motorsport-and-modification-systems.md) (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Real-world SOH/range evaluation, saltwater-immersion flood screening, public-charging diagnostic failure modes, and buyer powertrain-fit screening by housing and climate.
 
 ---

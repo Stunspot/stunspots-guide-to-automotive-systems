@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+description: "This report continues Volume 2 of Stunspot's Guide to Automotive Systems (Report F) by grounding handling, ride comfort, steering feel, and braking performance in classical mechanics, viscoelastic polymer physics, suspension elast."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - chassis
+  - vehicle
+  - dynamics
+  - f-dyn
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report F (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "F"
+x-cd-artifact-id: "F-DYN"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel
 
 ## 1. Abstract
@@ -8,7 +53,7 @@ This report continues **Volume 2** of *Stunspot's Guide to Automotive Systems* (
 
 ## 2. Inherited Foundations and Socio-Technical Chassis Tensions
 
-**Inherited from Volume 1 & Report E (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `E-PWR`):** Every acceleration, steering, or braking command terminates at four palm-sized viscoelastic tire contact patches inside a vehicle simultaneously acting as a Safety Envelope, Financed Asset, and Repair Object.
+**Inherited from Volume 1 & [Report E](./e-automotive-propulsion-systems.md) (`A-RML`, `A-DCV`, `B-PHY`, `C-ARC`, `E-PWR`):** Every acceleration, steering, or braking command terminates at four palm-sized viscoelastic tire contact patches inside a vehicle simultaneously acting as a Safety Envelope, Financed Asset, and Repair Object.
 
 - **Mega-Casting vs. Field Repairability:** Consolidating dozens of stamped steel rear-body parts into a single high-pressure die-cast aluminum mega-casting cuts factory cycle time and mass, but low-ductility cast sections can crack under moderate impacts (e.g., ~25 km/h), escalating once-routine sectioning repairs into structural replacements or insurance total losses.
 - **Sensor-Dense Crush Zones:** Mounting ADAS radars and cameras in bumper covers and mirrors satisfies Euro NCAP / UNECE GSR2 safety mandates while turning low-speed (~15 km/h) bumper contacts into multi-thousand-dollar replacements plus digital calibrations (CCC collision data shows multi-calibration claims rarely stay under $2,000).
@@ -240,7 +285,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report F governs tires, suspension K&C, steering feel, and braking mechanics. Cabin/ergonomics/ADAS sightlines belong to **Report G**, electrical fault diagnostics to **Report H**, motorsport modification margins to **Report M**, and structured shop verification to **Report N**.
+- **Boundary Discipline:** Report F governs tires, suspension K&C, steering feel, and braking mechanics. Cabin/ergonomics/ADAS sightlines belong to **[Report G](./g-automotive-body-cabin-and-human-interface-systems.md)**, electrical fault diagnostics to **[Report H](./h-automotive-electrical-electronic-and-software-systems.md)**, motorsport modification margins to **[Report M](./m-automotive-performance-motorsport-and-modification-systems.md)**, and structured shop verification to **[Report N](./n-automotive-failure-modes-and-diagnostic-logic.md)**.
 - **Source Conflict Rule:** Separate **subjective road-test adjectives** from **objective instrumented baselines** (Milliken/Pacejka tire data, K&C rig compliance, shock-dyno F-V curves, ISO 13674-1 weave hysteresis). Never accept marketing claims that contradict friction-circle or rotor-mass conservation.
 
 > **Doctrine Capsule (`F-DYN`):** *Every chassis judgment starts and ends at the tire contact patch. Total load transfer is geometry; front-to-rear balance is roll stiffness; stopping once is tire adhesion; stopping ten times is rotor thermal mass, pad chemistry, and dry brake fluid.*
@@ -249,10 +294,10 @@ fields:
 
 ## 10. What Report F Gives the Canon
 
-- **To Report G (`G-HMI`):** Vibration transmission inputs (`f_r`, damper blow-off), EPS/BBW haptic feedback channels, and tire acoustic cues.
-- **To Report K (`K-REG`):** ABS/ESC control bandwidths and ADAS crush-zone fragility.
-- **To Report L (`L-ETB`):** EV mass/torque/regen-bias mechanics behind elevated tire wear and non-exhaust PM emissions.
-- **To Report M (`M-BLD`):** Upstream bushing compliance cascades, anti-Ackermann geometry, rotor heat partition, and ride-frequency aero targets.
+- **To [Report G](./g-automotive-body-cabin-and-human-interface-systems.md) (`G-HMI`):** Vibration transmission inputs (`f_r`, damper blow-off), EPS/BBW haptic feedback channels, and tire acoustic cues.
+- **To [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`K-REG`):** ABS/ESC control bandwidths and ADAS crush-zone fragility.
+- **To [Report L](./l-automotive-energy-transition-and-environmental-systems.md) (`L-ETB`):** EV mass/torque/regen-bias mechanics behind elevated tire wear and non-exhaust PM emissions.
+- **To [Report M](./m-automotive-performance-motorsport-and-modification-systems.md) (`M-BLD`):** Upstream bushing compliance cascades, anti-Ackermann geometry, rotor heat partition, and ride-frequency aero targets.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Field symptom-to-physics triage for steering wander, snap oversteer, brake fade vs. fluid boil, and EV inner-edge tire wear.
 
 ---

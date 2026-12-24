@@ -1,3 +1,60 @@
+---
+type: Reference
+title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+description: "This report advances Volume 2 of Stunspot's Guide to Automotive Systems (Report I) by tracing how engineering design intent survives—or fails—high-volume industrialization."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - manufacturing
+  - supply
+  - chain
+  - i-mfg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-d-evo
+    resource: "/d-automotive-systems-evolution.md"
+    title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-g-hmi
+    resource: "/g-automotive-body-cabin-and-human-interface-systems.md"
+    title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-MFG"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality
 
 ## 1. Abstract
@@ -201,7 +258,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report I owns factory forming, joining, paint, final assembly, battery cell/pack production, supplier logistics, IATF 16949 quality tools, and warranty-to-recall feedback loops. Collision/TCO valuation belongs to **Report J**, statutory recall law to **Report K**, lifecycle environmental mining/manufacturing emissions to **Report L**, and shop-floor fault isolation to **Report N**.
+- **Boundary Discipline:** Report I owns factory forming, joining, paint, final assembly, battery cell/pack production, supplier logistics, IATF 16949 quality tools, and warranty-to-recall feedback loops. Collision/TCO valuation belongs to **[Report J](./j-automotive-market-ownership-and-lifecycle-economics.md)**, statutory recall law to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, lifecycle environmental mining/manufacturing emissions to **[Report L](./l-automotive-energy-transition-and-environmental-systems.md)**, and shop-floor fault isolation to **[Report N](./n-automotive-failure-modes-and-diagnostic-logic.md)**.
 - **Source Conflict Rule:** Always reconcile owner forums (self-selected high-salience failures) against plant/model-year/VIN traceability and statistical warranty data before generalizing across an entire brand.
 
 > **Doctrine Capsule (`I-MFG`):** *Quality is not an aesthetic slogan or a country of origin—it is statistical process capability (`Cpk`), verified measurement systems (`MSA`), mature supplier PPAPs, and disciplined poka-yoke gates surviving real-world cost pressure.*
@@ -210,9 +267,9 @@ fields:
 
 ## 10. What Report I Gives the Canon
 
-- **To Report J (`J-TCO`, Vol. 2):** Factory CAPEX/amortization grammar, gigacasting vs. steel collision repair economics, and warranty-reserve math.
-- **To Report K (`K-REG`, Vol. 3):** `0.6°` ADAS EOL calibration tolerances, battery leak/isolation testing gates, and NHTSA/UNECE recall isolation mechanics.
-- **To Report L (`L-ETB`, Vol. 3):** Battery cell dry-room energy overhead (`-40 °C` / `-73 °C`), scrap rates, and embedded manufacturing footprints.
+- **To [Report J](./j-automotive-market-ownership-and-lifecycle-economics.md) (`J-TCO`, Vol. 2):** Factory CAPEX/amortization grammar, gigacasting vs. steel collision repair economics, and warranty-reserve math.
+- **To [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`K-REG`, Vol. 3):** `0.6°` ADAS EOL calibration tolerances, battery leak/isolation testing gates, and NHTSA/UNECE recall isolation mechanics.
+- **To [Report L](./l-automotive-energy-transition-and-environmental-systems.md) (`L-ETB`, Vol. 3):** Battery cell dry-room energy overhead (`-40 °C` / `-73 °C`), scrap rates, and embedded manufacturing footprints.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Factory-escape failure signatures (backed-out pins, cold welds, TIM voids, torque-angle faults) and Year-1 launch-risk screening during pre-purchase inspections.
 
 ---

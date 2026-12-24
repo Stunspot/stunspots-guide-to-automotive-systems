@@ -1,3 +1,51 @@
+---
+type: Reference
+title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+description: "This report advances Volume 2 of Stunspot's Guide to Automotive Systems (Report G) by analyzing the vehicle as a lived human object: an exterior aerodynamic/crash/sensor boundary, an anthropometric survival and comfort workspace."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - body
+  - cabin
+  - human
+  - g-hmi
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-HMI"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning
 
 ## 1. Abstract
@@ -202,7 +250,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report G owns exterior aerodynamics/packaging, ergonomics, passive cabin survival, visibility, HMI workload, and interior material aging. Vehicle handling/tires belong to **Report F**, compute/sensor buses and ADAS software stacks to **Report H**, crash/homologation statutory matrices to **Report K**, and repair cost valuation to **Report J**.
+- **Boundary Discipline:** Report G owns exterior aerodynamics/packaging, ergonomics, passive cabin survival, visibility, HMI workload, and interior material aging. Vehicle handling/tires belong to **[Report F](./f-automotive-chassis-and-vehicle-dynamics-systems.md)**, compute/sensor buses and ADAS software stacks to **[Report H](./h-automotive-electrical-electronic-and-software-systems.md)**, crash/homologation statutory matrices to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, and repair cost valuation to **[Report J](./j-automotive-market-ownership-and-lifecycle-economics.md)**.
 - **Source Conflict Rule:** Weigh **measured human-factors standards** (NHTSA glance telemetry, SAE J941/J287/J1100, ISO 2631-1, Euro NCAP 2026 protocols) above showroom journalism and interior-design marketing.
 
 > **Doctrine Capsule (`G-HMI`):** *Judge a body and cabin by Year-Seven ergonomics, direct sightlines, and eyes-free control under fatigue—never by showroom gloss or screen size. Physical controls for safety-critical tasks are not nostalgia; they are human-factors survival hardware.*
@@ -211,10 +259,10 @@ fields:
 
 ## 10. What Report G Gives the Canon
 
-- **To Report H (`H-EES`):** HMI latency budgets, DMS attention loops, and ADAS sensor-zone vulnerability.
-- **To Report I (`I-MFG`):** Shutline/flushness tolerance targets (`<= 3.5 mm`), BIW aperture reinforcement, and seat/trim quality gates.
-- **To Report J (`J-TCO`):** Exterior ADAS bumper repair inflation, panoramic/trim aging depreciation, and HVAC range economics.
-- **To Report K (`K-REG`):** FMVSS 216a roof-crush, Euro NCAP 2026 physical-control mandates, UNECE GSR2 DMS, and pedestrian hood-height tradeoffs.
+- **To [Report H](./h-automotive-electrical-electronic-and-software-systems.md) (`H-EES`):** HMI latency budgets, DMS attention loops, and ADAS sensor-zone vulnerability.
+- **To [Report I](./i-automotive-manufacturing-supply-chain-and-quality-systems.md) (`I-MFG`):** Shutline/flushness tolerance targets (`<= 3.5 mm`), BIW aperture reinforcement, and seat/trim quality gates.
+- **To [Report J](./j-automotive-market-ownership-and-lifecycle-economics.md) (`J-TCO`):** Exterior ADAS bumper repair inflation, panoramic/trim aging depreciation, and HVAC range economics.
+- **To [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`K-REG`):** FMVSS 216a roof-crush, Euro NCAP 2026 physical-control mandates, UNECE GSR2 DMS, and pedestrian hood-height tradeoffs.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Cabin aging checklists (sunroof drains, blend-door actuators, bolster wear, HMI failures) for pre-purchase inspections and test drives.
 
 ---

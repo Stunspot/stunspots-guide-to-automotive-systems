@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+description: "This report opens Volume 2 of Stunspot's Guide to Automotive Systems (Report E) by reframing automotive propulsion as a coupled five-path energy-conversion chain (Energy, Torque, Heat, Control, and Failure)."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - propulsion
+  - internal
+  - combustion
+  - e-pwr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-d-evo
+    resource: "/d-automotive-systems-evolution.md"
+    title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-PWR"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic
 
 ## 1. Abstract
@@ -359,7 +404,7 @@ fields:
 
 ## 11. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report E governs energy storage, conversion, thermal rejection, drivetrain torque transmission, and HV propulsion safety. Tire/suspension dynamics belong to **Report F**, electrical buses/UDS fault trees to **Report H**, lifecycle emissions to **Report L**, and full diagnostic workflows to **Report N**.
+- **Boundary Discipline:** Report E governs energy storage, conversion, thermal rejection, drivetrain torque transmission, and HV propulsion safety. Tire/suspension dynamics belong to **[Report F](./f-automotive-chassis-and-vehicle-dynamics-systems.md)**, electrical buses/UDS fault trees to **[Report H](./h-automotive-electrical-electronic-and-software-systems.md)**, lifecycle emissions to **[Report L](./l-automotive-energy-transition-and-environmental-systems.md)**, and full diagnostic workflows to **[Report N](./n-automotive-failure-modes-and-diagnostic-logic.md)**.
 - **Source Conflict Rule:** When OEM efficiency claims conflict with field reliability data, inspect **duty-cycle mismatch** (test cycle vs. real `A-DCV`), **HTHS/aftertreatment margins**, and **thermal derating duration** (peak 10-second power vs. continuous 30-minute power).
 
 > **Doctrine Capsule (`E-PWR`):** *Never evaluate a powertrain by peak brochure output or moving-part count. Trace the energy carrier through all five paths—Energy, Torque, Heat, Control, and Failure—against the vehicle's real duty cycle (`A-DCV`), and treat thermal management and lubrication/isolation margins as the true governors of durability.*
@@ -368,10 +413,10 @@ fields:
 
 ## 12. What Report E Gives the Canon
 
-- **To Report F (`F-DYN`):** Drivetrain torque delivery, motor instant-torque profiles, and electro-hydraulic blended braking handoffs.
-- **To Report H (`H-EES`):** High-voltage inverter switching (`dv/dt`), BMS isolation monitoring, and powertrain ECU control loops.
-- **To Report L (`L-ETB`):** Well-to-wheel propulsion efficiencies (ICE vs. HEV vs. BEV vs. 700 bar H2 FCEV).
-- **To Report M (`M-BLD`):** BMEP/piston-speed ceilings, compressor surge/choke limits, LSPI chemistry, and BTMS thermal derating envelopes.
+- **To [Report F](./f-automotive-chassis-and-vehicle-dynamics-systems.md) (`F-DYN`):** Drivetrain torque delivery, motor instant-torque profiles, and electro-hydraulic blended braking handoffs.
+- **To [Report H](./h-automotive-electrical-electronic-and-software-systems.md) (`H-EES`):** High-voltage inverter switching (`dv/dt`), BMS isolation monitoring, and powertrain ECU control loops.
+- **To [Report L](./l-automotive-energy-transition-and-environmental-systems.md) (`L-ETB`):** Well-to-wheel propulsion efficiencies (ICE vs. HEV vs. BEV vs. 700 bar H2 FCEV).
+- **To [Report M](./m-automotive-performance-motorsport-and-modification-systems.md) (`M-BLD`):** BMEP/piston-speed ceilings, compressor surge/choke limits, LSPI chemistry, and BTMS thermal derating envelopes.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Harmonized ISO 6469-3 HV isolation thresholds (`100 Ω/V` DC / `500 Ω/V` AC), OEM-matched insulation test voltage discipline, and five-path fault triage.
 
 ---

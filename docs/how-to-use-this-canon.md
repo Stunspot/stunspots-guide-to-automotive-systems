@@ -18,9 +18,9 @@ This repository separates navigation from corpus material.
 | Layer | Files | Size | Path | Role |
 |---|---:|---|---|---|
 | GitHub Pages navigation | — | — | `docs/` | Landing page, canon map, usage guide, knowledge-pack guide, layout, CSS, and brand assets. |
-| Source reports *(Canonical authority)* | 15 | **384 KB** (`19 KB–41 KB` each) | `knowledge-packs/by-report/` | 15 canonical individual report files (`A`–`O`). Best for precise retrieval, selective upload, citation, and auditing. |
-| Compiled packs *(Recommended default)* | 4 | **390 KB** (`60 KB–146 KB` each) | `knowledge-packs/compiled-packs/` | 4 grouped upload files (`Vol. 1`–`Vol. 4`) for AI projects and RAG workflows that prefer fewer files. |
-| Omnibus | 1 | **389 KB** | `knowledge-packs/omnibus/` | Whole-corpus bundle for one-file import, archive, or robust long-context systems. |
+| Source reports *(Canonical authority)* | 15 | **425 KB** (`22 KB–42 KB` each) | `knowledge-packs/by-report/` | 15 canonical individual report files (`A`–`O`). Best for precise retrieval, selective upload, citation, and auditing. |
+| Compiled packs *(Recommended default)* | 4 | **397 KB** (`61 KB–150 KB` each) | `knowledge-packs/compiled-packs/` | 4 grouped upload files (`Vol. 1`–`Vol. 4`) for AI projects and RAG workflows that prefer fewer files. |
+| Omnibus | 1 | **401 KB** | `knowledge-packs/omnibus/` | Whole-corpus bundle for one-file import, archive, or robust long-context systems. |
 
 There is no `docs/reports/` directory. The source corpus lives in `knowledge-packs/by-report/`. If a derived pack ever disagrees with a source report, the source report wins.
 
@@ -30,7 +30,7 @@ There is no `docs/reports/` directory. The source corpus lives in `knowledge-pac
 
 Follow this six-step loop to verify that your AI workspace actually loads and applies the canon instead of reciting generic automotive advice:
 
-1. **Choose the smallest useful unit.** Start with 1–2 source reports (`19 KB–41 KB` each) for focused work, or the 4 compiled packs (`390 KB` total) for general automotive project knowledge. Avoid indexing multiple pack tiers together without deduplication.
+1. **Choose the smallest useful unit.** Start with 1–2 source reports (`22 KB–42 KB` each) for focused work, or the 4 compiled packs (`397 KB` total) for general automotive project knowledge. Avoid indexing multiple pack tiers together without deduplication.
 2. **Check platform limits and privacy.** Verify your tool's current file-size, file-count, context, retention, and privacy policies before uploading—especially if you plan to paste personal VINs, financing contracts, or shop invoices into the same workspace.
 3. **Upload and confirm clean ingestion.** Confirm the platform accepted every file without silent truncation, parsing errors, or dropped sections.
 4. **Frame the task with a starter instruction.** Instruct the model to keep Tier 1 (`A-RML`, `A-DCV`) light backstage and activate only the 1–3 relevant Tier 2 lenses (`B-PHY`–`N-DFM`) per Report O's routing matrix.
@@ -43,11 +43,11 @@ Follow this six-step loop to verify that your AI workspace actually loads and ap
 
 | Situation | Use | Why |
 |---|---|---|
-| You want the safest default for an AI project with limited file slots | **Compiled packs (4 files, 390 KB)** | Fewer files, coherent volume groupings covering the entire A–O canon, strong report boundaries. |
-| You need precise citations or selective retrieval | **Source reports (15 files, 384 KB)** | Each report remains an independent unit (`19 KB–41 KB`) with a clear title, Canon ID(s), and topic boundary. |
-| You need one-file import or offline search | **Omnibus (1 file, 389 KB)** | Entire A–O corpus in one deterministically compiled Markdown file. |
+| You want the safest default for an AI project with limited file slots | **Compiled packs (4 files, 397 KB)** | Fewer files, coherent volume groupings covering the entire A–O canon, strong report boundaries. |
+| You need precise citations or selective retrieval | **Source reports (15 files, 425 KB)** | Each report remains an independent unit (`22 KB–42 KB`) with a clear title, Canon ID(s), and topic boundary. |
+| You need one-file import or offline search | **Omnibus (1 file, 401 KB)** | Entire A–O corpus in one deterministically compiled Markdown file. |
 | You are building a production RAG pipeline | **Source reports + `manifest.json`** | Preserves metadata, Canon IDs, source-to-output mappings, and report-level retrieval granularity. |
-| You want an offline copy without Git | **[Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest)** | Downloads the complete v1.1 archive directly in a browser. |
+| You want an offline copy without Git | **[Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest)** | Downloads the complete v1.2 archive directly in a browser. |
 
 ---
 
@@ -75,7 +75,7 @@ For modification or restoration tasks, add:
 
 | Symptom | Likely Cause | Recovery Action |
 |---|---|---|
-| **Upload rejected, timed out, or silently truncated** | Single file exceeds workspace upload or chunking limits. | Step down from **Omnibus (`389 KB`)** → **Compiled Packs (`60 KB–146 KB`)** → **Individual Source Reports (`19 KB–41 KB`)**, loading Report O plus only the 1–2 reports relevant to your task. |
+| **Upload rejected, timed out, or silently truncated** | Single file exceeds workspace upload or chunking limits. | Step down from **Omnibus (`401 KB`)** → **Compiled Packs (`61 KB–150 KB`)** → **Individual Source Reports (`22 KB–42 KB`)**, loading Report O plus only the 1–2 reports relevant to your task. |
 | **Model ignores the canon and gives generic forum advice** | Retrieval missed relevant chunks or too many unrelated files diluted attention. | Narrow the uploaded files to the 1–2 relevant volumes or reports, confirm the files show as indexed, and explicitly name the owning report or Canon ID (e.g., `N-DFM`, `J-TCO`, `E-PWR`) in your prompt. |
 | **Model repeats identical passages or cites duplicate hits** | Both source reports and compiled/omnibus packs were uploaded into the same retrieval index. | Delete overlapping pack tiers and retain **one** format only (`by-report/` OR `compiled-packs/` OR `omnibus/`). |
 | **Responses feel bloated or overly bureaucratic** | Model tries to fire all 15 Canon IDs on routine questions. | Instruct the model to obey Report O's Proportional Activation Rule: keep Tier 1 silent backstage, select only 1–3 Tier 2 lenses, and emit Tier 3 templates only for active field execution. |

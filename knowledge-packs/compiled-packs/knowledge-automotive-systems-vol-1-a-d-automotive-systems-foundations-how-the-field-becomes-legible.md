@@ -1,9 +1,5 @@
 # Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible
 
-Foundations of *Stunspot's Guide to Automotive Systems* (v1.1): vehicle reality modeling (`A-RML`, `A-DCV`), physical scaling laws (`B-PHY`), platform architecture and hardpoints (`C-ARC`), and industrial/cultural evolution (`D-EVO`).
-
-> **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
-
 **Contents**
 
 - [A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)
@@ -390,7 +386,7 @@ fields:
 ### Four-Volume Canon Handoff Rules
 
 Every later report in the four-volume canon inherits Report A's ontology and five invariants:
-1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**Report B**), platform hardpoints and interface contracts (**Report C**), and historical policy/diffusion forces (**Report D**).
+1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**[Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)**), platform hardpoints and interface contracts (**[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic)**), and historical policy/diffusion forces (**[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change)**).
 2. **Volume 2 (E–J):** Apply duty-cycle stress and repairability audits across propulsion (**E**), chassis dynamics (**F**), body/cabin/HMI (**G**), E/E and software (**H**), manufacturing quality (**I**), and ownership economics (**J**).
 3. **Volume 3 (K–M):** Audit regulatory proxies (**K**), energy-transition burden displacement (**L**), and performance stress redistribution (**M**) across all 12 truth layers.
 4. **Volume 4 (N–O):** Enforce causal diagnostic separation (**N**) and unify `A-RML` and `A-DCV` inside field execution workflows (**O**).
@@ -419,7 +415,7 @@ When authoritative sources clash (e.g., high J.D. Power/press praise vs. high in
 
 ## 14. What Report A Gives the Canon
 
-Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **Report B** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
+Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **[Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
 
 ---
 
@@ -441,13 +437,13 @@ Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-la
 
 ## 1. Abstract
 
-This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating Report A's socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
+This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system)'s socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Report A (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
+**Inherited from [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
 
 **Governing Thesis:** *A vehicle in operation is a unified energy-conversion and force-negotiation system bounded by conservation laws, tire viscoelastic shear, convective heat rejection, structural geometry, and control bandwidth. Every design optimization moves along a physical trade-off frontier rather than escaping it.*
 
@@ -719,9 +715,9 @@ fields:
 ## 12. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report C (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
+- **[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic) (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
 - **Reports E–G (Vol. 2):** Apply `Q_dot = h·A·ΔT` and `I²·R` to propulsion (**E**), tire friction circles and load-transfer distribution to chassis dynamics (**F**), and crash-pulse work-energy plus vibration transmissibility to body/cabin ergonomics (**G**).
-- **Report M (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
+- **[Report M](../by-report/m-automotive-performance-motorsport-and-modification-systems.md) (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
 
 ### Source Conflict Map
 - **Steady-State Classical Models vs. Transient Multi-Body Simulation:** Simplified bicycle and steady-state load-transfer equations isolate governing physics cleanly (`h/t`, `h/L`), whereas real chassis exhibit nonlinear bushing compliance (Payne effect), tire transient relaxation length, and aerodynamic pitch sensitivity. **Integration:** Use classical equations to bound claims and detect impossibilities first; escalate to K&C / Pacejka / CFD data for fine calibration.
@@ -744,7 +740,7 @@ fields:
 
 ## 14. What Report B Gives the Canon
 
-Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **Report C** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
+Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **[Report C](#c-automotive-systems-architecture---platforms-packaging-interfaces-modularity-and-design-constraint-logic)** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
 
 ---
 
@@ -767,13 +763,13 @@ Report B supplies the **Physical Backbone**: consistent primitives, exact power-
 
 ## 1. Abstract
 
-This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates Report B's physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
+This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)'s physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** Report A established that platforms constrain packaging and factory optimizations reshape field repairability; Report B proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
+**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** [Report A](#a-automotive-systems-reality-model---mobility-machines-markets-and-institutions-as-one-causal-system) established that platforms constrain packaging and factory optimizations reshape field repairability; [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control) proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
 
 **Governing Thesis:** *Architecture is where physics becomes geometry, geometry becomes an interface contract, and interface contracts harden into tooling capital. Asking to "just move one part" rarely touches one part—it renegotiates structural load paths, occupant vision angles, thermal clearances, and factory weld fixtures across half the vehicle.*
 
@@ -934,7 +930,7 @@ Dedicated EV skateboards delete the engine bay and exhaust tunnel, placing a fla
 | **Cell-to-Body (CTB — e.g., BYD e-Platform 3.0)** | Pack top lid doubles as cabin floor; long prismatic Blade cells act as cross-beams (`>40,000 N·m/deg` BIW torsion; 10–15 mm lower height) | Bounded integration: high stiffness + low frontal area | Pack remains unboltable from below for full-pack swap or recycling. |
 | **Cell-to-Chassis (CTC — e.g., Tesla 4680 structural pack)** | Cylindrical cells polyurethane-bonded directly into chassis between front/rear mega-castings (~370 parts deleted) | Maximum factory assembly simplification & mass reduction | Cell-level servicing impossible; underbody enclosure dents trigger full structural pack replacement or total loss. |
 
-Remember Report B's battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
+Remember [Report B](#b-automotive-systems-physics---motion-energy-traction-heat-structure-and-control)'s battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
 
 ---
 
@@ -1021,7 +1017,7 @@ fields:
 ## 11. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report D (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
+- **[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change) (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
 - **Reports E–J (Vol. 2):** Build inside Report C's hardpoint envelope—propulsion packaging (**E**), suspension kinematics (**F**), cabin ergonomics and SAE J941 visibility (**G**), zonal E/E harness routing (**H**), stamping/casting/joining tolerances (**I**), and collision/insurance total-loss economics (**J**).
 - **Reports K–O (Vols. 3–4):** Enforce homologation and crash compatibility (**K**), structural battery lifecycle burdens (**L**), lowering/roll-center geometry limits (**M**), physical diagnostic access (**N**), and PPI structural inspection gates (**O**).
 
@@ -1045,7 +1041,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **Report D** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
+Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **[Report D](#d-automotive-systems-evolution---design-eras-technology-diffusion-cultural-meaning-and-industrial-change)** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
 
 ---
 
@@ -1240,7 +1236,7 @@ Report D closes **Volume 1 (Foundations: A–D)**. With reality modeling (**A**)
 
 ## 12. What Report D Gives the Canon
 
-Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with Report E: Propulsion Systems)**.
+Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with [Report E](../by-report/e-automotive-propulsion-systems.md): Propulsion Systems)**.
 
 ---
 

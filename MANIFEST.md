@@ -5,8 +5,8 @@
 - **Title:** Stunspot's Guide to Automotive Systems
 - **Subtitle:** The Automotive Systems Canon
 - **Slug:** `automotive-systems`
-- **Version:** `1.1`
-- **Release date:** `2026-12-22` (initial v1.0 release: `2026-06-28`)
+- **Version:** `1.2`
+- **Release date:** `2026-12-24` (initial v1.0 release: `2026-06-28`)
 - **Author:** Sam “stunspot” Walker / Collaborative Dynamics
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 - **DOI:** `10.5281/zenodo.21039236`
@@ -122,3 +122,9 @@
 - Source reports in `knowledge-packs/by-report/` are the canonical individual units.
 - Compiled packs and the omnibus file are convenience upload formats deterministically regenerated from the canonical source reports.
 - `manifest.json` preserves machine-readable release metadata aligned with this document.
+
+## OKF v0.3 Bundle Metadata & Build Tooling (`v1.2`)
+
+- `knowledge-packs/by-report/index.md` — OKF v0.3 bundle root metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and catalog (`6 KB`)
+- `knowledge-packs/by-report/log.md` — OKF chronological update log (`1 KB`, no frontmatter)
+- `scripts/build_and_verify.py` — deterministic pack compiler and parity/OKF verifier (`--build` / `--check`)
