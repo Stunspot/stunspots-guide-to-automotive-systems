@@ -3,8 +3,8 @@
     "title": "Stunspot's Guide to Automotive Systems",
     "subtitle": "The Automotive Systems Canon",
     "slug": "automotive-systems",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "initial_release_date": "2026-06-28",
     "author": "Sam \"stunspot\" Walker / Collaborative Dynamics",
     "license": "Creative Commons Attribution 4.0 International",
@@ -13,24 +13,45 @@
     "repository_full_name": "Stunspot/stunspots-guide-to-automotive-systems",
     "repository_url": "https://github.com/Stunspot/stunspots-guide-to-automotive-systems",
     "pages_url": "https://stunspot.github.io/stunspots-guide-to-automotive-systems/",
-    "description": "A model-facing automotive systems canon for AI/RAG use."
+    "description": "A model-facing automotive systems canon for AI/RAG use.",
+    "spdx_license": "CC-BY-4.0"
   },
   "directory_policy": {
     "docs": "Navigation, GitHub Pages files, layout, CSS, and brand assets. Individual source reports do not live here.",
-    "knowledge-packs/by-report": "Canonical individual source reports.",
+    "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports).",
     "knowledge-packs/compiled-packs": "Grouped upload packs for AI/RAG workflows.",
     "knowledge-packs/omnibus": "Whole-corpus bundle.",
-    "forbidden_or_absent_paths": ["docs/reports/"]
+    "forbidden_or_absent_paths": [
+      "docs/reports/"
+    ],
+    "scripts": "Deterministic pack compilation and parity/OKF verification tooling."
   },
   "counts": {
     "source_reports": 15,
     "compiled_packs": 4,
     "omnibus_files": 1
   },
-  "packaging_note": "This v1.1 release includes deterministically compiled packs for Vol. 1 (A-D), Vol. 2 (E-J), Vol. 3 (K-M), and Vol. 4 (N-O), plus the complete A-O omnibus.",
+  "packaging_note": "This v1.2 release (OKF v0.3) includes deterministically compiled packs for Vol. 1 (A-D), Vol. 2 (E-J), Vol. 3 (K-M), and Vol. 4 (N-O), plus the complete A-O omnibus.",
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
     "Compiled packs and omnibus files are convenience formats deterministically compiled from source reports.",
     "MANIFEST.md preserves full file inventory and source-to-output mapping details."
-  ]
+  ],
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 15,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 13,
+    "playbook_count": 2,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
+  }
 }

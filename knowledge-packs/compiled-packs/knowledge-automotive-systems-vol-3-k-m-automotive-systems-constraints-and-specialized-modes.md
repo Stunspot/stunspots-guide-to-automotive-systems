@@ -1,9 +1,5 @@
 # Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules
 
-Constraints and specialized operating modes of *Stunspot's Guide to Automotive Systems* (v1.1): safety, regulation, and compliance (`K-REG`), energy transition and environmental burdens (`L-ETB`), and performance, motorsport, and modification systems (`M-BLD`).
-
-> **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
-
 **Contents**
 
 - [K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)
@@ -188,7 +184,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **Report L**, motorsport rulebooks to **Report M**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
+- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **[Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens)**, motorsport rulebooks to **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
 - **Source Conflict Rule:** Always verify jurisdiction (US vs. EU), protocol version year, and statutory text (`CFR`, `UNECE`, `EU 2024/1257`) before resolving contradictory crash ratings, lighting rules, or emissions claims.
 
 > **Doctrine Capsule (`K-REG`):** *Compliance tests are bounded proxies, never universal safety guarantees. Keep protocol version, jurisdiction, recall-vs-TSB legal standing, and post-repair ADAS/emissions compliance drift explicit in every judgment.*
@@ -197,8 +193,8 @@ fields:
 
 ## 10. What Report K Gives the Canon
 
-- **To Report L (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
-- **To Report M (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
+- **To [Report L](#l-automotive-energy-transition-and-environmental-systems---ev-adoption-hybridization-fuels-charging-batteries-emissions-and-infrastructure-burdens) (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** OBD-II readiness monitor logic, VIN recall vs. TSB screening, casting repair zones, and post-repair ADAS calibration liability gates.
 
 ---
@@ -228,7 +224,7 @@ This report continues **Volume 3** of *Stunspot's Guide to Automotive Systems* (
 
 ## 2. Inherited Foundations and the Burden-Redistribution Thesis
 
-**Inherited from Volumes 1–2 & Report K (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
+**Inherited from Volumes 1–2 & [Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk) (`A-RML`, `A-DCV`, `E-PWR`, `F-DYN`, `I-MFG`, `J-TCO`, `K-REG`):** Powertrains, battery factories, collision insurance, and Euro 7 compliance operate inside a single coupled energy-and-materials system.
 
 **Governing Thesis:** *Transitioning from petroleum combustion to electrification does not eliminate environmental, economic, or infrastructural burdens—it relocates, concentrates, and shifts them in time.*
 
@@ -402,7 +398,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **Report E**, statutory compliance texts to **Report K**, personal financing/depreciation math to **Report J**, and motorsport engineering to **Report M**.
+- **Boundary Discipline:** Report L owns lifecycle environmental accounting, battery chemistry/mineral supply chains, grid/charging infrastructure, non-exhaust PM, and socio-technical transition tradeoffs. Internal powertrain mechanics belong to **[Report E](../by-report/e-automotive-propulsion-systems.md)**, statutory compliance texts to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, personal financing/depreciation math to **[Report J](../by-report/j-automotive-market-ownership-and-lifecycle-economics.md)**, and motorsport engineering to **[Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs)**.
 - **Source Conflict Rule:** Reject any environmental or cost comparison that omits **LCA boundary, grid intensity assumptions, vehicle class matching, or real-world vs. laboratory duty cycle**.
 
 > **Doctrine Capsule (`L-ETB`):** *Every propulsion technology trades one set of burdens for another. State the LCA boundary, check real charging access and utility factor, respect Well-to-Wheel thermodynamics, and account for non-exhaust PM, grid peaks, and structural repairability before declaring a winner.*
@@ -411,7 +407,7 @@ fields:
 
 ## 11. What Report L Gives the Canon
 
-- **To Report M (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
+- **To [Report M](#m-automotive-performance-motorsport-and-modification-systems---speed-durability-rulesets-tuning-aftermarket-engineering-and-competitive-trade-offs) (`M-BLD`, Vol. 3):** Cell chemistry thermal-runaway windows, C-rate charging/regen curves, and mass/tire tradeoffs for performance EVs.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Real-world SOH/range evaluation, saltwater-immersion flood screening, public-charging diagnostic failure modes, and buyer powertrain-fit screening by housing and climate.
 
 ---
@@ -632,7 +628,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **Report K**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
+- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **[Report K](#k-automotive-safety-regulation-and-compliance-systems---crashworthiness-emissions-homologation-liability-recalls-and-public-risk)**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
 - **Source Conflict Rule:** Prefer instrumented **data logs, oil analysis, tire pyrometers, shock dynos, and Marin metallurgy** over forum folklore, single-pull dyno sheets, and marketing "Stage" labels.
 
 > **Doctrine Capsule (`M-BLD`):** *Performance without integration is stress redistribution with better marketing, and thermal management is the adult supervision of power. Upgrade stopping, cooling, oiling, geometry, and matched safety systems before adding output—and validate every change with logs, not adjectives.*
@@ -641,8 +637,8 @@ fields:
 
 ## 11. What Report M Gives the Canon
 
-- **To Report N (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
-- **To Report O (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
+- **To [Report N](../by-report/n-automotive-failure-modes-and-diagnostic-logic.md) (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
+- **To [Report O](../by-report/o-automotive-execution-artifacts-and-practitioner-workflows.md) (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
 
 ---
 

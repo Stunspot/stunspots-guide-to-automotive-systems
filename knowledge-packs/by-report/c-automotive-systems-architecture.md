@@ -1,14 +1,53 @@
+---
+type: Reference
+title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+description: "This report defines the spatial and structural design logic of Stunspot's Guide to Automotive Systems (Volume 1, Report C)."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - architecture
+  - platforms
+  - packaging
+  - c-arc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-ARC"
+x-cd-volume: "Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible"
+---
 # C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic
 
 ## 1. Abstract
 
-This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates Report B's physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
+This report defines the **spatial and structural design logic** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report C**). Vehicle architecture is the organized possibility space of the car—the constitutional treaty that translates [Report B](./b-automotive-systems-physics.md)'s physical laws into 3D coordinate hardpoints, subsystem interface contracts, structural load paths, occupant packaging datums (SAE J1100/J941), modular variant envelopes, EV battery-structure integration (CTP/CTB/CTC), and downstream collision repairability. Report C equips assistants with the `C-ARC` Platform Hardpoint & Interface-Contract Record to distinguish real architectural constraints from cosmetic styling theater.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** Report A established that platforms constrain packaging and factory optimizations reshape field repairability; Report B proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
+**Inherited from Reports A & B (`A-RML`, `A-DCV`, `B-PHY`):** [Report A](./a-automotive-systems-reality-model.md) established that platforms constrain packaging and factory optimizations reshape field repairability; [Report B](./b-automotive-systems-physics.md) proved that closed-section geometry (`A_m²`), CG height (`h`), track (`t`), wheelbase (`L`), and cooling area (`A`) govern real performance. Report C shows how those constraints freeze into steel, aluminum, and factory stamping dies years before launch.
 
 **Governing Thesis:** *Architecture is where physics becomes geometry, geometry becomes an interface contract, and interface contracts harden into tooling capital. Asking to "just move one part" rarely touches one part—it renegotiates structural load paths, occupant vision angles, thermal clearances, and factory weld fixtures across half the vehicle.*
 
@@ -169,7 +208,7 @@ Dedicated EV skateboards delete the engine bay and exhaust tunnel, placing a fla
 | **Cell-to-Body (CTB — e.g., BYD e-Platform 3.0)** | Pack top lid doubles as cabin floor; long prismatic Blade cells act as cross-beams (`>40,000 N·m/deg` BIW torsion; 10–15 mm lower height) | Bounded integration: high stiffness + low frontal area | Pack remains unboltable from below for full-pack swap or recycling. |
 | **Cell-to-Chassis (CTC — e.g., Tesla 4680 structural pack)** | Cylindrical cells polyurethane-bonded directly into chassis between front/rear mega-castings (~370 parts deleted) | Maximum factory assembly simplification & mass reduction | Cell-level servicing impossible; underbody enclosure dents trigger full structural pack replacement or total loss. |
 
-Remember Report B's battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
+Remember [Report B](./b-automotive-systems-physics.md)'s battery thermal balance (`Q_dot_gen = I² · R − I · T · (dE_oc / dT)`): packaging 150–350 kW fast charging requires allocating physical volume for under-cell cooling plates, refrigerant chillers, high-voltage routing clearances, and wide side-sill crush extrusions.
 
 ---
 
@@ -256,7 +295,7 @@ fields:
 ## 11. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report D (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
+- **[Report D](./d-automotive-systems-evolution.md) (Vol. 1):** Traces how historical eras, fuel crises, and trade/regulatory laws forced transitions across these platform layouts.
 - **Reports E–J (Vol. 2):** Build inside Report C's hardpoint envelope—propulsion packaging (**E**), suspension kinematics (**F**), cabin ergonomics and SAE J941 visibility (**G**), zonal E/E harness routing (**H**), stamping/casting/joining tolerances (**I**), and collision/insurance total-loss economics (**J**).
 - **Reports K–O (Vols. 3–4):** Enforce homologation and crash compatibility (**K**), structural battery lifecycle burdens (**L**), lowering/roll-center geometry limits (**M**), physical diagnostic access (**N**), and PPI structural inspection gates (**O**).
 
@@ -280,7 +319,7 @@ fields:
 
 ## 13. What Report C Gives the Canon
 
-Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **Report D** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
+Report C supplies the **Spatial & Structural Blueprint**: the hardpoint hierarchy, interface-contract grammar, layout trade-off matrix, EV battery-integration taxonomy, and the `C-ARC` record. Having established automotive reality (**A**), physics (**B**), and structural architecture (**C**), **[Report D](./d-automotive-systems-evolution.md)** closes Volume 1 by tracing how history, regulation, trade policy, and culture forced these systems to evolve.
 
 ---
 

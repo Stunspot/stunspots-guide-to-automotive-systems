@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+description: "This report continues Volume 2 of Stunspot's Guide to Automotive Systems (Report H) by treating the modern vehicle as a distributed cyber-physical control system operating across -40 °C to +125 °C, vibration, moisture, road salt, and EMI."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - electrical
+  - electronic
+  - software
+  - h-ees
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-g-hmi
+    resource: "/g-automotive-body-cabin-and-human-interface-systems.md"
+    title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-EES"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles
 
 ## 1. Abstract
@@ -245,7 +296,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report H owns low-voltage power distribution, vehicle networks, sensors/actuators, UDS/DSO diagnostics, ADAS compute/calibration, SDV/OTA lifecycle, cybersecurity, and ISO 26262 safety logic. HV propulsion conversion belongs to **Report E**, cabin ergonomics to **Report G**, statutory cybersecurity/recall regulations to **Report K**, and full shop diagnostic discipline to **Report N**.
+- **Boundary Discipline:** Report H owns low-voltage power distribution, vehicle networks, sensors/actuators, UDS/DSO diagnostics, ADAS compute/calibration, SDV/OTA lifecycle, cybersecurity, and ISO 26262 safety logic. HV propulsion conversion belongs to **[Report E](./e-automotive-propulsion-systems.md)**, cabin ergonomics to **[Report G](./g-automotive-body-cabin-and-human-interface-systems.md)**, statutory cybersecurity/recall regulations to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, and full shop diagnostic discipline to **[Report N](./n-automotive-failure-modes-and-diagnostic-logic.md)**.
 - **Source Conflict Rule:** Always rank **direct oscilloscope/multimeter physical measurements** over buffered scan-tool PIDs, and **OEM wiring diagrams + freeze-frame causality** over generic DTC parts-cannon guesses.
 
 > **Doctrine Capsule (`H-EES`):** *Diagnose from the bottom up: clean power and sub-0.1 V grounds first, physical bus impedance and pin fit second, raw oscilloscope waveforms and plausibility third, and software/module condemnation last. A DTC is a clue, never a shopping list.*
@@ -254,9 +305,9 @@ fields:
 
 ## 11. What Report H Gives the Canon
 
-- **To Report I (`I-MFG`):** DoIP 100BASE-T1 factory flashing, backed-out pin risk, and `0.6°` EOL ADAS tunnel calibration tolerances.
-- **To Report J (`J-TCO`):** ADAS sensor calibration economics, windshield optical requirements, and SDV support-horizon depreciation risk.
-- **To Report K (`K-REG`):** ISO 26262 ASIL compliance, UNECE R155/R156 CSMS/SUMS obligations, and right-to-repair gateway tensions.
+- **To [Report I](./i-automotive-manufacturing-supply-chain-and-quality-systems.md) (`I-MFG`):** DoIP 100BASE-T1 factory flashing, backed-out pin risk, and `0.6°` EOL ADAS tunnel calibration tolerances.
+- **To [Report J](./j-automotive-market-ownership-and-lifecycle-economics.md) (`J-TCO`):** ADAS sensor calibration economics, windshield optical requirements, and SDV support-horizon depreciation risk.
+- **To [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`K-REG`):** ISO 26262 ASIL compliance, UNECE R155/R156 CSMS/SUMS obligations, and right-to-repair gateway tensions.
 - **To Reports N & O (`N-DFM`, Unified Execution):** Exact CAN impedance triage, loaded ground-drop thresholds, DSO injector/feed-pump signatures, and UDS verification gates.
 
 ---

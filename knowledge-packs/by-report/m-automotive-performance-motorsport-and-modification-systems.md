@@ -1,3 +1,57 @@
+---
+type: Reference
+title: "M. Automotive Performance, Motorsport, and Modification Systems - Speed, Durability, Rulesets, Tuning, Aftermarket Engineering, and Competitive Trade-Offs"
+description: "This report closes Volume 3 of Stunspot's Guide to Automotive Systems (Report M) by treating automotive performance, motorsport, and modification as systems engineering under elevated, sustained load."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - performance
+  - motorsport
+  - modification
+  - m-bld
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: canon-k-reg
+    resource: "/k-automotive-safety-regulation-and-compliance-systems.md"
+    title: "K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk"
+  - id: canon-l-etb
+    resource: "/l-automotive-energy-transition-and-environmental-systems.md"
+    title: "L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-artifact-id: "M-BLD"
+x-cd-volume: "Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules"
+---
 # M. Automotive Performance, Motorsport, and Modification Systems - Speed, Durability, Rulesets, Tuning, Aftermarket Engineering, and Competitive Trade-Offs
 
 ## 1. Abstract
@@ -197,7 +251,7 @@ fields:
 
 ## 10. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **Report K**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
+- **Boundary Discipline:** Report M owns elevated-load performance engineering, motorsport load cases, aftermarket metallurgy/fatigue, build sequencing, and integrated track safety gear. Baseline street vehicle physics belong to **Reports B, E, and F**, statutory road compliance to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, and shop fault diagnosis/build-sheet execution to **Reports N & O**.
 - **Source Conflict Rule:** Prefer instrumented **data logs, oil analysis, tire pyrometers, shock dynos, and Marin metallurgy** over forum folklore, single-pull dyno sheets, and marketing "Stage" labels.
 
 > **Doctrine Capsule (`M-BLD`):** *Performance without integration is stress redistribution with better marketing, and thermal management is the adult supervision of power. Upgrade stopping, cooling, oiling, geometry, and matched safety systems before adding output—and validate every change with logs, not adjectives.*
@@ -206,8 +260,8 @@ fields:
 
 ## 11. What Report M Gives the Canon
 
-- **To Report N (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
-- **To Report O (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
+- **To [Report N](./n-automotive-failure-modes-and-diagnostic-logic.md) (`N-DFM`, Vol. 4):** Diagnostic failure signatures of modified vehicles (knock/pre-ignition, fuel/oil starvation, brake boil, roll-center bump steer, aftermarket notch-fatigue cracks, EV track rotor rust).
+- **To [Report O](./o-automotive-execution-artifacts-and-practitioner-workflows.md) (Unified Execution, Vol. 4):** Direct engineering rules powering **Template 7 (Performance Build Planning Sheet)** and the **Modified/Tuned Vehicle Inspection Branch**.
 
 ---
 

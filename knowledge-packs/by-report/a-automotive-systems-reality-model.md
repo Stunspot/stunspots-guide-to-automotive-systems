@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+description: "This report establishes the constitutional reality model for Stunspot's Guide to Automotive Systems (Volume 1, Report A)."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - reality
+  - mobility
+  - machines
+  - a-rml
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-RML"
+x-cd-volume: "Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible"
+---
 # A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System
 
 ## 1. Abstract
@@ -375,7 +408,7 @@ fields:
 ### Four-Volume Canon Handoff Rules
 
 Every later report in the four-volume canon inherits Report A's ontology and five invariants:
-1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**Report B**), platform hardpoints and interface contracts (**Report C**), and historical policy/diffusion forces (**Report D**).
+1. **Volume 1 (B–D):** Translate socio-technical entities into physical laws (**[Report B](./b-automotive-systems-physics.md)**), platform hardpoints and interface contracts (**[Report C](./c-automotive-systems-architecture.md)**), and historical policy/diffusion forces (**[Report D](./d-automotive-systems-evolution.md)**).
 2. **Volume 2 (E–J):** Apply duty-cycle stress and repairability audits across propulsion (**E**), chassis dynamics (**F**), body/cabin/HMI (**G**), E/E and software (**H**), manufacturing quality (**I**), and ownership economics (**J**).
 3. **Volume 3 (K–M):** Audit regulatory proxies (**K**), energy-transition burden displacement (**L**), and performance stress redistribution (**M**) across all 12 truth layers.
 4. **Volume 4 (N–O):** Enforce causal diagnostic separation (**N**) and unify `A-RML` and `A-DCV` inside field execution workflows (**O**).
@@ -404,7 +437,7 @@ When authoritative sources clash (e.g., high J.D. Power/press praise vs. high in
 
 ## 14. What Report A Gives the Canon
 
-Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **Report B** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
+Report A supplies the **Automotive Constitution**: a 21-entity ontology, a 12-layer truth map, a 17-profile duty-cycle grammar, and the `A-RML` / `A-DCV` audit hooks. It prevents every downstream volume from mistaking marketing prose, lab proxies, or forum anecdotes for integrated automotive reality. **[Report B](./b-automotive-systems-physics.md)** next translates this socio-technical ontology into the non-negotiable equations of motion, traction, thermodynamics, structure, and control bandwidth.
 
 ---
 

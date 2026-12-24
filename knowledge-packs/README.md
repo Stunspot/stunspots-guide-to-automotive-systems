@@ -6,11 +6,11 @@ Use the **4 compiled packs** unless you have a specific reason not to.
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports | 15 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs | 4 | Recommended default: grouped full-canon coverage with lower file count. |
-| Omnibus | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (`by-report/`, OKF v0.3) | 15 (+ `index.md`, `log.md`) | 425 KB | Precise retrieval, selective upload, citation, editing. |
+| Compiled packs (`compiled-packs/`) | 4 | 397 KB | Recommended default: grouped full-canon coverage with lower file count. |
+| Omnibus (`omnibus/`) | 1 | 401 KB | One-file import, local archive, or strong long-context/RAG systems. |
 
 ## Source Reports
 
@@ -40,3 +40,8 @@ Use the **4 compiled packs** unless you have a specific reason not to.
 ## Omnibus
 
 - [Stunspot's Guide to Automotive Systems — Complete Omnibus (A–O)](./omnibus/knowledge-automotive-systems-omnibus.md)
+
+## OKF v0.3 Bundle
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md)
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md)

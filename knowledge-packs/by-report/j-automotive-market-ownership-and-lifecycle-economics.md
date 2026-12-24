@@ -1,3 +1,54 @@
+---
+type: Reference
+title: "J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value"
+description: "This report closes Volume 2 of Stunspot's Guide to Automotive Systems (Report J) by modeling vehicles as depreciating physical assets, leveraged financial liabilities, insurable risk pools, and commercial productivity tools."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - market
+  - ownership
+  - lifecycle
+  - j-tco
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-g-hmi
+    resource: "/g-automotive-body-cabin-and-human-interface-systems.md"
+    title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: canon-i-mfg
+    resource: "/i-automotive-manufacturing-supply-chain-and-quality-systems.md"
+    title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-TCO"
+x-cd-volume: "Volume 2. E-J — Automotive Systems Operating Domains: Where the Real Work Happens"
+---
 # J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value
 
 ## 1. Abstract
@@ -184,7 +235,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report J owns depreciation, financing/lease math, floorplan economics, collision/insurance severity, title branding, Lemon Law recovery math, fleet CPM, and collector valuation. Regulatory compliance mandates belong to **Report K**, environmental/subsidy transition economics to **Report L**, and pre-purchase physical/OBD inspection execution to **Reports N & O**.
+- **Boundary Discipline:** Report J owns depreciation, financing/lease math, floorplan economics, collision/insurance severity, title branding, Lemon Law recovery math, fleet CPM, and collector valuation. Regulatory compliance mandates belong to **[Report K](./k-automotive-safety-regulation-and-compliance-systems.md)**, environmental/subsidy transition economics to **[Report L](./l-automotive-energy-transition-and-environmental-systems.md)**, and pre-purchase physical/OBD inspection execution to **Reports N & O**.
 - **Source Conflict Rule:** Date every market index or repair-severity figure explicitly (`2025–early 2026` MUVVI/CALE/Mitchell/Hagerty snapshots) and never extrapolate short-term wholesale spikes or promotional subsidies as permanent structural law.
 
 > **Doctrine Capsule (`J-TCO`):** *Price the whole lifecycle, not the monthly payment. Verify SOH, title provenance, ADAS insurance severity, and buy-rate financing separately—and never let sunk cost or holding time hide an aging maintenance cliff.*
@@ -193,8 +244,8 @@ fields:
 
 ## 10. What Report J Gives the Canon
 
-- **To Report K (`K-REG`, Vol. 3):** Actuarial link between regulatory ADAS mandates, crash-frequency reduction, and collision-severity inflation.
-- **To Report L (`L-ETB`, Vol. 3):** EV depreciation volatility, SOH resale confidence, registration fee surcharges, and fleet electrification CPM triggers.
+- **To [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) (`K-REG`, Vol. 3):** Actuarial link between regulatory ADAS mandates, crash-frequency reduction, and collision-severity inflation.
+- **To [Report L](./l-automotive-energy-transition-and-environmental-systems.md) (`L-ETB`, Vol. 3):** EV depreciation volatility, SOH resale confidence, registration fee surcharges, and fleet electrification CPM triggers.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** Direct financial math feeding **Template 8 (Ownership Cost Forecast)**, **Template 10 (Buy/Walk-Away Synthesis)**, and **Template 2 (Repair Priority / Total-Loss Triage)**.
 
 ---

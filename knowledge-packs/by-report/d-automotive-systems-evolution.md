@@ -1,3 +1,45 @@
+---
+type: Reference
+title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
+description: "This report closes Volume 1 of Stunspot's Guide to Automotive Systems (Report D) by mapping automotive history as a mechanistic study of technology diffusion, industrial production, regulatory shocks, trade distortions, and cultur."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - evolution
+  - design
+  - eras
+  - d-evo
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-EVO"
+x-cd-volume: "Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible"
+---
 # D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change
 
 ## 1. Abstract
@@ -175,7 +217,7 @@ Report D closes **Volume 1 (Foundations: A–D)**. With reality modeling (**A**)
 
 ## 12. What Report D Gives the Canon
 
-Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with Report E: Propulsion Systems)**.
+Report D completes **Volume 1 (A–D)** by supplying **historical causality and diffusion literacy** through `D-EVO`. It prevents an assistant from falling for nostalgia traps, gross-vs-net rating errors, or naive techno-utopianism, preparing the canon for the subsystem engineering of **Volume 2 (starting with [Report E](./e-automotive-propulsion-systems.md): Propulsion Systems)**.
 
 ---
 

@@ -1,3 +1,60 @@
+---
+type: Playbook
+title: "N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline"
+description: "This report opens Volume 4 of Stunspot's Guide to Automotive Systems (Report N) by establishing automotive field medicine—disciplined causal reasoning under uncertainty across coupled mechanical, fluid, electrical, network, and hi."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - failure
+  - diagnostic
+  - logic
+  - n-dfm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: canon-i-mfg
+    resource: "/i-automotive-manufacturing-supply-chain-and-quality-systems.md"
+    title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+  - id: canon-k-reg
+    resource: "/k-automotive-safety-regulation-and-compliance-systems.md"
+    title: "K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk"
+  - id: canon-m-bld
+    resource: "/m-automotive-performance-motorsport-and-modification-systems.md"
+    title: "M. Automotive Performance, Motorsport, and Modification Systems - Speed, Durability, Rulesets, Tuning, Aftermarket Engineering, and Competitive Trade-Offs"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report N (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "N"
+x-cd-artifact-id: "N-DFM"
+x-cd-volume: "Volume 4. N-O — Automotive Systems Failure, Diagnosis, and Execution: How Knowledge Becomes Judgment"
+---
 # N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline
 
 ## 1. Abstract
@@ -207,11 +264,11 @@ fields:
 
 ## 9. Boundary Discipline, Doctrine Capsule & Continuity to Report O
 
-- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **Report O**.
+- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **[Report O](./o-automotive-execution-artifacts-and-practitioner-workflows.md)**.
 
 > **Doctrine Capsule (`N-DFM`):** *Never condemn a component from a fault code, static open-circuit voltage, or owner self-diagnosis. Reproduce the symptom, split hypotheses with a valid discriminating test, separate proximate failure from root cause, and verify the fix under the exact conditions that broke it.*
 
-- **Handoff to Report O:** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into Report O's **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
+- **Handoff to [Report O](./o-automotive-execution-artifacts-and-practitioner-workflows.md):** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into [Report O](./o-automotive-execution-artifacts-and-practitioner-workflows.md)'s **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
 
 ---
 

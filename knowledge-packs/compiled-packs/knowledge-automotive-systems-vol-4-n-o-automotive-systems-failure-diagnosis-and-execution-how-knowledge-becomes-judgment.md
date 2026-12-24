@@ -1,9 +1,5 @@
 # Volume 4. N-O — Automotive Systems Failure, Diagnosis, and Execution: How Knowledge Becomes Judgment
 
-Failure diagnosis and unified practitioner execution for *Stunspot's Guide to Automotive Systems* (v1.1): automotive field medicine and root-cause verification (`N-DFM`) plus Report O's three-tier runtime unification of all 15 operational Canon IDs across Reports A–N and 10 ready-to-use field templates.
-
-> **Canon:** *Stunspot's Guide to Automotive Systems* — Version `1.1` (`2026-12-22`) · License: `CC BY 4.0` · DOI: `10.5281/zenodo.21039236`
-
 **Contents**
 
 - [N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline)
@@ -220,11 +216,11 @@ fields:
 
 ## 9. Boundary Discipline, Doctrine Capsule & Continuity to Report O
 
-- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **Report O**.
+- **Boundary Discipline:** Report N owns fault isolation, test validity, instrumentation metrology, fluid/NVH forensics, and root-cause verification. System design theory belongs to **Reports A–M**; standardized templates, PPI packets, maintenance planners, shop scripts, and unified multi-lens runtime routing belong to **[Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools)**.
 
 > **Doctrine Capsule (`N-DFM`):** *Never condemn a component from a fault code, static open-circuit voltage, or owner self-diagnosis. Reproduce the symptom, split hypotheses with a valid discriminating test, separate proximate failure from root cause, and verify the fix under the exact conditions that broke it.*
 
-- **Handoff to Report O:** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into Report O's **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
+- **Handoff to [Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools):** Feeds the 6-phase workflow, Mode `$06` readiness gates, HVIL/ISO 6469-3 safety limits, parasitic-draw millivolt protocol, and 22-row diagnostic map directly into [Report O](#o-automotive-execution-artifacts-and-practitioner-workflows---inspection-systems-service-plans-buying-checklists-restoration-maps-build-sheets-and-decision-tools)'s **Unified Canon Runtime Architecture** and **Field Execution Templates 1–10**.
 
 ---
 
@@ -285,21 +281,21 @@ Theory fails in the field when a practitioner or AI assistant either forgets rel
 
 | Canon ID | Artifact Name | Owning Report | Vol. | Runtime Tier | Primary Failure Prevented |
 |---|---|---|---|---|---|
-| **`A-RML`** | Reality-Model & Truth-Layer Audit | Report A | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
-| **`A-DCV`** | Duty-Cycle Stress Vector | Report A | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
-| **`B-PHY`** | Physical Limit & Scaling-Law Audit | Report B | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
-| **`C-ARC`** | Platform Hardpoint & Interface Record | Report C | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
-| **`D-EVO`** | Era, Diffusion & Policy Context Tag | Report D | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
-| **`E-PWR`** | Five-Path Energy-Conversion Record | Report E | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
-| **`F-DYN`** | Chassis & Tire Dynamics Record | Report F | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
-| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | Report G | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
-| **`H-EES`** | Seven-Path E/E & Network Record | Report H | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
-| **`I-MFG`** | Manufacturing & Quality-Escape Record | Report I | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
-| **`J-TCO`** | Lifecycle Economics & Finance Ledger | Report J | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
-| **`K-REG`** | Compliance & Public-Risk Record | Report K | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
-| **`L-ETB`** | Energy-Transition Burden Matrix | Report L | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
-| **`M-BLD`** | Build-Integrity & Stress-Margin Record | Report M | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
-| **`N-DFM`** | Field-Medicine Diagnostic Record | Report N | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
+| **`A-RML`** | Reality-Model & Truth-Layer Audit | [Report A](../by-report/a-automotive-systems-reality-model.md) | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
+| **`A-DCV`** | Duty-Cycle Stress Vector | [Report A](../by-report/a-automotive-systems-reality-model.md) | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
+| **`B-PHY`** | Physical Limit & Scaling-Law Audit | [Report B](../by-report/b-automotive-systems-physics.md) | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
+| **`C-ARC`** | Platform Hardpoint & Interface Record | [Report C](../by-report/c-automotive-systems-architecture.md) | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
+| **`D-EVO`** | Era, Diffusion & Policy Context Tag | [Report D](../by-report/d-automotive-systems-evolution.md) | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
+| **`E-PWR`** | Five-Path Energy-Conversion Record | [Report E](../by-report/e-automotive-propulsion-systems.md) | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
+| **`F-DYN`** | Chassis & Tire Dynamics Record | [Report F](../by-report/f-automotive-chassis-and-vehicle-dynamics-systems.md) | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
+| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | [Report G](../by-report/g-automotive-body-cabin-and-human-interface-systems.md) | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
+| **`H-EES`** | Seven-Path E/E & Network Record | [Report H](../by-report/h-automotive-electrical-electronic-and-software-systems.md) | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
+| **`I-MFG`** | Manufacturing & Quality-Escape Record | [Report I](../by-report/i-automotive-manufacturing-supply-chain-and-quality-systems.md) | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
+| **`J-TCO`** | Lifecycle Economics & Finance Ledger | [Report J](../by-report/j-automotive-market-ownership-and-lifecycle-economics.md) | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
+| **`K-REG`** | Compliance & Public-Risk Record | [Report K](../by-report/k-automotive-safety-regulation-and-compliance-systems.md) | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
+| **`L-ETB`** | Energy-Transition Burden Matrix | [Report L](../by-report/l-automotive-energy-transition-and-environmental-systems.md) | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
+| **`M-BLD`** | Build-Integrity & Stress-Margin Record | [Report M](../by-report/m-automotive-performance-motorsport-and-modification-systems.md) | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
+| **`N-DFM`** | Field-Medicine Diagnostic Record | [Report N](#n-automotive-failure-modes-and-diagnostic-logic---breakdowns-wear-noise-leaks-codes-misfires-vibrations-intermittents-and-root-cause-discipline) | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
 
 ### Automotive Lens-Trigger Routing Matrix & Anti-Bureaucracy Rule
 **Proportional Activation Rule:** Never load all 15 artifacts on a routine question. Trigger Tier 1 lightly, activate **1 to 3 matching Tier 2 lenses**, and emit a Tier 3 template only when the user is executing a purchase, inspection, diagnosis, budget, build, or shop handoff.

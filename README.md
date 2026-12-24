@@ -7,7 +7,8 @@
 **The Automotive Systems Canon**  
 *A model-facing field manual for vehicle reality, machine physics, lifecycle economics, failure diagnosis, and practitioner judgment.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Reports](https://img.shields.io/badge/reports-15-blue)
 ![Compiled%20Packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-teal)
@@ -63,9 +64,9 @@ Upload **one** format into your AI workspace or RAG index (mixing tiers without 
 
 | Pack | Files | Size | Location | Best Use |
 |---|---:|---|---|---|
-| **Compiled packs** *(Recommended default)* | 4 | **390 KB** total (`60 KB–146 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–O coverage in four volume files (`Vol. 1: 124 KB`, `Vol. 2: 146 KB`, `Vol. 3: 60 KB`, `Vol. 4: 60 KB`). |
-| **Source reports** *(Canonical authority)* | 15 | **384 KB** total (`19 KB–41 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective loading, precise report citations, and auditing. |
-| **Omnibus** | 1 | **389 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, offline archive, local search, or strong long-context workspaces. |
+| **Compiled packs** *(Recommended default)* | 4 | **397 KB** total (`61 KB–150 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | AI Projects, Gems, NotebookLM-style tools: full A–O coverage in four volume files (`Vol. 1: 125 KB`, `Vol. 2: 150 KB`, `Vol. 3: 61 KB`, `Vol. 4: 61 KB`). |
+| **Source reports** *(Canonical authority)* | 15 | **425 KB** total (`22 KB–42 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Production RAG pipelines, selective loading, precise report citations, and auditing. |
+| **Omnibus** | 1 | **401 KB** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, offline archive, local search, or strong long-context workspaces. |
 
 Check your platform's current file-size, file-count, and privacy limits before uploading.
 
@@ -74,7 +75,7 @@ Check your platform's current file-size, file-count, and privacy limits before u
 Set this as your Project instruction or opening prompt:
 
 ```text
-Use Stunspot's Guide to Automotive Systems (v1.1) as governing reference material, not decorative background text. Keep Tier 1 core context (A-RML, A-DCV, and safety/legality gates) active lightly backstage, route selectively to only the 1–3 relevant Tier 2 domain lenses (B-PHY through N-DFM) using Report O's Lens-Trigger Routing Matrix, and emit a Tier 3 field template (Report O Templates 1–10) only when the user is executing a purchase, inspection, diagnosis, maintenance budget, build, or shop handoff. Distinguish symptoms from root causes, marketing claims from measured evidence, components from systems, and ownership lore from duty-cycle reality. Treat OEM factory service procedures, measured physical state, and qualified technicians as authoritative over the canon whenever they conflict.
+Use Stunspot's Guide to Automotive Systems (v1.2) as governing reference material, not decorative background text. Keep Tier 1 core context (A-RML, A-DCV, and safety/legality gates) active lightly backstage, route selectively to only the 1–3 relevant Tier 2 domain lenses (B-PHY through N-DFM) using Report O's Lens-Trigger Routing Matrix, and emit a Tier 3 field template (Report O Templates 1–10) only when the user is executing a purchase, inspection, diagnosis, maintenance budget, build, or shop handoff. Distinguish symptoms from root causes, marketing claims from measured evidence, components from systems, and ownership lore from duty-cycle reality. Treat OEM factory service procedures, measured physical state, and qualified technicians as authoritative over the canon whenever they conflict.
 ```
 
 ### 4. Run the 1-Prompt Smoke Test ("How to tell it worked")
@@ -88,7 +89,7 @@ Ask your configured assistant:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down from **Omnibus** → **Compiled Packs** → **Individual Source Report** (`19 KB–41 KB` each), starting with Report O plus the 1–2 domain reports matching your task.
+- **Upload rejected or silently truncated:** Step down from **Omnibus** → **Compiled Packs** → **Individual Source Report** (`22 KB–42 KB` each), starting with Report O plus the 1–2 domain reports matching your task.
 - **Model ignores the canon and gives generic car advice:** Narrow the uploaded set to 1–3 relevant files and name the target report or Canon ID (such as `N-DFM`, `J-TCO`, or Report O) explicitly in your question.
 - **Output turns overly bureaucratic:** Remind the model of Report O's Proportional Activation Rule—keep Tier 1 silent backstage and activate only the 1–3 Tier 2/3 lenses earned by the prompt.
 
@@ -96,11 +97,11 @@ Ask your configured assistant:
 
 ## Corpus Shape
 
-This v1.1 release contains:
+This v1.2 release contains:
 
-- **15 canonical source reports** (`384 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** (`390 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** (`389 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **15 canonical source reports** (`425 KB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **4 compiled packs** (`397 KB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 omnibus file** (`401 KB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
 `docs/` is the navigation and GitHub Pages layer (including published brand assets in `docs/assets/brand/`). The individual source-report corpus lives in `knowledge-packs/by-report/` and serves as canonical source authority. Compiled upload bundles live in `knowledge-packs/compiled-packs/` for **Vol. 1 (A–D)**, **Vol. 2 (E–J)**, **Vol. 3 (K–M)**, and **Vol. 4 (N–O)**, and the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
 
@@ -178,11 +179,11 @@ This canon is written for model-facing automotive work, especially:
 └── knowledge-packs/
     ├── README.md
     ├── by-report/
-    │   └── 15 canonical source-report Markdown files (A–O, 384 KB)
+    │   └── 15 canonical source-report Markdown files (A–O, 425 KB)
     ├── compiled-packs/
-    │   └── 4 grouped Markdown upload packs (Vol. 1–4, 390 KB)
+    │   └── 4 grouped Markdown upload packs (Vol. 1–4, 397 KB)
     └── omnibus/
-        └── 1 whole-corpus Markdown bundle (389 KB)
+        └── 1 whole-corpus Markdown bundle (401 KB)
 ```
 
 ---
@@ -191,7 +192,7 @@ This canon is written for model-facing automotive work, especially:
 
 This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 reconciliation pass for internal consistency, citation cleanup, and deterministic packaging. That workflow enables broad cross-system synthesis; it does not make every statement error-free, current for every model year, or complete for every jurisdiction.
 
-**What `v1.1` guarantees vs. what it does not claim:** The `v1.1` release status certifies structural completeness across all 15 source reports (`A`–`O`), exact source-to-pack parity in the 4 compiled packs and 1 omnibus file, reconciled Canon IDs (`A-RML` through `N-DFM`), valid metadata, and clean UTF-8 LF formatting. It is not a claim of independently peer-reviewed factual perfection, benchmarked AI performance lift, regulatory compliance sign-off, or fitness for unverified shop execution.
+**What `v1.2` guarantees vs. what it does not claim:** The `v1.2` release status certifies structural completeness across all 15 source reports (`A`–`O`), exact source-to-pack parity in the 4 compiled packs and 1 omnibus file, reconciled Canon IDs (`A-RML` through `N-DFM`), valid metadata, and clean UTF-8 LF formatting. It is not a claim of independently peer-reviewed factual perfection, benchmarked AI performance lift, regulatory compliance sign-off, or fitness for unverified shop execution.
 
 **Reality wins:** Verify consequential specifications, torque figures, fluid grades, recall campaigns, emissions rules, and financial terms against current OEM service information, measured vehicle data, and applicable local law. Whenever live physical measurements or primary OEM documentation contradict this canon, reality wins and the canon should be corrected.
 
@@ -207,6 +208,11 @@ Found an engineering error, stale regulatory citation, or broken link? Please [o
 
 Created by **Sam “stunspot” Walker** / **Collaborative Dynamics** ([Collaborative Dynamics](https://www.collaborative-dynamics.com/) · [stunspot Prompting Discord server](https://discord.gg/stunspot)).
 
-- **Citation:** Use [`CITATION.cff`](./CITATION.cff) ([DOI 10.5281/zenodo.21039236](https://doi.org/10.5281/zenodo.21039236)). Suggested plain-text citation: *Walker, Sam “stunspot.” Stunspot's Guide to Automotive Systems: The Automotive Systems Canon (v1.1). Collaborative Dynamics, 2026.* ([Zenodo archive](https://doi.org/10.5281/zenodo.21039236)).
+- **Release:** Version `1.2` (`2026-12-24`, OKF v0.3; v1.1 reconciliation `2026-12-22`).
+- **Citation:** Use [`CITATION.cff`](./CITATION.cff) ([DOI 10.5281/zenodo.21039236](https://doi.org/10.5281/zenodo.21039236)). Suggested plain-text citation: *Walker, Sam “stunspot.” Stunspot's Guide to Automotive Systems: The Automotive Systems Canon (v1.2). Collaborative Dynamics, 2026.* ([Zenodo archive](https://doi.org/10.5281/zenodo.21039236)).
 - **License:** Creative Commons Attribution 4.0 International ([`LICENSE.md`](./LICENSE.md)). Commercial use is permitted with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
 - **Links and Support:** [Latest Release](https://github.com/Stunspot/stunspots-guide-to-automotive-systems/releases/latest) · [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-automotive-systems) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-automotive-systems/) · [Support](./SUPPORT.md) · [Security](./SECURITY.md) · [Contributing](./CONTRIBUTING.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

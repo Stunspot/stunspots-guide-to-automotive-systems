@@ -1,3 +1,77 @@
+---
+type: Playbook
+title: "O. Automotive Execution Artifacts and Practitioner Workflows - Inspection Systems, Service Plans, Buying Checklists, Restoration Maps, Build Sheets, and Decision Tools"
+description: "This closing report of Stunspot's Guide to Automotive Systems (Report O, Volume 4) serves two unified missions: 1."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - execution
+  - artifacts
+  - practitioner
+  - report-o
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-d-evo
+    resource: "/d-automotive-systems-evolution.md"
+    title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-g-hmi
+    resource: "/g-automotive-body-cabin-and-human-interface-systems.md"
+    title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: canon-i-mfg
+    resource: "/i-automotive-manufacturing-supply-chain-and-quality-systems.md"
+    title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+  - id: canon-j-tco
+    resource: "/j-automotive-market-ownership-and-lifecycle-economics.md"
+    title: "J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value"
+  - id: canon-k-reg
+    resource: "/k-automotive-safety-regulation-and-compliance-systems.md"
+    title: "K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk"
+  - id: canon-l-etb
+    resource: "/l-automotive-energy-transition-and-environmental-systems.md"
+    title: "L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens"
+  - id: canon-m-bld
+    resource: "/m-automotive-performance-motorsport-and-modification-systems.md"
+    title: "M. Automotive Performance, Motorsport, and Modification Systems - Speed, Durability, Rulesets, Tuning, Aftermarket Engineering, and Competitive Trade-Offs"
+  - id: canon-n-dfm
+    resource: "/n-automotive-failure-modes-and-diagnostic-logic.md"
+    title: "N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report O (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "O"
+x-cd-volume: "Volume 4. N-O — Automotive Systems Failure, Diagnosis, and Execution: How Knowledge Becomes Judgment"
+---
 # O. Automotive Execution Artifacts and Practitioner Workflows - Inspection Systems, Service Plans, Buying Checklists, Restoration Maps, Build Sheets, and Decision Tools
 
 ## 1. Abstract
@@ -42,21 +116,21 @@ Theory fails in the field when a practitioner or AI assistant either forgets rel
 
 | Canon ID | Artifact Name | Owning Report | Vol. | Runtime Tier | Primary Failure Prevented |
 |---|---|---|---|---|---|
-| **`A-RML`** | Reality-Model & Truth-Layer Audit | Report A | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
-| **`A-DCV`** | Duty-Cycle Stress Vector | Report A | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
-| **`B-PHY`** | Physical Limit & Scaling-Law Audit | Report B | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
-| **`C-ARC`** | Platform Hardpoint & Interface Record | Report C | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
-| **`D-EVO`** | Era, Diffusion & Policy Context Tag | Report D | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
-| **`E-PWR`** | Five-Path Energy-Conversion Record | Report E | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
-| **`F-DYN`** | Chassis & Tire Dynamics Record | Report F | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
-| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | Report G | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
-| **`H-EES`** | Seven-Path E/E & Network Record | Report H | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
-| **`I-MFG`** | Manufacturing & Quality-Escape Record | Report I | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
-| **`J-TCO`** | Lifecycle Economics & Finance Ledger | Report J | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
-| **`K-REG`** | Compliance & Public-Risk Record | Report K | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
-| **`L-ETB`** | Energy-Transition Burden Matrix | Report L | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
-| **`M-BLD`** | Build-Integrity & Stress-Margin Record | Report M | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
-| **`N-DFM`** | Field-Medicine Diagnostic Record | Report N | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
+| **`A-RML`** | Reality-Model & Truth-Layer Audit | [Report A](./a-automotive-systems-reality-model.md) | 1 | Tier 1 (Core) | Treating brochure claims or single roles as engineering truth |
+| **`A-DCV`** | Duty-Cycle Stress Vector | [Report A](./a-automotive-systems-reality-model.md) | 1 | Tier 1 (Core) | Recommending hardware mismatched to real climate/trip/load use |
+| **`B-PHY`** | Physical Limit & Scaling-Law Audit | [Report B](./b-automotive-systems-physics.md) | 1 | Tier 2 | Linear guesses on `v²`/`v³` drag, load transfer, or thermal limits |
+| **`C-ARC`** | Platform Hardpoint & Interface Record | [Report C](./c-automotive-systems-architecture.md) | 1 | Tier 2 | Violating frozen cowl, axle, cooling, or HV packaging contracts |
+| **`D-EVO`** | Era, Diffusion & Policy Context Tag | [Report D](./d-automotive-systems-evolution.md) | 1 | Tier 2 | Comparing SAE Gross vs. Net or ignoring CAFE/tariff path dependence |
+| **`E-PWR`** | Five-Path Energy-Conversion Record | [Report E](./e-automotive-propulsion-systems.md) | 2 | Tier 2 | Peak-HP bias, inverted LSPI oil advice, diesel urban misfit, HV errors |
+| **`F-DYN`** | Chassis & Tire Dynamics Record | [Report F](./f-automotive-chassis-and-vehicle-dynamics-systems.md) | 2 | Tier 2 | Friction-circle myths, big-brake fallacies, pad-fade vs. fluid-boil mixup |
+| **`G-HMI`** | Body, Ergonomics & HMI Workload Audit | [Report G](./g-automotive-body-cabin-and-human-interface-systems.md) | 2 | Tier 2 | Praising screen-only glance traps or ignoring Year-7 cabin wear |
+| **`H-EES`** | Seven-Path E/E & Network Record | [Report H](./h-automotive-electrical-electronic-and-software-systems.md) | 2 | Tier 2 | Module condemnation over ground drops, CAN faults, or sensor cascades |
+| **`I-MFG`** | Manufacturing & Quality-Escape Record | [Report I](./i-automotive-manufacturing-supply-chain-and-quality-systems.md) | 2 | Tier 2 | Brand stereotypes, Year-1 launch blindness, MSA-free quality claims |
+| **`J-TCO`** | Lifecycle Economics & Finance Ledger | [Report J](./j-automotive-market-ownership-and-lifecycle-economics.md) | 2 | Tier 2 | Monthly-payment traps, hidden MF markups, rebuilt/ADAS cost shocks |
+| **`K-REG`** | Compliance & Public-Risk Record | [Report K](./k-automotive-safety-regulation-and-compliance-systems.md) | 3 | Tier 2 | Era-blind 5-star ratings, TSB vs. recall confusion, ADAS liability |
+| **`L-ETB`** | Energy-Transition Burden Matrix | [Report L](./l-automotive-energy-transition-and-environmental-systems.md) | 3 | Tier 2 | Cherry-picked LCA boundaries, uncharged PHEV errors, charging blindspots |
+| **`M-BLD`** | Build-Integrity & Stress-Margin Record | [Report M](./m-automotive-performance-motorsport-and-modification-systems.md) | 3 | Tier 2 | Unintegrated bolt-ons, mismatched harnesses/cages, roll-center errors |
+| **`N-DFM`** | Field-Medicine Diagnostic Record | [Report N](./n-automotive-failure-modes-and-diagnostic-logic.md) | 4 | Tier 2/3 | Parts-cannon repairs, code-clearing theater, unsafe shop shortcuts |
 
 ### Automotive Lens-Trigger Routing Matrix & Anti-Bureaucracy Rule
 **Proportional Activation Rule:** Never load all 15 artifacts on a routine question. Trigger Tier 1 lightly, activate **1 to 3 matching Tier 2 lenses**, and emit a Tier 3 template only when the user is executing a purchase, inspection, diagnosis, budget, build, or shop handoff.

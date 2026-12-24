@@ -1,3 +1,66 @@
+---
+type: Reference
+title: "K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk"
+description: "This report opens Volume 3 of Stunspot's Guide to Automotive Systems (Report K) by modeling automotive regulation and safety engineering as the vehicle's public-risk control layer."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - safety
+  - regulation
+  - compliance
+  - k-reg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: canon-b-phy
+    resource: "/b-automotive-systems-physics.md"
+    title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+  - id: canon-c-arc
+    resource: "/c-automotive-systems-architecture.md"
+    title: "C. Automotive Systems Architecture - Platforms, Packaging, Interfaces, Modularity, and Design Constraint Logic"
+  - id: canon-d-evo
+    resource: "/d-automotive-systems-evolution.md"
+    title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
+  - id: canon-e-pwr
+    resource: "/e-automotive-propulsion-systems.md"
+    title: "E. Automotive Propulsion Systems - Internal Combustion, Hybrid, Electric, Fuel, Air, Heat, and Drivetrain Logic"
+  - id: canon-f-dyn
+    resource: "/f-automotive-chassis-and-vehicle-dynamics-systems.md"
+    title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
+  - id: canon-g-hmi
+    resource: "/g-automotive-body-cabin-and-human-interface-systems.md"
+    title: "G. Automotive Body, Cabin, and Human Interface Systems - Exterior Design, Interior Ergonomics, Safety Space, Visibility, Comfort, and Meaning"
+  - id: canon-h-ees
+    resource: "/h-automotive-electrical-electronic-and-software-systems.md"
+    title: "H. Automotive Electrical, Electronic, and Software Systems - Sensors, Networks, Control Modules, Diagnostics, ADAS, Infotainment, and Software-Defined Vehicles"
+  - id: canon-i-mfg
+    resource: "/i-automotive-manufacturing-supply-chain-and-quality-systems.md"
+    title: "I. Automotive Manufacturing, Supply Chain, and Quality Systems - Factories, Suppliers, Materials, Tolerances, Cost Structures, and Production Reality"
+  - id: canon-j-tco
+    resource: "/j-automotive-market-ownership-and-lifecycle-economics.md"
+    title: "J. Automotive Market, Ownership, and Lifecycle Economics - Buying, Selling, Depreciation, Financing, Insurance, Maintenance Cost, and Residual Value"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-REG"
+x-cd-volume: "Volume 3. K-M — Automotive Systems Constraints and Specialized Modes: Where Conditions Change the Rules"
+---
 # K. Automotive Safety, Regulation, and Compliance Systems - Crashworthiness, Emissions, Homologation, Liability, Recalls, and Public Risk
 
 ## 1. Abstract
@@ -174,7 +237,7 @@ fields:
 
 ## 9. Boundary Discipline, Source Tradeoffs & Doctrine Capsule
 
-- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **Report L**, motorsport rulebooks to **Report M**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
+- **Boundary Discipline:** Report K owns statutory safety/emissions/homologation rules, recall/ODI governance, liability classes, and compliance drift. Lifecycle environmental/grid tradeoffs belong to **[Report L](./l-automotive-energy-transition-and-environmental-systems.md)**, motorsport rulebooks to **[Report M](./m-automotive-performance-motorsport-and-modification-systems.md)**, and shop-level diagnostic/inspection checklists to **Reports N & O**.
 - **Source Conflict Rule:** Always verify jurisdiction (US vs. EU), protocol version year, and statutory text (`CFR`, `UNECE`, `EU 2024/1257`) before resolving contradictory crash ratings, lighting rules, or emissions claims.
 
 > **Doctrine Capsule (`K-REG`):** *Compliance tests are bounded proxies, never universal safety guarantees. Keep protocol version, jurisdiction, recall-vs-TSB legal standing, and post-repair ADAS/emissions compliance drift explicit in every judgment.*
@@ -183,8 +246,8 @@ fields:
 
 ## 10. What Report K Gives the Canon
 
-- **To Report L (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
-- **To Report M (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
+- **To [Report L](./l-automotive-energy-transition-and-environmental-systems.md) (`L-ETB`, Vol. 3):** Active Euro 7 brake PM and battery durability mandates (`80%` at 5 yr/`100,000 km`; `72%` at 8 yr/`160,000 km`), structural battery collision write-offs, and EV fire emergency protocols.
+- **To [Report M](./m-automotive-performance-motorsport-and-modification-systems.md) (`M-BLD`, Vol. 3):** Clean Air Act tampering boundaries, CARB Executive Order requirements, and ADAS/headlamp compliance drift from street modifications.
 - **To Reports N & O (`N-DFM`, Unified Execution, Vol. 4):** OBD-II readiness monitor logic, VIN recall vs. TSB screening, casting repair zones, and post-repair ADAS calibration liability gates.
 
 ---

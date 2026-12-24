@@ -1,14 +1,50 @@
+---
+type: Reference
+title: "B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control"
+description: "This report establishes the physical grammar of Stunspot's Guide to Automotive Systems (Volume 1, Report B)."
+tags:
+  - automotive-systems
+  - vehicle-engineering
+  - automotive
+  - physics
+  - motion
+  - energy
+  - b-phy
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rml
+    resource: "/a-automotive-systems-reality-model.md"
+    title: "A. Automotive Systems Reality Model - Mobility, Machines, Markets, and Institutions as One Causal System"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039236"
+    title: "Stunspot's Guide to Automotive Systems (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Automotive Systems"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-PHY"
+x-cd-volume: "Volume 1. A-D — Automotive Systems Foundations: How the Field Becomes Legible"
+---
 # B. Automotive Systems Physics - Motion, Energy, Traction, Heat, Structure, and Control
 
 ## 1. Abstract
 
-This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating Report A's socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
+This report establishes the **physical grammar** of *Stunspot's Guide to Automotive Systems* (**Volume 1, Report B**). Translating [Report A](./a-automotive-systems-reality-model.md)'s socio-technical ontology into classical mechanics, viscoelastic tire physics, thermodynamics, structural mechanics, acoustics, and control theory, Report B replaces component folklore with a **mechanism-first paradigm**. It codifies the core physics primitives, power-law scaling traps (`v²`, `v³`, `r³`, `F_z^α`), dynamic load-transfer equations, braking thermal capacitance, lithium-ion heat generation, Bredt-Batho closed-section torsion, tire cavity resonance, and limit-state saturation—anchoring downstream volumes through the reusable `B-PHY` Physical Limit Audit Record.
 
 ---
 
 ## 2. Inherited Foundations and Governing Thesis
 
-**Inherited from Report A (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
+**Inherited from [Report A](./a-automotive-systems-reality-model.md) (`A-RML`, `A-DCV`):** Every commercial claim lives inside a Truth Layer, and every reliability or performance claim depends on an active Duty Cycle. Report B operationalizes **Truth Layer 1 (Engineering Reality)**: the physical laws that no marketing copy, software calibration, or regulatory credit can repeal.
 
 **Governing Thesis:** *A vehicle in operation is a unified energy-conversion and force-negotiation system bounded by conservation laws, tire viscoelastic shear, convective heat rejection, structural geometry, and control bandwidth. Every design optimization moves along a physical trade-off frontier rather than escaping it.*
 
@@ -280,9 +316,9 @@ fields:
 ## 12. Boundary Discipline, Continuity, and Source Conflict Map
 
 ### Canon Handoff Rules (4-Volume Alignment)
-- **Report C (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
+- **[Report C](./c-automotive-systems-architecture.md) (Vol. 1):** Converts Bredt-Batho closed sections, CG height, wheelbase, and cooling area into frozen platform hardpoints and interface contracts.
 - **Reports E–G (Vol. 2):** Apply `Q_dot = h·A·ΔT` and `I²·R` to propulsion (**E**), tire friction circles and load-transfer distribution to chassis dynamics (**F**), and crash-pulse work-energy plus vibration transmissibility to body/cabin ergonomics (**G**).
-- **Report M (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
+- **[Report M](./m-automotive-performance-motorsport-and-modification-systems.md) (Vol. 3) & Reports N–O (Vol. 4):** Bound performance tuning against thermal equilibrium and fatigue (**M**), ground fault isolation in physical measurement (**N**), and translate physical thresholds into field verification gates (**O**).
 
 ### Source Conflict Map
 - **Steady-State Classical Models vs. Transient Multi-Body Simulation:** Simplified bicycle and steady-state load-transfer equations isolate governing physics cleanly (`h/t`, `h/L`), whereas real chassis exhibit nonlinear bushing compliance (Payne effect), tire transient relaxation length, and aerodynamic pitch sensitivity. **Integration:** Use classical equations to bound claims and detect impossibilities first; escalate to K&C / Pacejka / CFD data for fine calibration.
@@ -305,7 +341,7 @@ fields:
 
 ## 14. What Report B Gives the Canon
 
-Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **Report C** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
+Report B supplies the **Physical Backbone**: consistent primitives, exact power-law scaling equations, tire viscoelasticity, load-transfer physics, braking and battery thermodynamics, structural torsion mechanics, and the `B-PHY` audit hook. With physical law locked in place, **[Report C](./c-automotive-systems-architecture.md)** next maps how those laws harden into **platform hardpoints, spatial packaging, and subsystem interface contracts**.
 
 ---
 
