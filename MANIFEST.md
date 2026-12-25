@@ -48,12 +48,16 @@
 - `STATUS.md`
 - `SUPPORT.md`
 - `manifest.json`
+- `AGENTS.md`
+- `context7.json`
+- `.zenodo.json`
 - `.github/ISSUE_TEMPLATE/broken-link-or-file-issue.yml`
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `.github/ISSUE_TEMPLATE/source-quality-or-citation-note.yml`
 - `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml`
 - `.github/pull_request_template.md`
 - `.github/workflows/line-ending-policy.yml`
+- `.github/workflows/verify-canon.yml`
 
 ---
 
@@ -61,6 +65,8 @@
 
 - `docs/_config.yml`
 - `docs/_layouts/default.html`
+- `docs/llms.txt`
+- `docs/robots.txt`
 - `docs/assets/brand/coldwire-bg.jpg`
 - `docs/assets/brand/pages-hero.png`
 - `docs/assets/brand/readme-hero.jpg`

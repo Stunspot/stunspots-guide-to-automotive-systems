@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: "O. Automotive Execution Artifacts and Practitioner Workflows - Inspection Systems, Service Plans, Buying Checklists, Restoration Maps, Build Sheets, and Decision Tools"
-description: "This closing report of Stunspot's Guide to Automotive Systems (Report O, Volume 4) serves two unified missions: 1."
+description: "Closes Stunspot's Guide to Automotive Systems (Report O, Volume 4) by unifying all 15 Canon IDs into a Three-Tier Runtime Architecture and operational practitioner diagnostic workflows."
 tags:
   - automotive-systems
   - vehicle-engineering

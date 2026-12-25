@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "L. Automotive Energy Transition and Environmental Systems - EV Adoption, Hybridization, Fuels, Charging, Batteries, Emissions, and Infrastructure Burdens"
-description: "This report continues Volume 3 of Stunspot's Guide to Automotive Systems (Report L) by evaluating the automotive energy transition not as an ideological binary, but as a system-wide redistribution of environmental, material, grid."
+description: "Continues Volume 3 (Report L) by evaluating the automotive energy transition as a system-wide cradle-to-grave redistribution of environmental, material, grid, insurance, and socioeconomic burdens."
 tags:
   - automotive-systems
   - vehicle-engineering

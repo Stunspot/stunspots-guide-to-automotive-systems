@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "D. Automotive Systems Evolution - Design Eras, Technology Diffusion, Cultural Meaning, and Industrial Change"
-description: "This report closes Volume 1 of Stunspot's Guide to Automotive Systems (Report D) by mapping automotive history as a mechanistic study of technology diffusion, industrial production, regulatory shocks, trade distortions, and cultur."
+description: "Closes Volume 1 (Report D) by mapping automotive history as a mechanistic study of technology diffusion, industrial production, regulatory shocks, trade distortions, and cultural canonization."
 tags:
   - automotive-systems
   - vehicle-engineering

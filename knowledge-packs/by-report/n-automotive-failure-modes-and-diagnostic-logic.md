@@ -1,7 +1,7 @@
 ---
 type: Playbook
 title: "N. Automotive Failure Modes and Diagnostic Logic - Breakdowns, Wear, Noise, Leaks, Codes, Misfires, Vibrations, Intermittents, and Root Cause Discipline"
-description: "This report opens Volume 4 of Stunspot's Guide to Automotive Systems (Report N) by establishing automotive field medicine—disciplined causal reasoning under uncertainty across coupled mechanical, fluid, electrical, network, and hi."
+description: "Opens Volume 4 (Report N) by establishing automotive field medicine—disciplined causal reasoning under uncertainty across coupled mechanical, fluid, electrical, network, and high-voltage domains."
 tags:
   - automotive-systems
   - vehicle-engineering
