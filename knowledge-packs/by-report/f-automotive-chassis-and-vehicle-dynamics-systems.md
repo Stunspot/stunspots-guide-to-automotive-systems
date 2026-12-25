@@ -1,7 +1,7 @@
 ---
 type: Reference
 title: "F. Automotive Chassis and Vehicle Dynamics Systems - Suspension, Steering, Brakes, Tires, Handling, Ride, and Road Feel"
-description: "This report continues Volume 2 of Stunspot's Guide to Automotive Systems (Report F) by grounding handling, ride comfort, steering feel, and braking performance in classical mechanics, viscoelastic polymer physics, suspension elast."
+description: "Continues Volume 2 (Report F) by grounding handling, ride comfort, steering feel, and braking performance in classical mechanics, viscoelastic tire physics, suspension elastokinematics, and closed-loop control bandwidth."
 tags:
   - automotive-systems
   - vehicle-engineering

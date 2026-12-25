@@ -1,0 +1,37 @@
+{
+  "title": "Stunspot's Guide to Automotive Systems: The Automotive Systems Canon",
+  "description": "A model-facing automotive systems canon for AI/RAG use.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "automotive-systems",
+    "vehicle-diagnostics",
+    "automotive-engineering",
+    "systems-thinking",
+    "knowledge-systems",
+    "rag",
+    "ai-knowledge-base",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-automotive-systems/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
